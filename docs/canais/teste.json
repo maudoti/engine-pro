@@ -1,10 +1,10 @@
 {
-    "Versao":  "4.50.502",
-    "Instalador":  "EnginePro_Setup_4.50.502.exe",
-    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.502/EnginePro_Setup_4.50.502.exe",
-    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.502/EnginePro_Setup_4.50.502.exe.gz",
-    "SHA256":  "745EECE1503B452C6CB3D0C21199720494B5755D2B720EFCDD967EB7D7E9CB46",
-    "Data":  "2026-11-28 19:47",
-    "Notas":  "Melhorias internas na tela do TI e leitura de listas mais robusta",
-    "Assinatura":  "qGfepFIsuCe9wp/7m8BlqPLNEn3PWSIX/8X/cwGk4v1XGLlzzyI1GV7suxJvItHzaNMIB2tuYF5OryFEQw/WI2rRcc31XkeMnBvghWx6qU7c0Htf/ZJFkGYpaBlQMVC/H6VEKcI2jIqjD8KUZC8gNS664V8qyPiNdAndG7YMZkS87ZHh2hd1YV/kiclGJHMDBwDuXrF6OagRpedOYOYCgQcUmP4UdcU368KzkQN3075gQpRkUbEK7uEx3e/n3Cz3lcWSSjC6ic5F0tWU91r73yz9OSaz9Xeocs2I7CKJOXHRbuIOm47urWavCt3miNaIB30FFVfQlUS5Fm2Lf9zHglR57uRbTydJcobaeqD3kkJ/9HzDkhn9sgYoqrGnHntN+faZmyZKgzBt/LUiyYyVDKPRYv4ub1uBSyuKDmCKCh3DB+iFfYaKndS5Ldz572kaJNvl8HLgluw309C2d2Lp4pXEqOvoc1FqBrD+Z8F0/TiXJ7gMnQM9Hq/vEN6PK2UZ"
+    "Versao":  "4.50.503",
+    "Instalador":  "EnginePro_Setup_4.50.503.exe",
+    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.503/EnginePro_Setup_4.50.503.exe",
+    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.503/EnginePro_Setup_4.50.503.exe.gz",
+    "SHA256":  "2FFDD61E8801D233695CAA7B9A23D7672B04A686CC65A15C89F7E0F6DDBC848D",
+    "Data":  "2026-11-28 19:58",
+    "Notas":  "Correções e melhorias internas",
+    "Assinatura":  "BjTC7HcjrCKr0x0/CBZHo3kFvK8WnqlRBL8twAEL+By1fVOrNNfrnpZdq4u8g9Lgc4TbPEXoKeFMPhH015+DAeuXXhhsLC4cCLSqWDSEateV5cGB+cWGaLZ5F80VOLKwaxTUiveHITNoetq9+UTePuJ0hwvkDp/F+MUeB1yS2WdY3ra5vxlaIGrqm4bdYmBeRjbzHnhwGC/Egqfoen2xUfci7jE1WUwE9y+edrOkOh0XJ0LSFVVoTW0bfqCYuzG05cReg2rdDp0bUaicWGMkKqm9LMjIhskNdzPgNdbDOXOMFGYVNGYHOtc72ai7k9rOB04vTN/0hWxa/iQSyOPAIfrhRJMy1RaIsexhrU1txxQSyGKm2kjGDn9rj2p6dvUqfgUe+Bpd4wXDdnANxxv9Eeg0FapMLpoEGVnRmedf/416D8cCaP/ki5F3KD4MobPY+zQaCRaGuVE4VeIUl1ITi+U+GcAZnRYLHmce3gwkX2kP5QlwWw64Yi6GCVUH6vzX"
 }
