@@ -1,5 +1,16 @@
 [
     {
+        "Versao":  "4.50.502",
+        "Data":  "2026-11-28 19:47",
+        "Titulo":  "Correções e melhorias",
+        "Itens":  [
+                      {
+                          "Tipo":  "melhoria",
+                          "Texto":  "Correções e melhorias de estabilidade e segurança."
+                      }
+                  ]
+    },
+    {
         "Versao":  "4.50.501",
         "Data":  "2026-11-28 19:35",
         "Titulo":  "Correções e melhorias",
@@ -145,17 +156,6 @@
     {
         "Versao":  "4.50.488",
         "Data":  "2026-11-27 21:08",
-        "Titulo":  "Correções e melhorias",
-        "Itens":  [
-                      {
-                          "Tipo":  "melhoria",
-                          "Texto":  "Correções e melhorias de estabilidade e segurança."
-                      }
-                  ]
-    },
-    {
-        "Versao":  "4.50.487",
-        "Data":  "2026-11-27 20:46",
         "Titulo":  "Correções e melhorias",
         "Itens":  [
                       {

@@ -1,10 +1,10 @@
 {
-    "Versao":  "4.50.501",
-    "Instalador":  "EnginePro_Setup_4.50.501.exe",
-    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.501/EnginePro_Setup_4.50.501.exe",
-    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.501/EnginePro_Setup_4.50.501.exe.gz",
-    "SHA256":  "F59AAED6DB3363A84F318608644F5AE11528AE5DDA019DEB5CD758CDAF40B6C0",
-    "Data":  "2026-11-28 19:35",
-    "Notas":  "Melhorias internas na tela do TI",
-    "Assinatura":  "ewfp7x4ylWnBmByeFhxgLHuHNzKWCGKozDSHzK9SheFibPif1s7kXqEp0Awu2XPpBHgzG6SITn2075HIhRhzgu3ztTOFowvU7q6O2u4aPfkqs3ZgN8D1l6SW9CKsXGrA18lyQatf0QzVEsKiKjwd4vNjAnnuA0BXzKmXinNz8ERB1WZPIMJ536OBIUrMHXxCjVq6vv2x7Qit3u1XLYXrpZnd12u2xhMsJRgysbvG2tLk+pRczcziBIgPmWF2degl8LA0aQYgnYzf23FNNktCn+h2mYeyJsYiG61870kVrq+H1NNrBqkJgEu8bYCX5eUJLSDq0XiFnC8Zq+wGHjKqmMyhK0nYnBtdJo/5ppK1Fl7CPHKAAtOjk1Yl8GcjVc8QnPXGPiBeqHH46yhG466kJ2aMQdIQtddUzAAnwk8UuvYK0coHDMt+0naxdNz6e+Os2YX4j7EG7W/wgstTt+0g8wkknpt3PQu93VWfSypI0byE3zTm6ryniHZjocMWNunJ"
+    "Versao":  "4.50.502",
+    "Instalador":  "EnginePro_Setup_4.50.502.exe",
+    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.502/EnginePro_Setup_4.50.502.exe",
+    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.502/EnginePro_Setup_4.50.502.exe.gz",
+    "SHA256":  "745EECE1503B452C6CB3D0C21199720494B5755D2B720EFCDD967EB7D7E9CB46",
+    "Data":  "2026-11-28 19:47",
+    "Notas":  "Melhorias internas na tela do TI e leitura de listas mais robusta",
+    "Assinatura":  "qGfepFIsuCe9wp/7m8BlqPLNEn3PWSIX/8X/cwGk4v1XGLlzzyI1GV7suxJvItHzaNMIB2tuYF5OryFEQw/WI2rRcc31XkeMnBvghWx6qU7c0Htf/ZJFkGYpaBlQMVC/H6VEKcI2jIqjD8KUZC8gNS664V8qyPiNdAndG7YMZkS87ZHh2hd1YV/kiclGJHMDBwDuXrF6OagRpedOYOYCgQcUmP4UdcU368KzkQN3075gQpRkUbEK7uEx3e/n3Cz3lcWSSjC6ic5F0tWU91r73yz9OSaz9Xeocs2I7CKJOXHRbuIOm47urWavCt3miNaIB30FFVfQlUS5Fm2Lf9zHglR57uRbTydJcobaeqD3kkJ/9HzDkhn9sgYoqrGnHntN+faZmyZKgzBt/LUiyYyVDKPRYv4ub1uBSyuKDmCKCh3DB+iFfYaKndS5Ldz572kaJNvl8HLgluw309C2d2Lp4pXEqOvoc1FqBrD+Z8F0/TiXJ7gMnQM9Hq/vEN6PK2UZ"
 }
