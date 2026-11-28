@@ -1,17 +1,17 @@
 {
     "Resolvidos":  691,
     "Conhecimentos":  3598,
-    "Pesquisas":  38655,
-    "N48":  1764,
+    "Pesquisas":  38669,
+    "N48":  1774,
     "Recentes":  [
                      {
-                         "Data":  "2026-11-28 20:01:59",
+                         "Data":  "2026-11-28 20:17:03",
                          "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-11-28 20:01:59",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 1 pesquisa em bases técnicas de diversos países",
+                         "Data":  "2026-11-28 20:17:03",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 15 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -20,19 +20,19 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-11-28 19:35:26",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 7 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-11-28 20:08",
+                         "Texto":  "Nova versão 4.50.503 publicada: Correções e melhorias",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 949 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 963 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-11-28 19:08:10",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Saúde do disco sem o wmic no Windows 11 (retirado em 2026): Get-PhysicalDisk...",
-                         "Nivel":  "ok"
+                         "Data":  "2026-11-28 19:35:26",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 7 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "",
@@ -40,14 +40,14 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-11-28 18:07:18",
-                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
+                         "Data":  "2026-11-28 19:08:10",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Saúde do disco sem o wmic no Windows 11 (retirado em 2026): Get-PhysicalDisk...",
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-11-28 14:59",
-                         "Texto":  "Nova versão 4.50.498 publicada: Correções e melhorias",
-                         "Nivel":  "info"
+                         "Data":  "2026-11-28 18:07:18",
+                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-11-28 08:20:38",
@@ -66,56 +66,56 @@
                      }
                  ],
     "Horas":  [
+                  6,
+                  7,
+                  19,
+                  47,
+                  11,
+                  12,
+                  6,
+                  12,
+                  42,
+                  16,
+                  109,
                   7,
                   6,
                   8,
-                  24,
-                  45,
-                  12,
+                  8,
                   10,
-                  12,
-                  31,
-                  23,
-                  113,
-                  7,
-                  6,
-                  8,
-                  8,
                   5,
-                  10,
-                  86,
-                  40,
-                  99,
-                  46,
+                  89,
+                  37,
+                  122,
+                  23,
                   27,
-                  41,
-                  18,
-                  27,
-                  30,
-                  44,
-                  55,
-                  44,
+                  43,
+                  16,
+                  35,
+                  38,
+                  32,
                   84,
-                  51,
+                  11,
+                  84,
                   68,
-                  90,
-                  60,
                   68,
+                  74,
+                  69,
+                  58,
                   58,
                   38,
                   34,
-                  17,
                   34,
+                  17,
                   64,
                   18,
-                  16,
                   44,
+                  16,
                   30,
-                  34,
-                  56,
-                  8
+                  67,
+                  23,
+                  22
               ],
-    "Ultima":  "2026-11-28 20:01:59",
-    "Gerado":  "2026-11-28 20:07:05",
-    "Data":  "2026-11-28 20:07"
+    "Ultima":  "2026-11-28 20:17:03",
+    "Gerado":  "2026-11-28 20:17:06",
+    "Data":  "2026-11-28 20:17"
 }
