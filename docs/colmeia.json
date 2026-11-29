@@ -5,8 +5,18 @@
     "N48":  2062,
     "Recentes":  [
                      {
+                         "Data":  "2026-11-29 14:55",
+                         "Texto":  "Nova versão 4.50.515 publicada: Correções e melhorias",
+                         "Nivel":  "info"
+                     },
+                     {
                          "Data":  "2026-11-29 14:33:01",
                          "Texto":  "A IA com aprendizado em COLMEIA fez 8 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "Hoje a IA já fez 588 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
@@ -16,8 +26,8 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 588 pesquisas em bases técnicas",
-                         "Nivel":  "info"
+                         "Texto":  "691 problemas resolvidos sozinha pela IA desde o início",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-11-29 13:37:45",
@@ -25,18 +35,8 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "",
-                         "Texto":  "691 problemas resolvidos sozinha pela IA desde o início",
-                         "Nivel":  "ok"
-                     },
-                     {
                          "Data":  "2026-11-29 13:35:03",
                          "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-11-29 13:31",
-                         "Texto":  "Nova versão 4.50.514 publicada: Correções e melhorias",
                          "Nivel":  "info"
                      },
                      {
@@ -70,12 +70,12 @@
                   53,
                   44,
                   22,
-                  75,
-                  62,
-                  75,
+                  77,
+                  61,
+                  74,
                   68,
-                  75,
-                  60,
+                  84,
+                  51,
                   68,
                   30,
                   47,
@@ -86,12 +86,12 @@
                   18,
                   25,
                   44,
-                  15,
-                  30,
+                  21,
+                  24,
                   75,
                   7,
-                  60,
-                  75,
+                  73,
+                  62,
                   35,
                   2,
                   68,
@@ -102,15 +102,15 @@
                   20,
                   16,
                   16,
-                  13,
-                  49,
-                  48,
-                  48,
+                  37,
+                  29,
+                  60,
+                  32,
                   99,
                   16,
                   8
               ],
     "Ultima":  "2026-11-29 14:33:01",
-    "Gerado":  "2026-11-29 14:55:03",
-    "Data":  "2026-11-29 14:55"
+    "Gerado":  "2026-11-29 14:57:05",
+    "Data":  "2026-11-29 14:57"
 }
