@@ -1,17 +1,17 @@
 {
     "Resolvidos":  691,
-    "Conhecimentos":  3669,
-    "Pesquisas":  38979,
-    "N48":  1976,
+    "Conhecimentos":  3676,
+    "Pesquisas":  38989,
+    "N48":  1986,
     "Recentes":  [
                      {
-                         "Data":  "2026-11-29 03:03:46",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Time-Service 129 \"o NtpClient não pôde definir um par do domínio como fonte d...",
+                         "Data":  "2026-11-29 03:12:50",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: ClipESU.exe travando no Windows 10 22H2 (build 19045) com Atualizações de Seg...",
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-11-29 03:03:45",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Teste de memória: quando faz sentido",
+                         "Data":  "2026-11-29 03:12:50",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Service Control Manager 7003 \"o serviço NetMsmqActivator depende do serviço m...",
                          "Nivel":  "ok"
                      },
                      {
@@ -20,18 +20,18 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-11-29 03:03:45",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Histórico de Confiabilidade: o que cada registro conta",
+                         "Data":  "2026-11-29 03:12:49",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Service Control Manager 7011 no serviço LenovoFnAndFunctionKeys (tempo esgota...",
                          "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 153 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 163 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-11-29 03:03:02",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 10 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-11-29 03:12:01",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 20 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -40,7 +40,7 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-11-29 03:02:18",
+                         "Data":  "2026-11-29 03:11:28",
                          "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
@@ -62,55 +62,55 @@
                  ],
     "Horas":  [
                   12,
-                  31,
-                  23,
-                  113,
+                  42,
+                  16,
+                  109,
                   7,
                   6,
                   8,
                   8,
-                  5,
                   10,
-                  86,
-                  40,
-                  99,
-                  46,
+                  5,
+                  89,
+                  37,
+                  112,
+                  33,
                   27,
                   41,
                   18,
-                  27,
-                  30,
-                  44,
-                  55,
-                  44,
+                  35,
+                  24,
+                  42,
+                  74,
+                  25,
                   84,
-                  51,
                   68,
-                  90,
+                  55,
+                  86,
                   60,
                   68,
                   58,
                   38,
                   34,
-                  17,
                   34,
+                  17,
                   64,
                   18,
-                  16,
-                  44,
                   30,
-                  35,
-                  55,
+                  30,
+                  30,
+                  67,
+                  23,
                   8,
                   101,
-                  33,
-                  35,
-                  2,
-                  81,
-                  42,
-                  30
+                  55,
+                  13,
+                  40,
+                  47,
+                  38,
+                  40
               ],
-    "Ultima":  "2026-11-29 03:03:02",
-    "Gerado":  "2026-11-29 03:07:07",
-    "Data":  "2026-11-29 03:07"
+    "Ultima":  "2026-11-29 03:12:01",
+    "Gerado":  "2026-11-29 03:14:52",
+    "Data":  "2026-11-29 03:14"
 }
