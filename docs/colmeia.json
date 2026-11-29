@@ -1,18 +1,18 @@
 {
     "Resolvidos":  691,
-    "Conhecimentos":  3676,
-    "Pesquisas":  39019,
-    "N48":  2008,
+    "Conhecimentos":  3683,
+    "Pesquisas":  39029,
+    "N48":  2014,
     "Recentes":  [
                      {
-                         "Data":  "2026-11-29 03:51:48",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 50 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-11-29 04:06:01",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Revisão",
+                         "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-11-29 03:50:54",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
-                         "Nivel":  "info"
+                         "Data":  "2026-11-29 04:06:00",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Revisão",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
@@ -20,19 +20,19 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-11-29 03:15",
-                         "Texto":  "Nova versão 4.50.512 publicada: Correções e melhorias",
-                         "Nivel":  "info"
+                         "Data":  "2026-11-29 04:06:00",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Revisão",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 193 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 203 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-11-29 03:12:50",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: ClipESU.exe travando no Windows 10 22H2 (build 19045) com Atualizações de Seg...",
-                         "Nivel":  "ok"
+                         "Data":  "2026-11-29 04:05:25",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 10 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "",
@@ -40,18 +40,18 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-11-29 03:12:50",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Service Control Manager 7003 \"o serviço NetMsmqActivator depende do serviço m...",
-                         "Nivel":  "ok"
+                         "Data":  "2026-11-29 04:04:49",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-11-29 03:12:49",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Service Control Manager 7011 no serviço LenovoFnAndFunctionKeys (tempo esgota...",
-                         "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-11-29 02:39:51",
+                         "Data":  "2026-11-29 03:51:48",
                          "Texto":  "A IA com aprendizado em COLMEIA fez 50 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "2026-11-29 03:15",
+                         "Texto":  "Nova versão 4.50.512 publicada: Correções e melhorias",
                          "Nivel":  "info"
                      },
                      {
@@ -61,56 +61,56 @@
                      }
                  ],
     "Horas":  [
-                  32,
-                  26,
-                  71,
-                  49,
-                  3,
+                  31,
+                  23,
+                  113,
                   7,
-                  12,
+                  6,
+                  8,
+                  8,
                   5,
                   10,
-                  52,
-                  74,
+                  86,
+                  40,
                   99,
                   46,
                   27,
-                  34,
-                  25,
-                  4,
-                  53,
+                  41,
+                  18,
+                  27,
+                  30,
                   44,
-                  22,
-                  77,
-                  61,
-                  74,
-                  68,
+                  55,
+                  44,
                   84,
                   51,
                   68,
-                  30,
-                  47,
-                  51,
+                  90,
+                  60,
+                  68,
+                  58,
+                  38,
                   34,
+                  17,
                   34,
-                  55,
+                  64,
                   18,
-                  25,
+                  16,
                   44,
-                  21,
-                  24,
-                  75,
-                  7,
-                  73,
-                  62,
+                  30,
+                  34,
+                  56,
+                  8,
+                  101,
+                  33,
                   35,
                   2,
-                  68,
-                  25,
-                  50,
+                  81,
+                  42,
+                  30,
                   50
               ],
-    "Ultima":  "2026-11-29 03:51:48",
-    "Gerado":  "2026-11-29 03:57:07",
-    "Data":  "2026-11-29 03:57"
+    "Ultima":  "2026-11-29 04:05:25",
+    "Gerado":  "2026-11-29 04:07:05",
+    "Data":  "2026-11-29 04:07"
 }
