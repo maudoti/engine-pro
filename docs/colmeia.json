@@ -1,17 +1,17 @@
 {
     "Resolvidos":  691,
     "Conhecimentos":  3647,
-    "Pesquisas":  38826,
-    "N48":  1890,
+    "Pesquisas":  38885,
+    "N48":  1911,
     "Recentes":  [
                      {
-                         "Data":  "2026-11-28 23:54:44",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-11-29 00:16:52",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 59 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-11-28 23:54:44",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 2 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-11-29 00:16:19",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
@@ -20,18 +20,23 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-11-28 22:50:59",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 35 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-11-28 23:54:44",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 2 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "691 problemas resolvidos sozinha pela IA desde o início",
-                         "Nivel":  "ok"
+                         "Texto":  "Hoje a IA já fez 59 pesquisas em bases técnicas",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-11-28 22:17:54",
                          "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Estabilidade do Windows baixa (4,1 de 10)",
+                         "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "691 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
                      },
                      {
@@ -61,56 +66,56 @@
                      }
                  ],
     "Horas":  [
-                  45,
+                  11,
                   12,
-                  10,
+                  6,
                   12,
-                  31,
-                  23,
-                  113,
+                  42,
+                  16,
+                  109,
                   7,
                   6,
                   8,
                   8,
-                  5,
                   10,
-                  86,
-                  40,
-                  99,
-                  46,
+                  5,
+                  89,
+                  37,
+                  122,
+                  23,
                   27,
-                  41,
-                  18,
-                  27,
-                  30,
-                  44,
-                  55,
-                  44,
+                  43,
+                  16,
+                  35,
+                  38,
+                  32,
+                  83,
+                  12,
                   84,
-                  51,
                   68,
-                  90,
-                  60,
                   68,
+                  74,
+                  69,
+                  58,
                   58,
                   38,
                   34,
-                  17,
                   34,
+                  17,
                   64,
                   18,
-                  16,
                   44,
+                  16,
                   30,
-                  34,
-                  56,
-                  8,
-                  101,
-                  33,
-                  35,
-                  2
+                  67,
+                  23,
+                  22,
+                  87,
+                  67,
+                  1,
+                  61
               ],
-    "Ultima":  "2026-11-28 23:54:44",
-    "Gerado":  "2026-11-29 00:07:05",
-    "Data":  "2026-11-29 00:07"
+    "Ultima":  "2026-11-29 00:16:52",
+    "Gerado":  "2026-11-29 00:17:05",
+    "Data":  "2026-11-29 00:17"
 }
