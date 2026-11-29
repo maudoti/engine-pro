@@ -1,17 +1,17 @@
 {
     "Resolvidos":  691,
-    "Conhecimentos":  3639,
+    "Conhecimentos":  3647,
     "Pesquisas":  38823,
     "N48":  1915,
     "Recentes":  [
                      {
-                         "Data":  "2026-11-28 22:16:20",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 34 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-11-28 22:17:54",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Estabilidade do Windows baixa (4,1 de 10)",
+                         "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-11-28 21:43:20",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Estabilidade do Windows baixa (2,8 de 10)",
+                         "Data":  "2026-11-28 22:17:54",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Política de grupo sem rede (41x em 7 dias)",
                          "Nivel":  "ok"
                      },
                      {
@@ -20,8 +20,8 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-11-28 21:43:20",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: O Office não abriu 1 arquivo(s) por causa do caminho longo",
+                         "Data":  "2026-11-28 22:17:54",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Estabilidade do Windows baixa (3 de 10)",
                          "Nivel":  "ok"
                      },
                      {
@@ -30,9 +30,9 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-11-28 21:43:20",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Microsoft.window congelou 3 vezes nesta semana",
-                         "Nivel":  "ok"
+                         "Data":  "2026-11-28 22:16:20",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 34 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "",
@@ -66,56 +66,56 @@
                      }
                  ],
     "Horas":  [
-                  20,
-                  46,
+                  24,
+                  42,
                   11,
                   12,
-                  6,
+                  10,
                   12,
                   42,
-                  16,
+                  12,
                   109,
-                  7,
-                  6,
-                  8,
-                  8,
                   10,
                   5,
-                  89,
-                  37,
-                  122,
-                  23,
-                  27,
-                  43,
-                  16,
-                  35,
-                  39,
-                  32,
-                  84,
-                  10,
-                  84,
-                  68,
-                  68,
-                  75,
-                  69,
+                  6,
+                  9,
+                  9,
                   57,
+                  37,
+                  60,
+                  99,
+                  23,
+                  61,
+                  21,
+                  4,
+                  35,
+                  44,
+                  44,
+                  73,
+                  44,
+                  61,
+                  68,
+                  52,
+                  87,
+                  68,
+                  45,
                   58,
                   38,
                   34,
                   34,
-                  17,
-                  64,
-                  18,
-                  45,
-                  15,
+                  35,
+                  46,
+                  19,
+                  44,
                   30,
+                  15,
                   67,
                   23,
-                  23,
-                  86,
+                  29,
+                  80,
                   67
               ],
     "Ultima":  "2026-11-28 22:16:20",
-    "Gerado":  "2026-11-28 22:17:15",
-    "Data":  "2026-11-28 22:17"
+    "Gerado":  "2026-11-28 22:27:05",
+    "Data":  "2026-11-28 22:27"
 }
