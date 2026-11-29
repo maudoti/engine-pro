@@ -1,37 +1,42 @@
 {
     "Resolvidos":  691,
     "Conhecimentos":  3719,
-    "Pesquisas":  39533,
-    "N48":  2009,
+    "Pesquisas":  39541,
+    "N48":  1983,
     "Recentes":  [
+                     {
+                         "Data":  "2026-11-29 18:20:16",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 8 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "2026-11-29 18:19:44",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "Agora: a IA está pesquisando em bases técnicas de diversos países",
+                         "Nivel":  "ok"
+                     },
                      {
                          "Data":  "2026-11-29 17:48:21",
                          "Texto":  "A IA com aprendizado em COLMEIA fez 17 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-11-29 17:47:46",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
-                         "Nivel":  "info"
-                     },
-                     {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 707 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 715 pesquisas em bases técnicas",
                          "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-11-29 16:59:56",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 48 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "",
-                         "Texto":  "691 problemas resolvidos sozinha pela IA desde o início",
-                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-11-29 16:38:19",
                          "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: trava virtualcameraservice.exe",
+                         "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "691 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
                      },
                      {
@@ -51,56 +56,56 @@
                      }
                  ],
     "Horas":  [
-                  43,
-                  16,
+                  21,
+                  4,
                   35,
-                  38,
-                  32,
-                  84,
-                  11,
-                  84,
-                  68,
-                  68,
-                  74,
-                  69,
-                  58,
-                  58,
-                  38,
-                  34,
-                  34,
-                  17,
-                  64,
-                  18,
                   44,
-                  16,
+                  44,
+                  73,
+                  45,
+                  60,
+                  68,
+                  53,
+                  86,
+                  68,
+                  45,
+                  58,
+                  38,
+                  34,
+                  34,
+                  35,
+                  46,
+                  20,
+                  43,
                   30,
+                  15,
                   67,
                   23,
-                  22,
-                  87,
+                  29,
+                  80,
                   67,
-                  1,
+                  2,
                   61,
-                  26,
-                  38,
+                  29,
+                  44,
                   40,
-                  50,
-                  50,
-                  20,
+                  62,
+                  32,
+                  19,
+                  17,
+                  8,
+                  49,
+                  57,
+                  42,
+                  99,
                   12,
-                  12,
-                  38,
-                  48,
-                  48,
-                  111,
-                  18,
                   14,
                   38,
                   40,
-                  28,
-                  17
+                  32,
+                  21
               ],
-    "Ultima":  "2026-11-29 17:48:21",
-    "Gerado":  "2026-11-29 18:17:06",
-    "Data":  "2026-11-29 18:17"
+    "Ultima":  "2026-11-29 18:20:16",
+    "Gerado":  "2026-11-29 18:27:15",
+    "Data":  "2026-11-29 18:27"
 }
