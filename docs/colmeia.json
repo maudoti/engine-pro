@@ -1,18 +1,18 @@
 {
     "Resolvidos":  691,
-    "Conhecimentos":  3805,
-    "Pesquisas":  40206,
-    "N48":  2129,
+    "Conhecimentos":  3808,
+    "Pesquisas":  40232,
+    "N48":  2141,
     "Recentes":  [
                      {
-                         "Data":  "2026-11-30 05:09:48",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 26 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-11-30 05:20:58",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Assinatura NTLM obrigatória no cliente (KB5135557, CVE-2026-118737) a partir...",
+                         "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-11-30 05:09:27",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
-                         "Nivel":  "info"
+                         "Data":  "2026-11-30 05:20:58",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Chrome 158 (Stable desde 17/11/2026) e Edge 159 (próxima versão Stable) desli...",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
@@ -20,19 +20,19 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-11-30 04:59:44",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 166 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-11-30 05:20:58",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: NET 8 e .NET 9 (inclusive o Windows Desktop Runtime) fora do suporte desde 10...",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 480 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 506 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-11-30 04:46:24",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Revit congelou 3 vezes nesta semana",
-                         "Nivel":  "ok"
+                         "Data":  "2026-11-30 05:20:37",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 52 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "",
@@ -40,14 +40,14 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-11-30 04:46:24",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Inicialização lenta",
-                         "Nivel":  "ok"
+                         "Data":  "2026-11-30 05:20:17",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-11-30 04:46:19",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Relógio sem sincronizar há tempo (6x em 7 dias)",
-                         "Nivel":  "ok"
+                         "Data":  "2026-11-30 04:59:44",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 166 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-11-30 04:19:30",
@@ -61,56 +61,56 @@
                      }
                  ],
     "Horas":  [
-                  69,
-                  58,
+                  68,
+                  45,
                   58,
                   38,
                   34,
                   34,
-                  17,
-                  64,
-                  18,
+                  35,
+                  46,
+                  19,
                   44,
-                  16,
                   30,
+                  15,
                   67,
                   23,
-                  22,
-                  87,
+                  29,
+                  80,
                   67,
-                  1,
+                  2,
                   61,
-                  26,
-                  38,
+                  29,
+                  44,
                   40,
-                  50,
-                  50,
-                  20,
-                  12,
-                  12,
-                  38,
+                  61,
+                  33,
+                  17,
+                  19,
+                  8,
                   48,
-                  48,
-                  111,
-                  18,
+                  58,
+                  41,
+                  100,
+                  12,
                   14,
                   38,
                   40,
-                  28,
-                  17,
-                  24,
+                  32,
+                  21,
+                  16,
                   16,
                   43,
                   44,
-                  27,
-                  96,
+                  44,
+                  95,
                   64,
-                  93,
-                  46,
+                  102,
                   35,
-                  185
+                  34,
+                  198
               ],
-    "Ultima":  "2026-11-30 05:09:48",
-    "Gerado":  "2026-11-30 05:17:04",
-    "Data":  "2026-11-30 05:17"
+    "Ultima":  "2026-11-30 05:20:37",
+    "Gerado":  "2026-11-30 05:27:04",
+    "Data":  "2026-11-30 05:27"
 }
