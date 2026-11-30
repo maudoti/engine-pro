@@ -1,16 +1,16 @@
 {
     "Resolvidos":  691,
-    "Conhecimentos":  3773,
-    "Pesquisas":  39986,
-    "N48":  2051,
+    "Conhecimentos":  3781,
+    "Pesquisas":  40000,
+    "N48":  2048,
     "Recentes":  [
                      {
-                         "Data":  "2026-11-30 03:03:27",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 7 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-11-30 03:25:12",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 21 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-11-30 03:03:08",
+                         "Data":  "2026-11-30 03:24:38",
                          "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
@@ -20,18 +20,18 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-11-30 02:53:15",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 43 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-11-30 03:18:47",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: PCDRSysInfoSoftware.p5x (módulo PC-Doctor do Dell SupportAssist) travando 6 v...",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 260 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 274 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-11-30 02:21:54",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Onde ler o resultado do teste de memória do Windows",
+                         "Data":  "2026-11-30 03:18:47",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Waves Audio Services suspenso ao iniciar (Service Control Manager 7022) e Wav...",
                          "Nivel":  "ok"
                      },
                      {
@@ -40,14 +40,14 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-11-30 02:21:54",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Usuário entra com perfil temporário",
+                         "Data":  "2026-11-30 03:18:47",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Schannel 36884 \"o certificado recebido do servidor remoto não contém o nome e...",
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-11-30 02:21:53",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Computador engasgando com WmiPrvSE no topo do consumo",
-                         "Nivel":  "ok"
+                         "Data":  "2026-11-30 02:53:15",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 43 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-11-30 01:53:25",
@@ -61,56 +61,56 @@
                      }
                  ],
     "Horas":  [
+                  52,
+                  87,
                   68,
-                  74,
-                  69,
-                  58,
+                  45,
                   58,
                   38,
                   34,
                   34,
-                  17,
-                  64,
-                  18,
+                  35,
+                  46,
+                  19,
                   44,
-                  16,
                   30,
+                  15,
                   67,
                   23,
-                  22,
-                  87,
+                  29,
+                  80,
                   67,
-                  1,
+                  2,
                   61,
-                  26,
-                  38,
+                  29,
+                  44,
                   40,
-                  50,
-                  50,
-                  20,
-                  12,
-                  12,
-                  38,
+                  61,
+                  33,
+                  17,
+                  19,
+                  8,
                   48,
-                  48,
-                  111,
-                  18,
+                  58,
+                  41,
+                  100,
+                  12,
                   14,
                   38,
                   40,
-                  28,
-                  17,
-                  24,
+                  32,
+                  21,
+                  16,
                   16,
                   43,
                   44,
-                  27,
-                  96,
+                  44,
+                  95,
                   64,
-                  93,
-                  46
+                  102,
+                  35
               ],
-    "Ultima":  "2026-11-30 03:03:27",
-    "Gerado":  "2026-11-30 03:17:04",
-    "Data":  "2026-11-30 03:17"
+    "Ultima":  "2026-11-30 03:25:12",
+    "Gerado":  "2026-11-30 03:27:04",
+    "Data":  "2026-11-30 03:27"
 }
