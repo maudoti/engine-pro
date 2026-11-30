@@ -5,13 +5,13 @@
     "N48":  2336,
     "Recentes":  [
                      {
-                         "Data":  "2026-11-30 20:34:58",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 16 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-11-30 20:46",
+                         "Texto":  "Nova versão 4.50.532 publicada: Correções e melhorias",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-11-30 20:34:24",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-11-30 20:34:58",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 16 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -20,8 +20,8 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-11-30 19:59:56",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 44 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-11-30 20:34:24",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
@@ -30,9 +30,9 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-11-30 19:28:16",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Bloco consolidado virtualcameraservice.exe travando em notebook Lenovo: Lenov...",
-                         "Nivel":  "ok"
+                         "Data":  "2026-11-30 19:59:56",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 44 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "",
@@ -40,14 +40,14 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-11-30 18:21:07",
-                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
+                         "Data":  "2026-11-30 19:28:16",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Bloco consolidado virtualcameraservice.exe travando em notebook Lenovo: Lenov...",
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-11-30 17:13",
-                         "Texto":  "Nova versão 4.50.531 publicada: Correções e melhorias",
-                         "Nivel":  "info"
+                         "Data":  "2026-11-30 18:21:07",
+                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-11-30 13:21:33",
@@ -76,23 +76,23 @@
                   68,
                   20,
                   20,
-                  12,
-                  8,
+                  13,
+                  7,
                   58,
                   48,
                   48,
-                  93,
-                  22,
+                  94,
+                  21,
                   8,
                   54,
                   44,
-                  8,
-                  29,
+                  10,
+                  27,
                   16,
                   16,
                   57,
-                  34,
-                  54,
+                  37,
+                  51,
                   105,
                   48,
                   93,
@@ -116,6 +116,6 @@
                   30
               ],
     "Ultima":  "2026-11-30 20:34:58",
-    "Gerado":  "2026-11-30 20:46:31",
-    "Data":  "2026-11-30 20:46"
+    "Gerado":  "2026-11-30 20:47:04",
+    "Data":  "2026-11-30 20:47"
 }
