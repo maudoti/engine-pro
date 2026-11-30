@@ -5,13 +5,13 @@
     "N48":  2293,
     "Recentes":  [
                      {
-                         "Data":  "2026-11-30 17:00:08",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 2 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-11-30 17:13",
+                         "Texto":  "Nova versão 4.50.531 publicada: Correções e melhorias",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-11-30 16:59:56",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 40 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-11-30 17:00:08",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 2 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -20,8 +20,8 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-11-30 16:59:33",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-11-30 16:59:56",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 40 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -30,8 +30,8 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-11-30 15:15",
-                         "Texto":  "Nova versão 4.50.530 publicada: Correções e melhorias",
+                         "Data":  "2026-11-30 16:59:33",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
@@ -68,18 +68,18 @@
     "Horas":  [
                   67,
                   23,
-                  8,
-                  101,
-                  47,
-                  21,
-                  26,
+                  22,
+                  87,
+                  67,
+                  1,
                   61,
+                  26,
                   38,
                   40,
                   50,
-                  46,
+                  50,
                   20,
-                  16,
+                  12,
                   12,
                   38,
                   48,
@@ -95,17 +95,17 @@
                   16,
                   43,
                   44,
-                  22,
+                  27,
                   96,
-                  69,
-                  89,
-                  50,
+                  64,
+                  93,
+                  46,
                   35,
                   185,
-                  142,
-                  118,
-                  52,
-                  98,
+                  156,
+                  104,
+                  54,
+                  96,
                   6,
                   10,
                   25,
@@ -116,6 +116,6 @@
                   42
               ],
     "Ultima":  "2026-11-30 17:00:08",
-    "Gerado":  "2026-11-30 17:13:41",
-    "Data":  "2026-11-30 17:13"
+    "Gerado":  "2026-11-30 17:17:05",
+    "Data":  "2026-11-30 17:17"
 }
