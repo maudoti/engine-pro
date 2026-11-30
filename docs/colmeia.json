@@ -2,16 +2,16 @@
     "Resolvidos":  691,
     "Conhecimentos":  3750,
     "Pesquisas":  39863,
-    "N48":  2044,
+    "N48":  2041,
     "Recentes":  [
                      {
-                         "Data":  "2026-11-30 01:21:54",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 32 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-11-30 01:26",
+                         "Texto":  "Nova versão 4.50.524 publicada: Correções e melhorias",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-11-30 01:21:15",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-11-30 01:21:54",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 32 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -20,9 +20,9 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-11-30 01:06:38",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Autodesk Desktop Licensing Service caindo ou com falha de logon (SCM 7000, 70...",
-                         "Nivel":  "ok"
+                         "Data":  "2026-11-30 01:21:15",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "",
@@ -30,8 +30,8 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-11-30 01:06:37",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Outlook novo e WebView2: separar o ciclo normal dos processos da falha real",
+                         "Data":  "2026-11-30 01:06:38",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Autodesk Desktop Licensing Service caindo ou com falha de logon (SCM 7000, 70...",
                          "Nivel":  "ok"
                      },
                      {
@@ -41,13 +41,13 @@
                      },
                      {
                          "Data":  "2026-11-30 01:06:37",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: HAL 20 e 21 com status 0xC00000BB: firmware sem o método de Hora e Alarme ACPI",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Outlook novo e WebView2: separar o ciclo normal dos processos da falha real",
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-11-30 01:01",
-                         "Texto":  "Nova versão 4.50.523 publicada: Correções e melhorias",
-                         "Nivel":  "info"
+                         "Data":  "2026-11-30 01:06:37",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: HAL 20 e 21 com status 0xC00000BB: firmware sem o método de Hora e Alarme ACPI",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-11-30 00:45:26",
@@ -61,18 +61,18 @@
                      }
                  ],
     "Horas":  [
-                  65,
-                  65,
-                  54,
-                  88,
+                  61,
+                  68,
+                  52,
+                  87,
                   68,
                   45,
                   58,
                   38,
                   34,
                   34,
-                  34,
-                  47,
+                  35,
+                  46,
                   19,
                   44,
                   30,
@@ -87,15 +87,15 @@
                   29,
                   44,
                   40,
-                  58,
-                  36,
-                  16,
-                  20,
+                  61,
+                  33,
+                  17,
+                  19,
                   8,
-                  42,
-                  62,
-                  39,
-                  104,
+                  48,
+                  58,
+                  41,
+                  100,
                   12,
                   14,
                   38,
@@ -111,6 +111,6 @@
                   64
               ],
     "Ultima":  "2026-11-30 01:21:54",
-    "Gerado":  "2026-11-30 01:26:34",
-    "Data":  "2026-11-30 01:26"
+    "Gerado":  "2026-11-30 01:27:04",
+    "Data":  "2026-11-30 01:27"
 }
