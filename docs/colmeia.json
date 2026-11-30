@@ -1,17 +1,17 @@
 {
     "Resolvidos":  691,
-    "Conhecimentos":  3762,
-    "Pesquisas":  39940,
-    "N48":  2073,
+    "Conhecimentos":  3773,
+    "Pesquisas":  39965,
+    "N48":  2081,
     "Recentes":  [
                      {
-                         "Data":  "2026-11-30 02:16:56",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-11-30 02:26:42",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 29 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-11-30 02:16:56",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 4 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-11-30 02:26:17",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
@@ -20,18 +20,18 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-11-30 01:55:59",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 105 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-11-30 02:21:54",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Onde ler o resultado do teste de memória do Windows",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 214 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 239 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-11-30 01:53:25",
-                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
+                         "Data":  "2026-11-30 02:21:54",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Usuário entra com perfil temporário",
                          "Nivel":  "ok"
                      },
                      {
@@ -40,77 +40,77 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-11-30 01:26",
-                         "Texto":  "Nova versão 4.50.524 publicada: Correções e melhorias",
+                         "Data":  "2026-11-30 02:21:53",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Computador engasgando com WmiPrvSE no topo do consumo",
+                         "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "2026-11-30 01:55:59",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 105 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-11-30 01:06:38",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Autodesk Desktop Licensing Service caindo ou com falha de logon (SCM 7000, 70...",
+                         "Data":  "2026-11-30 01:53:25",
+                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-11-30 01:06:37",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: HAL 20 e 21 com status 0xC00000BB: firmware sem o método de Hora e Alarme ACPI",
-                         "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-11-30 01:06:37",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Outlook novo e WebView2: separar o ciclo normal dos processos da falha real",
-                         "Nivel":  "ok"
+                         "Data":  "2026-11-30 01:26",
+                         "Texto":  "Nova versão 4.50.524 publicada: Correções e melhorias",
+                         "Nivel":  "info"
                      }
                  ],
     "Horas":  [
                   68,
+                  52,
+                  87,
                   68,
-                  74,
-                  69,
-                  58,
+                  45,
                   58,
                   38,
                   34,
                   34,
-                  17,
-                  64,
-                  18,
+                  35,
+                  46,
+                  19,
                   44,
-                  16,
                   30,
+                  15,
                   67,
                   23,
-                  22,
-                  87,
+                  29,
+                  80,
                   67,
-                  1,
+                  2,
                   61,
-                  26,
-                  38,
+                  29,
+                  44,
                   40,
-                  50,
-                  50,
-                  20,
-                  12,
-                  12,
-                  38,
+                  61,
+                  33,
+                  17,
+                  19,
+                  8,
                   48,
-                  48,
-                  111,
-                  18,
+                  58,
+                  41,
+                  100,
+                  12,
                   14,
                   38,
                   40,
-                  28,
-                  17,
-                  24,
+                  32,
+                  21,
+                  16,
                   16,
                   43,
                   44,
-                  27,
-                  96,
+                  44,
+                  95,
                   64,
-                  93
+                  102
               ],
-    "Ultima":  "2026-11-30 02:16:56",
-    "Gerado":  "2026-11-30 02:17:04",
-    "Data":  "2026-11-30 02:17"
+    "Ultima":  "2026-11-30 02:26:42",
+    "Gerado":  "2026-11-30 02:27:05",
+    "Data":  "2026-11-30 02:27"
 }
