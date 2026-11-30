@@ -1,17 +1,17 @@
 {
     "Resolvidos":  691,
     "Conhecimentos":  3762,
-    "Pesquisas":  39936,
-    "N48":  2069,
+    "Pesquisas":  39940,
+    "N48":  2073,
     "Recentes":  [
                      {
-                         "Data":  "2026-11-30 01:55:59",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 105 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-11-30 02:16:56",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-11-30 01:55:32",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-11-30 02:16:56",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 4 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -20,24 +20,29 @@
                          "Nivel":  "ok"
                      },
                      {
+                         "Data":  "2026-11-30 01:55:59",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 105 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "Hoje a IA já fez 214 pesquisas em bases técnicas",
+                         "Nivel":  "info"
+                     },
+                     {
                          "Data":  "2026-11-30 01:53:25",
                          "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
                          "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 210 pesquisas em bases técnicas",
-                         "Nivel":  "info"
+                         "Texto":  "691 problemas resolvidos sozinha pela IA desde o início",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-11-30 01:26",
                          "Texto":  "Nova versão 4.50.524 publicada: Correções e melhorias",
                          "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "",
-                         "Texto":  "691 problemas resolvidos sozinha pela IA desde o início",
-                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-11-30 01:06:38",
@@ -46,71 +51,66 @@
                      },
                      {
                          "Data":  "2026-11-30 01:06:37",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Outlook novo e WebView2: separar o ciclo normal dos processos da falha real",
-                         "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-11-30 01:06:37",
                          "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: HAL 20 e 21 com status 0xC00000BB: firmware sem o método de Hora e Alarme ACPI",
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-11-30 00:45:26",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 105 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-11-30 01:06:37",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Outlook novo e WebView2: separar o ciclo normal dos processos da falha real",
+                         "Nivel":  "ok"
                      }
                  ],
     "Horas":  [
-                  51,
                   68,
-                  90,
-                  60,
                   68,
+                  74,
+                  69,
+                  58,
                   58,
                   38,
                   34,
-                  17,
                   34,
+                  17,
                   64,
                   18,
-                  16,
                   44,
-                  30,
-                  34,
-                  56,
-                  8,
-                  101,
-                  33,
-                  35,
-                  2,
-                  81,
-                  42,
-                  30,
-                  50,
-                  53,
-                  23,
                   16,
+                  30,
+                  67,
+                  23,
+                  22,
+                  87,
+                  67,
+                  1,
+                  61,
+                  26,
+                  38,
+                  40,
+                  50,
+                  50,
+                  20,
+                  12,
                   12,
                   38,
                   48,
                   48,
                   111,
-                  12,
-                  20,
-                  10,
-                  48,
-                  48,
+                  18,
+                  14,
+                  38,
+                  40,
+                  28,
                   17,
+                  24,
                   16,
-                  16,
-                  29,
+                  43,
                   44,
-                  44,
-                  44,
-                  121,
-                  89
+                  27,
+                  96,
+                  64,
+                  93
               ],
-    "Ultima":  "2026-11-30 01:55:59",
-    "Gerado":  "2026-11-30 02:07:04",
-    "Data":  "2026-11-30 02:07"
+    "Ultima":  "2026-11-30 02:16:56",
+    "Gerado":  "2026-11-30 02:17:04",
+    "Data":  "2026-11-30 02:17"
 }
