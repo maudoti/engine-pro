@@ -1,17 +1,17 @@
 {
     "Resolvidos":  691,
-    "Conhecimentos":  3808,
+    "Conhecimentos":  3809,
     "Pesquisas":  40492,
-    "N48":  2288,
+    "N48":  2273,
     "Recentes":  [
+                     {
+                         "Data":  "2026-11-30 07:30:41",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Bloco consolidado WHEA-Logger: erro corrigido x erro fatal e o que fazer em c...",
+                         "Nivel":  "ok"
+                     },
                      {
                          "Data":  "2026-11-30 07:22:11",
                          "Texto":  "A IA com aprendizado em COLMEIA fez 26 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-11-30 07:21:44",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
@@ -20,8 +20,8 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-11-30 06:56:36",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 156 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-11-30 07:21:44",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
@@ -30,9 +30,9 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-11-30 05:20:58",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: NET 8 e .NET 9 (inclusive o Windows Desktop Runtime) fora do suporte desde 10...",
-                         "Nivel":  "ok"
+                         "Data":  "2026-11-30 06:56:36",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 156 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "",
@@ -41,12 +41,12 @@
                      },
                      {
                          "Data":  "2026-11-30 05:20:58",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Chrome 158 (Stable desde 17/11/2026) e Edge 159 (próxima versão Stable) desli...",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: NET 8 e .NET 9 (inclusive o Windows Desktop Runtime) fora do suporte desde 10...",
                          "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-11-30 05:20:58",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Assinatura NTLM obrigatória no cliente (KB5135557, CVE-2026-118737) a partir...",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Chrome 158 (Stable desde 17/11/2026) e Edge 159 (próxima versão Stable) desli...",
                          "Nivel":  "ok"
                      },
                      {
@@ -61,56 +61,56 @@
                      }
                  ],
     "Horas":  [
-                  58,
-                  38,
+                  47,
                   34,
-                  34,
-                  35,
-                  46,
-                  19,
-                  44,
-                  30,
-                  15,
-                  67,
-                  23,
+                  39,
                   29,
-                  80,
-                  67,
+                  70,
+                  20,
+                  21,
+                  33,
+                  30,
+                  26,
+                  56,
+                  30,
+                  22,
+                  84,
+                  63,
                   2,
                   61,
-                  29,
-                  44,
-                  40,
-                  61,
                   33,
-                  17,
-                  19,
-                  8,
-                  48,
-                  58,
-                  41,
-                  100,
-                  12,
-                  14,
-                  38,
                   40,
-                  32,
+                  40,
+                  74,
+                  20,
+                  20,
+                  16,
+                  8,
+                  58,
+                  48,
+                  48,
+                  93,
+                  18,
+                  12,
+                  54,
+                  41,
+                  11,
                   21,
-                  16,
-                  16,
-                  43,
+                  24,
+                  8,
+                  45,
+                  42,
                   44,
-                  44,
-                  95,
+                  111,
                   64,
-                  102,
+                  93,
                   35,
-                  34,
-                  198,
+                  60,
+                  191,
                   156,
-                  104
+                  78
               ],
     "Ultima":  "2026-11-30 07:22:11",
-    "Gerado":  "2026-11-30 07:27:04",
-    "Data":  "2026-11-30 07:27"
+    "Gerado":  "2026-11-30 07:37:05",
+    "Data":  "2026-11-30 07:37"
 }
