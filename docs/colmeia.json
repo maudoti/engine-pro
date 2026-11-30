@@ -1,18 +1,18 @@
 {
     "Resolvidos":  691,
-    "Conhecimentos":  3791,
-    "Pesquisas":  40067,
-    "N48":  2021,
+    "Conhecimentos":  3805,
+    "Pesquisas":  40154,
+    "N48":  2093,
     "Recentes":  [
                      {
-                         "Data":  "2026-11-30 04:37:02",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
-                         "Nivel":  "info"
+                         "Data":  "2026-11-30 04:46:24",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Inicialização lenta",
+                         "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-11-30 04:37:02",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 53 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-11-30 04:46:24",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Revit congelou 3 vezes nesta semana",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
@@ -20,19 +20,19 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-11-30 04:20:25",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Revisão",
+                         "Data":  "2026-11-30 04:46:19",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Relógio sem sincronizar há tempo (6x em 7 dias)",
                          "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 341 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 428 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-11-30 04:20:25",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Revisão",
-                         "Nivel":  "ok"
+                         "Data":  "2026-11-30 04:45:50",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 140 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "",
@@ -40,9 +40,9 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-11-30 04:20:24",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Revisão",
-                         "Nivel":  "ok"
+                         "Data":  "2026-11-30 04:39:30",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-11-30 04:19:30",
@@ -62,55 +62,55 @@
                  ],
     "Horas":  [
                   60,
-                  61,
-                  52,
+                  57,
+                  41,
                   47,
+                  51,
                   34,
-                  39,
-                  29,
-                  70,
-                  20,
-                  21,
-                  33,
+                  34,
+                  55,
+                  18,
+                  25,
+                  41,
+                  18,
                   30,
-                  26,
-                  56,
-                  30,
+                  72,
+                  10,
                   22,
-                  84,
-                  63,
+                  113,
+                  34,
                   2,
-                  61,
-                  33,
+                  69,
+                  25,
+                  50,
                   40,
-                  40,
-                  74,
+                  68,
                   20,
                   20,
-                  16,
-                  8,
+                  13,
+                  7,
                   58,
                   48,
                   48,
-                  93,
-                  18,
-                  12,
-                  54,
-                  41,
-                  11,
+                  94,
                   21,
-                  24,
                   8,
-                  45,
-                  42,
+                  54,
                   44,
-                  111,
-                  64,
+                  10,
+                  27,
+                  16,
+                  16,
+                  57,
+                  37,
+                  51,
+                  105,
+                  48,
                   93,
                   35,
-                  60
+                  147
               ],
-    "Ultima":  "2026-11-30 04:37:02",
-    "Gerado":  "2026-11-30 04:37:05",
-    "Data":  "2026-11-30 04:37"
+    "Ultima":  "2026-11-30 04:45:50",
+    "Gerado":  "2026-11-30 04:47:05",
+    "Data":  "2026-11-30 04:47"
 }
