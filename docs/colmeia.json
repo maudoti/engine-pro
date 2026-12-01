@@ -1,17 +1,17 @@
 {
     "Resolvidos":  726,
-    "Conhecimentos":  3900,
-    "Pesquisas":  41449,
-    "N48":  2470,
+    "Conhecimentos":  3908,
+    "Pesquisas":  41475,
+    "N48":  2486,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-01 02:52:01",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 100 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-01 03:17:02",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-01 02:51:44",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-01 03:17:02",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 26 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -20,18 +20,18 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-01 02:02:17",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: AdobeCollabSync fechando sem parar",
+                         "Data":  "2026-12-01 03:10:34",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Evento 1003 da origem CodexSandboxService.OpenAI.Codex: componente de isolame...",
                          "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 313 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 339 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-01 02:02:16",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Disco que para de responder",
+                         "Data":  "2026-12-01 03:10:34",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Brother BrLog 1001 \"STI BrtSTI: FindPushAwareAppName:: Invalid Arg\" milhares...",
                          "Nivel":  "ok"
                      },
                      {
@@ -40,13 +40,13 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-01 02:02:16",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: OneDrive pausado sozinho por rede limitada ou economia de bateria",
+                         "Data":  "2026-12-01 03:10:34",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Windows Update 0x8024200B (WU_E_UH_INSTALLERFAILURE) em \"Intel Corporation Ex...",
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-01 01:51:18",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 113 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-01 02:52:01",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 100 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -67,55 +67,55 @@
                  ],
     "Horas":  [
                   50,
-                  53,
-                  23,
-                  16,
+                  50,
+                  20,
+                  12,
                   12,
                   38,
                   48,
                   48,
                   111,
-                  12,
-                  20,
-                  10,
-                  48,
-                  48,
+                  18,
+                  14,
+                  38,
+                  40,
+                  28,
                   17,
+                  24,
                   16,
-                  16,
-                  29,
+                  43,
                   44,
-                  44,
-                  44,
-                  121,
-                  89,
-                  50,
+                  27,
+                  96,
+                  64,
+                  93,
+                  46,
                   35,
-                  162,
-                  153,
-                  130,
-                  52,
-                  84,
-                  20,
+                  185,
+                  156,
+                  104,
+                  54,
+                  96,
+                  6,
                   10,
                   25,
-                  17,
-                  31,
+                  26,
+                  22,
                   61,
                   42,
                   42,
                   21,
                   96,
                   30,
-                  45,
-                  78,
-                  12,
-                  33,
-                  89,
+                  100,
+                  27,
+                  8,
+                  50,
+                  90,
                   123,
-                  72
+                  80
               ],
-    "Ultima":  "2026-12-01 02:52:01",
-    "Gerado":  "2026-12-01 03:07:05",
-    "Data":  "2026-12-01 03:07"
+    "Ultima":  "2026-12-01 03:17:02",
+    "Gerado":  "2026-12-01 03:17:05",
+    "Data":  "2026-12-01 03:17"
 }
