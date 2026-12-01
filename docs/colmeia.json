@@ -1,22 +1,32 @@
 {
     "Resolvidos":  726,
     "Conhecimentos":  3872,
-    "Pesquisas":  41097,
-    "N48":  2341,
+    "Pesquisas":  41098,
+    "N48":  2338,
     "Recentes":  [
                      {
-                         "Data":  "2026-11-30 21:12:30",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 85 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-11-30 21:11:25",
+                         "Data":  "2026-11-30 21:36:39",
                          "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
+                         "Data":  "2026-11-30 21:36:39",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 86 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
+                     },
+                     {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 1371 pesquisas em bases técnicas",
+                         "Texto":  "Agora: a IA está pesquisando em bases técnicas de diversos países",
+                         "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "2026-11-30 21:33",
+                         "Texto":  "Nova versão 4.50.533 publicada: Correções e melhorias",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "Hoje a IA já fez 1372 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
@@ -28,11 +38,6 @@
                          "Data":  "",
                          "Texto":  "726 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-11-30 20:46",
-                         "Texto":  "Nova versão 4.50.532 publicada: Correções e melhorias",
-                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-11-30 20:34:58",
@@ -61,7 +66,7 @@
                      }
                  ],
     "Horas":  [
-                  67,
+                  63,
                   2,
                   61,
                   33,
@@ -76,41 +81,41 @@
                   48,
                   48,
                   93,
-                  12,
                   18,
-                  49,
-                  25,
-                  32,
+                  12,
+                  54,
+                  41,
+                  11,
                   21,
-                  16,
-                  16,
-                  43,
-                  44,
+                  24,
+                  8,
+                  45,
+                  42,
                   44,
                   111,
-                  49,
-                  101,
-                  35,
                   64,
-                  194,
-                  134,
-                  100,
+                  93,
+                  35,
+                  60,
+                  191,
+                  156,
+                  78,
                   52,
-                  72,
-                  8,
+                  75,
+                  5,
                   10,
                   36,
-                  13,
-                  33,
+                  24,
+                  22,
                   71,
-                  27,
-                  36,
-                  87,
+                  42,
+                  37,
+                  71,
                   45,
-                  19,
-                  96
+                  30,
+                  86
               ],
-    "Ultima":  "2026-11-30 21:12:30",
-    "Gerado":  "2026-11-30 21:33:39",
-    "Data":  "2026-11-30 21:33"
+    "Ultima":  "2026-11-30 21:36:39",
+    "Gerado":  "2026-11-30 21:37:05",
+    "Data":  "2026-11-30 21:37"
 }
