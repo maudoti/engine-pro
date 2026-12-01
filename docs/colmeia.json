@@ -1,17 +1,17 @@
 {
-    "Resolvidos":  726,
+    "Resolvidos":  739,
     "Conhecimentos":  3920,
     "Pesquisas":  42171,
     "N48":  3038,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-01 07:55:25",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 86 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-01 08:03:09",
+                         "Texto":  "Um novo computador entrou na COLMEIA e já aprende com todos",
+                         "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-01 07:55:06",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-01 07:55:25",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 86 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -20,8 +20,8 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-01 06:54:04",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 215 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-01 07:55:06",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
@@ -30,18 +30,18 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-01 05:15:03",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Foxit PDF Reader 2026.2.1.39815 e anteriores",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-01 06:54:04",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 215 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "726 problemas resolvidos sozinha pela IA desde o início",
+                         "Texto":  "739 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-01 05:15:03",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: FortiClient Windows 7.2.0 a 7.2.14 e 7.4.0 a 7.4.7 com o serviço FortiPAM",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Foxit PDF Reader 2026.2.1.39815 e anteriores",
                          "Nivel":  "ok"
                      },
                      {
@@ -50,67 +50,67 @@
                          "Nivel":  "ok"
                      },
                      {
+                         "Data":  "2026-12-01 05:15:03",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: FortiClient Windows 7.2.0 a 7.2.14 e 7.4.0 a 7.4.7 com o serviço FortiPAM",
+                         "Nivel":  "ok"
+                     },
+                     {
                          "Data":  "2026-12-01 00:00",
                          "Texto":  "Nova versão 4.50.536 publicada: Correções e melhorias",
                          "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-11-30 13:21:33",
-                         "Texto":  "Um novo computador entrou na COLMEIA e já aprende com todos",
-                         "Nivel":  "ok"
                      }
                  ],
     "Horas":  [
-                  37,
-                  29,
-                  60,
-                  32,
-                  99,
+                  38,
+                  48,
+                  48,
+                  111,
+                  12,
+                  20,
+                  11,
+                  47,
+                  48,
+                  17,
                   16,
-                  8,
-                  54,
-                  44,
-                  21,
                   16,
-                  16,
-                  16,
-                  57,
-                  44,
-                  44,
-                  105,
-                  105,
+                  30,
                   43,
-                  35,
-                  142,
-                  154,
-                  156,
-                  52,
-                  57,
                   44,
-                  5,
+                  44,
+                  121,
+                  89,
+                  50,
+                  35,
+                  162,
+                  153,
+                  130,
+                  52,
+                  84,
+                  20,
+                  10,
+                  25,
+                  18,
+                  30,
+                  61,
+                  42,
+                  42,
+                  21,
+                  96,
+                  30,
+                  45,
+                  78,
+                  12,
                   33,
-                  13,
-                  24,
-                  60,
-                  38,
-                  38,
-                  41,
-                  81,
-                  30,
-                  30,
-                  108,
-                  8,
-                  8,
-                  100,
-                  113,
-                  100,
-                  81,
-                  125,
+                  89,
+                  123,
+                  72,
+                  94,
+                  155,
                   215,
-                  215,
+                  172,
                   86
               ],
     "Ultima":  "2026-12-01 07:55:25",
-    "Gerado":  "2026-12-01 07:57:05",
-    "Data":  "2026-12-01 07:57"
+    "Gerado":  "2026-12-01 08:07:08",
+    "Data":  "2026-12-01 08:07"
 }
