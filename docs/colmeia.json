@@ -5,13 +5,13 @@
     "N48":  3120,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-01 17:49:45",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 75 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-01 17:58",
+                         "Texto":  "Nova versão 4.50.542 publicada: Correções e melhorias",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-01 17:49:23",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-01 17:49:45",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 75 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -20,9 +20,9 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-01 17:47:25",
-                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-01 17:49:23",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "",
@@ -30,13 +30,18 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-01 17:37:44",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Estabilidade do Windows baixa (1,6 de 10)",
+                         "Data":  "2026-12-01 17:47:25",
+                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
                          "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
                          "Texto":  "777 problemas resolvidos sozinha pela IA desde o início",
+                         "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "2026-12-01 17:37:44",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Estabilidade do Windows baixa (1,6 de 10)",
                          "Nivel":  "ok"
                      },
                      {
@@ -48,11 +53,6 @@
                          "Data":  "2026-12-01 17:37:42",
                          "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Inicialização lenta",
                          "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-12-01 17:20",
-                         "Texto":  "Nova versão 4.50.541 publicada: Correções e melhorias",
-                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-01 16:37:48",
@@ -68,54 +68,54 @@
     "Horas":  [
                   16,
                   16,
-                  16,
-                  57,
+                  29,
                   44,
                   44,
-                  105,
-                  105,
-                  43,
+                  44,
+                  121,
+                  89,
+                  50,
                   35,
-                  147,
-                  149,
-                  156,
+                  162,
+                  153,
+                  130,
                   52,
-                  64,
-                  37,
-                  5,
+                  84,
+                  20,
+                  10,
+                  25,
+                  17,
+                  31,
+                  61,
+                  42,
+                  42,
+                  21,
+                  96,
+                  30,
+                  45,
+                  78,
+                  12,
                   33,
-                  13,
-                  24,
-                  68,
-                  36,
-                  37,
-                  36,
-                  81,
-                  30,
-                  30,
-                  108,
-                  8,
-                  8,
-                  100,
-                  113,
-                  100,
-                  83,
+                  89,
                   123,
+                  72,
+                  94,
+                  155,
                   215,
-                  215,
+                  172,
                   86,
-                  74,
-                  67,
-                  24,
-                  39,
+                  123,
+                  20,
+                  28,
+                  33,
                   43,
                   34,
                   34,
-                  60,
-                  32,
+                  63,
+                  29,
                   75
               ],
     "Ultima":  "2026-12-01 17:49:45",
-    "Gerado":  "2026-12-01 17:57:49",
-    "Data":  "2026-12-01 17:57"
+    "Gerado":  "2026-12-01 18:07:05",
+    "Data":  "2026-12-01 18:07"
 }
