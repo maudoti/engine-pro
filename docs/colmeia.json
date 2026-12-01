@@ -1,16 +1,16 @@
 {
     "Resolvidos":  726,
-    "Conhecimentos":  3873,
-    "Pesquisas":  41236,
-    "N48":  2342,
+    "Conhecimentos":  3877,
+    "Pesquisas":  41254,
+    "N48":  2347,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-01 00:56:42",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 100 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-01 01:04:03",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 18 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-01 00:56:27",
+                         "Data":  "2026-12-01 01:03:42",
                          "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
@@ -20,18 +20,18 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-01 00:00",
-                         "Texto":  "Nova versão 4.50.536 publicada: Correções e melhorias",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-01 00:57:11",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Eventos 7000 e 7009 do Gerenciador de Serviços: órfão, lento ou parado",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 100 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 118 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-11-30 23:52:55",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Excel travou várias vezes nesta semana",
+                         "Data":  "2026-12-01 00:57:10",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Processador limitado pelo firmware (Kernel-Processor-Power 37) como sinal pre...",
                          "Nivel":  "ok"
                      },
                      {
@@ -40,8 +40,18 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-11-30 23:32:30",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 8 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-01 00:57:10",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Perflib 1023: contador de desempenho do SysMain que não carrega",
+                         "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "2026-12-01 00:56:42",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 100 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "2026-12-01 00:00",
+                         "Texto":  "Nova versão 4.50.536 publicada: Correções e melhorias",
                          "Nivel":  "info"
                      },
                      {
@@ -50,72 +60,62 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-11-30 19:28:16",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Bloco consolidado virtualcameraservice.exe travando em notebook Lenovo: Lenov...",
-                         "Nivel":  "ok"
-                     },
-                     {
                          "Data":  "2026-11-30 13:21:33",
                          "Texto":  "Um novo computador entrou na COLMEIA e já aprende com todos",
-                         "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-11-30 11:01:45",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: trava virtualcameraservice.exe",
                          "Nivel":  "ok"
                      }
                  ],
     "Horas":  [
-                  25,
+                  42,
+                  30,
                   50,
-                  50,
-                  62,
+                  53,
+                  23,
+                  16,
+                  12,
+                  38,
+                  48,
+                  48,
+                  111,
+                  12,
                   20,
+                  10,
+                  48,
+                  48,
+                  17,
                   16,
                   16,
-                  37,
                   29,
-                  60,
-                  32,
-                  99,
-                  16,
-                  8,
-                  54,
-                  44,
-                  21,
-                  16,
-                  16,
-                  16,
-                  57,
                   44,
                   44,
-                  105,
-                  105,
-                  43,
+                  44,
+                  121,
+                  89,
+                  50,
                   35,
-                  142,
-                  154,
-                  156,
+                  162,
+                  153,
+                  130,
                   52,
-                  57,
-                  44,
-                  5,
+                  84,
+                  20,
+                  10,
+                  25,
+                  17,
+                  31,
+                  61,
+                  42,
+                  42,
+                  21,
+                  96,
+                  30,
+                  45,
+                  78,
+                  12,
                   33,
-                  13,
-                  24,
-                  60,
-                  38,
-                  38,
-                  41,
-                  81,
-                  30,
-                  30,
-                  108,
-                  8,
-                  8,
-                  100
+                  89
               ],
-    "Ultima":  "2026-12-01 00:56:42",
-    "Gerado":  "2026-12-01 00:57:04",
-    "Data":  "2026-12-01 00:57"
+    "Ultima":  "2026-12-01 01:04:03",
+    "Gerado":  "2026-12-01 01:07:05",
+    "Data":  "2026-12-01 01:07"
 }
