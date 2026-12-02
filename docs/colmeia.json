@@ -1,18 +1,18 @@
 {
     "Resolvidos":  782,
     "Conhecimentos":  4065,
-    "Pesquisas":  43286,
-    "N48":  3300,
+    "Pesquisas":  43310,
+    "N48":  3324,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-02 02:53:52",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Travada por disco lento: o número que prova",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-02 03:12:20",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 24 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-02 02:53:52",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Tela azul 0x50 com o módulo wsddpp.sys",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-02 03:11:59",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "",
@@ -21,18 +21,18 @@
                      },
                      {
                          "Data":  "2026-12-02 02:53:52",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Certificados do Secure Boot vencidos (evento 1801)",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Travada por disco lento: o número que prova",
                          "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 348 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 372 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-02 02:53:10",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 83 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-02 02:53:52",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Tela azul 0x50 com o módulo wsddpp.sys",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
@@ -40,13 +40,13 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-02 02:52:43",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-02 02:53:52",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Certificados do Secure Boot vencidos (evento 1801)",
+                         "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-02 01:59:59",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 150 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-02 02:53:10",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 83 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -67,55 +67,55 @@
                  ],
     "Horas":  [
                   35,
-                  162,
-                  153,
-                  130,
-                  52,
-                  84,
-                  20,
+                  185,
+                  156,
+                  104,
+                  54,
+                  96,
+                  6,
                   10,
                   25,
-                  17,
-                  31,
+                  26,
+                  22,
                   61,
                   42,
                   42,
                   21,
                   96,
                   30,
-                  45,
-                  78,
-                  12,
-                  33,
-                  89,
+                  100,
+                  27,
+                  8,
+                  50,
+                  90,
                   123,
+                  80,
                   72,
-                  94,
-                  155,
+                  194,
                   215,
-                  172,
-                  86,
+                  151,
+                  64,
                   123,
-                  20,
-                  28,
+                  31,
+                  17,
                   33,
                   43,
-                  34,
-                  34,
-                  63,
-                  29,
+                  51,
+                  17,
                   75,
-                  45,
+                  34,
+                  79,
+                  24,
                   44,
-                  26,
-                  93,
+                  92,
+                  27,
                   54,
-                  23,
-                  120,
-                  156,
-                  72
+                  87,
+                  84,
+                  128,
+                  96
               ],
-    "Ultima":  "2026-12-02 02:53:10",
-    "Gerado":  "2026-12-02 03:07:04",
-    "Data":  "2026-12-02 03:07"
+    "Ultima":  "2026-12-02 03:12:20",
+    "Gerado":  "2026-12-02 03:17:04",
+    "Data":  "2026-12-02 03:17"
 }
