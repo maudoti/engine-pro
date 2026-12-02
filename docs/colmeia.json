@@ -2,16 +2,16 @@
     "Resolvidos":  788,
     "Conhecimentos":  4129,
     "Pesquisas":  43748,
-    "N48":  3132,
+    "N48":  3129,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-02 09:18:58",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 64 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-02 09:31",
+                         "Texto":  "Nova versão 4.50.551 publicada: Correções e melhorias",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-02 09:18:38",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-02 09:18:58",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 64 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -20,9 +20,9 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-02 08:49:58",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Awcc congelou 6 vezes nesta semana",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-02 09:18:38",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "",
@@ -30,13 +30,18 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-02 08:49:57",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Inicialização lenta",
+                         "Data":  "2026-12-02 08:49:58",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Awcc congelou 6 vezes nesta semana",
                          "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
                          "Texto":  "788 problemas resolvidos sozinha pela IA desde o início",
+                         "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "2026-12-02 08:49:57",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Inicialização lenta",
                          "Nivel":  "ok"
                      },
                      {
@@ -47,11 +52,6 @@
                      {
                          "Data":  "2026-12-02 08:49:02",
                          "Texto":  "A IA com aprendizado em COLMEIA fez 7 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-12-02 08:42",
-                         "Texto":  "Nova versão 4.50.550 publicada: Correções e melhorias",
                          "Nivel":  "info"
                      },
                      {
@@ -66,56 +66,56 @@
                      }
                  ],
     "Horas":  [
-                  8,
+                  5,
                   10,
                   36,
-                  13,
-                  33,
-                  55,
-                  37,
+                  24,
+                  22,
+                  71,
                   42,
-                  87,
+                  37,
+                  71,
                   45,
-                  15,
-                  100,
-                  27,
-                  8,
-                  68,
-                  90,
-                  123,
-                  90,
-                  62,
-                  219,
-                  215,
-                  129,
+                  30,
                   86,
-                  80,
-                  38,
-                  16,
+                  26,
+                  12,
+                  82,
+                  73,
+                  122,
+                  90,
+                  109,
+                  196,
+                  215,
+                  105,
+                  86,
+                  92,
+                  30,
+                  12,
                   53,
                   34,
                   34,
-                  59,
-                  33,
-                  34,
-                  81,
+                  77,
+                  29,
+                  49,
+                  52,
                   44,
                   44,
                   70,
                   54,
                   50,
                   64,
-                  112,
-                  148,
-                  73,
-                  105,
-                  91,
-                  126,
-                  16,
+                  114,
+                  146,
+                  96,
+                  122,
+                  61,
+                  120,
+                  12,
                   8,
                   67
               ],
     "Ultima":  "2026-12-02 09:18:58",
-    "Gerado":  "2026-12-02 09:31:43",
-    "Data":  "2026-12-02 09:31"
+    "Gerado":  "2026-12-02 09:37:05",
+    "Data":  "2026-12-02 09:37"
 }
