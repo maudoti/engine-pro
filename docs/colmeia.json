@@ -1,18 +1,18 @@
 {
     "Resolvidos":  782,
-    "Conhecimentos":  4052,
-    "Pesquisas":  43262,
-    "N48":  3290,
+    "Conhecimentos":  4065,
+    "Pesquisas":  43286,
+    "N48":  3307,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-02 02:31:30",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 59 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-02 02:53:52",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Travada por disco lento: o número que prova",
+                         "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-02 02:30:51",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-02 02:53:52",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Tela azul 0x50 com o módulo wsddpp.sys",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
@@ -20,19 +20,19 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-02 01:59:59",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 150 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-02 02:53:52",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Certificados do Secure Boot vencidos (evento 1801)",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 324 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 348 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-02 01:57:52",
-                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-02 02:53:10",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 83 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "",
@@ -40,18 +40,18 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-02 01:42:03",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Temperatura do SSD contra o limite do próprio disco e velocidade do desgaste...",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-02 02:52:43",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-02 01:42:02",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: RestartManager 10006 com o serviço Engine Pro IA Monitor: instalador que não...",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-02 01:59:59",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 150 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-02 01:42:01",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Service Control Manager 7023 do MapsBroker e 7024 com código 0: paradas de se...",
+                         "Data":  "2026-12-02 01:57:52",
+                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
                          "Nivel":  "ok"
                      },
                      {
@@ -67,55 +67,55 @@
                  ],
     "Horas":  [
                   35,
-                  147,
-                  130,
+                  142,
+                  154,
                   156,
                   52,
-                  52,
-                  75,
+                  57,
+                  44,
                   5,
-                  10,
-                  36,
+                  33,
+                  13,
                   24,
-                  22,
-                  71,
-                  42,
-                  42,
+                  60,
+                  38,
+                  38,
+                  41,
                   81,
                   30,
                   30,
                   108,
                   8,
                   8,
-                  82,
-                  90,
-                  123,
-                  90,
-                  91,
+                  100,
+                  113,
+                  100,
+                  81,
+                  125,
                   215,
                   215,
                   86,
-                  86,
-                  98,
+                  71,
+                  70,
                   24,
-                  12,
-                  53,
-                  40,
-                  31,
-                  74,
-                  32,
-                  52,
-                  68,
-                  22,
-                  44,
-                  93,
+                  39,
+                  35,
+                  42,
                   34,
-                  47,
-                  92,
-                  112,
-                  120
+                  60,
+                  32,
+                  75,
+                  45,
+                  44,
+                  22,
+                  97,
+                  54,
+                  23,
+                  96,
+                  131,
+                  121
               ],
-    "Ultima":  "2026-12-02 02:31:30",
-    "Gerado":  "2026-12-02 02:47:04",
-    "Data":  "2026-12-02 02:47"
+    "Ultima":  "2026-12-02 02:53:10",
+    "Gerado":  "2026-12-02 02:57:04",
+    "Data":  "2026-12-02 02:57"
 }
