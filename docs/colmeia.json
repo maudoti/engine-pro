@@ -1,18 +1,18 @@
 {
     "Resolvidos":  781,
-    "Conhecimentos":  4024,
-    "Pesquisas":  43116,
-    "N48":  3237,
+    "Conhecimentos":  4028,
+    "Pesquisas":  43142,
+    "N48":  3263,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-02 01:36:59",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-02 01:42:03",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Temperatura do SSD contra o limite do próprio disco e velocidade do desgaste...",
+                         "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-02 01:36:59",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 63 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-02 01:42:02",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: RestartManager 10006 com o serviço Engine Pro IA Monitor: instalador que não...",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
@@ -20,18 +20,18 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-02 01:28",
-                         "Texto":  "Nova versão 4.50.549 publicada: Correções e melhorias",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-02 01:42:01",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Service Control Manager 7023 do MapsBroker e 7024 com código 0: paradas de se...",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 178 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 204 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-02 00:59:56",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 115 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-02 01:41:09",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 89 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -40,23 +40,23 @@
                          "Nivel":  "ok"
                      },
                      {
+                         "Data":  "2026-12-02 01:40:35",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "2026-12-02 01:28",
+                         "Texto":  "Nova versão 4.50.549 publicada: Correções e melhorias",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "2026-12-02 00:59:56",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 115 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
+                     },
+                     {
                          "Data":  "2026-12-02 00:10:08",
                          "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
-                         "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-12-01 18:45:50",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Revit congelando com frequência: passos corretos e seguros",
-                         "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-12-01 18:45:48",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Tela azul 0xC4 DRIVER_VERIFIER_DETECTED_VIOLATION",
-                         "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-12-01 17:37:44",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Estabilidade do Windows baixa (1,6 de 10)",
                          "Nivel":  "ok"
                      },
                      {
@@ -68,10 +68,10 @@
     "Horas":  [
                   93,
                   35,
-                  60,
-                  191,
+                  147,
+                  130,
                   156,
-                  78,
+                  52,
                   52,
                   75,
                   5,
@@ -81,41 +81,41 @@
                   22,
                   71,
                   42,
-                  37,
-                  71,
-                  45,
+                  42,
+                  81,
                   30,
-                  86,
-                  26,
-                  12,
+                  30,
+                  108,
+                  8,
+                  8,
                   82,
-                  73,
-                  122,
                   90,
-                  109,
-                  196,
+                  123,
+                  90,
+                  91,
                   215,
-                  105,
+                  215,
                   86,
-                  92,
-                  30,
+                  86,
+                  98,
+                  24,
                   12,
                   53,
-                  34,
-                  34,
-                  77,
-                  29,
-                  49,
+                  40,
+                  31,
+                  74,
+                  32,
                   52,
+                  68,
+                  22,
                   44,
-                  44,
-                  70,
-                  54,
-                  50,
-                  64,
-                  114
+                  93,
+                  34,
+                  47,
+                  92,
+                  112
               ],
-    "Ultima":  "2026-12-02 01:36:59",
-    "Gerado":  "2026-12-02 01:37:05",
-    "Data":  "2026-12-02 01:37"
+    "Ultima":  "2026-12-02 01:41:09",
+    "Gerado":  "2026-12-02 01:47:05",
+    "Data":  "2026-12-02 01:47"
 }
