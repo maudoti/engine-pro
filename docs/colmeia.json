@@ -1,27 +1,37 @@
 {
     "Resolvidos":  779,
     "Conhecimentos":  3985,
-    "Pesquisas":  42764,
-    "N48":  3183,
+    "Pesquisas":  42768,
+    "N48":  3174,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-01 20:28:50",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 22 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-01 21:06:56",
+                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
+                         "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "2026-12-01 21:06:56",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 4 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-01 20:27:59",
+                         "Data":  "",
+                         "Texto":  "Agora: a IA está pesquisando em bases técnicas de diversos países",
+                         "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "2026-12-01 21:06:34",
                          "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 1628 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 1632 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-01 20:27",
-                         "Texto":  "Nova versão 4.50.545 publicada: Correções e melhorias",
+                         "Data":  "2026-12-01 20:28:50",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 22 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -30,8 +40,8 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-01 19:56:07",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 44 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-01 20:27",
+                         "Texto":  "Nova versão 4.50.545 publicada: Correções e melhorias",
                          "Nivel":  "info"
                      },
                      {
@@ -42,11 +52,6 @@
                      {
                          "Data":  "2026-12-01 18:45:48",
                          "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Tela azul 0xC4 DRIVER_VERIFIER_DETECTED_VIOLATION",
-                         "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-12-01 17:47:25",
-                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
                          "Nivel":  "ok"
                      },
                      {
@@ -61,56 +66,56 @@
                      }
                  ],
     "Horas":  [
-                  57,
                   44,
                   44,
-                  105,
-                  105,
-                  43,
+                  44,
+                  121,
+                  89,
+                  50,
                   35,
-                  142,
-                  154,
-                  156,
+                  162,
+                  153,
+                  130,
                   52,
-                  57,
-                  44,
-                  5,
-                  33,
-                  13,
-                  24,
-                  60,
-                  38,
-                  38,
-                  41,
-                  81,
-                  30,
-                  30,
-                  108,
-                  8,
-                  8,
-                  100,
-                  113,
-                  100,
-                  81,
-                  125,
-                  215,
-                  215,
-                  86,
-                  71,
-                  70,
-                  24,
-                  39,
-                  35,
+                  84,
+                  20,
+                  10,
+                  25,
+                  17,
+                  31,
+                  61,
                   42,
+                  42,
+                  21,
+                  96,
+                  30,
+                  45,
+                  78,
+                  12,
+                  33,
+                  89,
+                  123,
+                  72,
+                  94,
+                  155,
+                  215,
+                  172,
+                  86,
+                  123,
+                  20,
+                  28,
+                  33,
+                  43,
                   34,
-                  60,
-                  32,
+                  34,
+                  63,
+                  29,
                   75,
                   45,
                   44,
-                  22
+                  26
               ],
-    "Ultima":  "2026-12-01 20:28:50",
-    "Gerado":  "2026-12-01 20:57:05",
-    "Data":  "2026-12-01 20:57"
+    "Ultima":  "2026-12-01 21:06:56",
+    "Gerado":  "2026-12-01 21:07:04",
+    "Data":  "2026-12-01 21:07"
 }
