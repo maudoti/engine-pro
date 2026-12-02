@@ -5,8 +5,18 @@
     "N48":  3137,
     "Recentes":  [
                      {
+                         "Data":  "2026-12-02 08:42",
+                         "Texto":  "Nova versão 4.50.550 publicada: Correções e melhorias",
+                         "Nivel":  "info"
+                     },
+                     {
                          "Data":  "2026-12-02 08:22:00",
                          "Texto":  "A IA com aprendizado em COLMEIA fez 4 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "Hoje a IA já fez 743 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
@@ -16,7 +26,7 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Agora: a IA está pesquisando em bases técnicas de diversos países",
+                         "Texto":  "788 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
                      },
                      {
@@ -25,18 +35,8 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "",
-                         "Texto":  "Hoje a IA já fez 743 pesquisas em bases técnicas",
-                         "Nivel":  "info"
-                     },
-                     {
                          "Data":  "2026-12-02 06:51:12",
                          "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Tela azul 0xC4 DRIVER_VERIFIER_DETECTED_VIOLATION",
-                         "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "",
-                         "Texto":  "788 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
                      },
                      {
@@ -53,11 +53,6 @@
                          "Data":  "2026-12-02 04:32:33",
                          "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
                          "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-12-02 01:28",
-                         "Texto":  "Nova versão 4.50.549 publicada: Correções e melhorias",
-                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-01 10:48:26",
@@ -78,14 +73,14 @@
                   81,
                   30,
                   30,
-                  97,
-                  19,
+                  108,
+                  8,
                   8,
                   82,
                   90,
-                  117,
-                  80,
-                  107,
+                  123,
+                  90,
+                  91,
                   215,
                   215,
                   86,
@@ -94,28 +89,28 @@
                   24,
                   12,
                   53,
-                  34,
-                  34,
-                  77,
+                  40,
+                  31,
+                  74,
                   32,
-                  46,
                   52,
+                  68,
+                  22,
                   44,
-                  44,
-                  70,
-                  54,
-                  50,
-                  89,
-                  115,
+                  93,
+                  34,
+                  47,
+                  92,
+                  112,
                   120,
                   96,
                   122,
-                  61,
-                  120,
-                  12,
+                  71,
+                  114,
+                  8,
                   8
               ],
     "Ultima":  "2026-12-02 08:22:00",
-    "Gerado":  "2026-12-02 08:41:55",
-    "Data":  "2026-12-02 08:41"
+    "Gerado":  "2026-12-02 08:47:05",
+    "Data":  "2026-12-02 08:47"
 }
