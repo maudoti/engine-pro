@@ -1,18 +1,18 @@
 {
     "Resolvidos":  812,
-    "Conhecimentos":  4171,
-    "Pesquisas":  44268,
-    "N48":  3316,
+    "Conhecimentos":  4174,
+    "Pesquisas":  44273,
+    "N48":  3321,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-02 18:46:51",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-02 18:56:08",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Processador limitado pelo firmware",
+                         "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-02 18:46:51",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 88 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-02 18:56:08",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Correção pontual no estudo longo do evento 37 (prevenção)",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
@@ -20,18 +20,18 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-02 18:12:10",
-                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
+                         "Data":  "2026-12-02 18:56:07",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Temperatura do SSD contra o limite do próprio disco e velocidade do desgaste...",
                          "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 1330 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 1335 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-02 17:40",
-                         "Texto":  "Nova versão 4.50.556 publicada: Correções e melhorias",
+                         "Data":  "2026-12-02 18:47:51",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 93 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -40,24 +40,24 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-02 17:27:38",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 22 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-02 18:47:06",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-02 14:56:23",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Awcc congelou 6 vezes nesta semana",
+                         "Data":  "2026-12-02 18:12:10",
+                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-02 12:48:07",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Relógio sem sincronizar (62x em 7 dias)",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-02 17:40",
+                         "Texto":  "Nova versão 4.50.556 publicada: Correções e melhorias",
+                         "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-02 12:28:57",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Excel travou várias vezes nesta semana",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-02 17:27:38",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 22 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-01 10:48:26",
@@ -71,51 +71,51 @@
                   108,
                   8,
                   8,
-                  82,
-                  90,
-                  123,
-                  90,
-                  91,
+                  100,
+                  113,
+                  100,
+                  81,
+                  125,
                   215,
                   215,
                   86,
-                  86,
-                  98,
-                  24,
-                  12,
-                  53,
-                  40,
-                  31,
-                  74,
-                  32,
-                  52,
-                  68,
-                  22,
-                  44,
-                  93,
-                  34,
-                  47,
-                  92,
-                  112,
-                  120,
-                  96,
-                  122,
                   71,
-                  114,
+                  70,
+                  24,
+                  39,
+                  35,
+                  42,
+                  34,
+                  60,
+                  32,
+                  75,
+                  45,
+                  44,
+                  22,
+                  97,
+                  54,
+                  23,
+                  96,
+                  131,
+                  121,
+                  96,
+                  118,
+                  51,
+                  118,
                   8,
-                  8,
-                  67,
+                  7,
+                  103,
                   78,
-                  60,
-                  86,
+                  39,
+                  68,
                   30,
-                  30,
-                  60,
-                  44,
-                  44,
-                  88
+                  56,
+                  56,
+                  24,
+                  42,
+                  93
               ],
-    "Ultima":  "2026-12-02 18:46:51",
-    "Gerado":  "2026-12-02 18:47:06",
-    "Data":  "2026-12-02 18:47"
+    "Ultima":  "2026-12-02 18:47:51",
+    "Gerado":  "2026-12-02 18:57:04",
+    "Data":  "2026-12-02 18:57"
 }
