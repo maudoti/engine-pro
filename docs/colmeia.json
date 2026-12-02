@@ -1,23 +1,23 @@
 {
     "Resolvidos":  813,
     "Conhecimentos":  4174,
-    "Pesquisas":  44301,
-    "N48":  3319,
+    "Pesquisas":  44308,
+    "N48":  3325,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-02 19:16:42",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 28 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-12-02 19:16:00",
+                         "Data":  "2026-12-02 19:46:55",
                          "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "",
-                         "Texto":  "Hoje a IA já fez 1363 pesquisas em bases técnicas",
+                         "Data":  "2026-12-02 19:46:55",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 34 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "Agora: a IA está pesquisando em bases técnicas de diversos países",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-02 19:05",
@@ -26,12 +26,17 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "813 problemas resolvidos sozinha pela IA desde o início",
-                         "Nivel":  "ok"
+                         "Texto":  "Hoje a IA já fez 1369 pesquisas em bases técnicas",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-02 18:56:08",
                          "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Correção pontual no estudo longo do evento 37 (prevenção)",
+                         "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "813 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
                      },
                      {
@@ -62,55 +67,55 @@
                  ],
     "Horas":  [
                   30,
-                  86,
-                  26,
-                  12,
+                  108,
+                  8,
+                  8,
                   82,
-                  73,
-                  122,
                   90,
-                  109,
-                  196,
+                  123,
+                  90,
+                  91,
                   215,
-                  105,
+                  215,
                   86,
-                  92,
-                  30,
+                  86,
+                  98,
+                  24,
                   12,
                   53,
-                  34,
-                  34,
-                  77,
+                  42,
                   29,
-                  49,
-                  52,
+                  74,
+                  32,
+                  53,
+                  67,
+                  22,
                   44,
-                  44,
-                  70,
-                  54,
-                  50,
-                  64,
-                  114,
-                  146,
+                  94,
+                  33,
+                  47,
+                  92,
+                  112,
+                  120,
                   96,
                   122,
-                  61,
-                  120,
-                  12,
+                  71,
+                  114,
+                  8,
                   8,
                   67,
                   78,
-                  49,
-                  97,
+                  60,
+                  86,
                   30,
                   30,
                   60,
                   44,
                   44,
-                  65,
-                  56
+                  89,
+                  38
               ],
-    "Ultima":  "2026-12-02 19:16:42",
-    "Gerado":  "2026-12-02 19:37:06",
-    "Data":  "2026-12-02 19:37"
+    "Ultima":  "2026-12-02 19:46:55",
+    "Gerado":  "2026-12-02 19:47:19",
+    "Data":  "2026-12-02 19:47"
 }
