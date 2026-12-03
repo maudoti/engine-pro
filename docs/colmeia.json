@@ -1,17 +1,17 @@
 {
-    "Resolvidos":  861,
+    "Resolvidos":  862,
     "Conhecimentos":  4274,
-    "Pesquisas":  45262,
-    "N48":  2684,
+    "Pesquisas":  45270,
+    "N48":  2675,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-03 16:51:34",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 31 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-03 17:16:58",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-03 16:51:25",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-03 17:16:58",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 8 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -20,23 +20,23 @@
                          "Nivel":  "ok"
                      },
                      {
+                         "Data":  "2026-12-03 16:51:34",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 31 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "Hoje a IA já fez 725 pesquisas em bases técnicas",
+                         "Nivel":  "info"
+                     },
+                     {
                          "Data":  "2026-12-03 15:44:09",
                          "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Segundo caso (03/12/2026): conexão remota com tela preta numa sessão que já t...",
                          "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 717 pesquisas em bases técnicas",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-12-03 15:44:08",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Correção sem reiniciar (preserva o que estava aberto)",
-                         "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "",
-                         "Texto":  "861 problemas resolvidos sozinha pela IA desde o início",
+                         "Texto":  "862 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
                      },
                      {
@@ -45,9 +45,9 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-03 15:43:20",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 48 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-03 15:44:08",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Correção sem reiniciar (preserva o que estava aberto)",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-03 12:42:29",
@@ -66,23 +66,23 @@
                      }
                  ],
     "Horas":  [
-                  75,
-                  45,
-                  44,
-                  26,
-                  93,
-                  54,
+                  80,
                   23,
-                  120,
-                  156,
-                  72,
+                  44,
+                  92,
+                  28,
+                  53,
+                  87,
+                  84,
+                  128,
                   96,
-                  129,
-                  104,
+                  96,
+                  115,
+                  94,
                   54,
                   8,
-                  7,
-                  103,
+                  51,
+                  59,
                   78,
                   39,
                   83,
@@ -90,32 +90,32 @@
                   41,
                   56,
                   44,
-                  22,
-                  93,
+                  87,
                   56,
                   56,
-                  90,
-                  21,
-                  53,
-                  20,
-                  42,
-                  62,
-                  52,
+                  37,
                   83,
-                  28,
-                  41,
-                  17,
-                  4,
-                  74,
-                  68,
-                  105,
-                  21,
-                  13,
-                  4,
+                  19,
+                  53,
+                  24,
                   48,
-                  31
+                  65,
+                  52,
+                  74,
+                  31,
+                  42,
+                  12,
+                  20,
+                  89,
+                  34,
+                  122,
+                  7,
+                  13,
+                  32,
+                  33,
+                  23
               ],
-    "Ultima":  "2026-12-03 16:51:34",
-    "Gerado":  "2026-12-03 17:07:08",
-    "Data":  "2026-12-03 17:07"
+    "Ultima":  "2026-12-03 17:16:58",
+    "Gerado":  "2026-12-03 17:17:08",
+    "Data":  "2026-12-03 17:17"
 }
