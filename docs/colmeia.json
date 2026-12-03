@@ -1,17 +1,17 @@
 {
     "Resolvidos":  825,
-    "Conhecimentos":  4229,
+    "Conhecimentos":  4231,
     "Pesquisas":  44898,
     "N48":  2684,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-03 08:33:47",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 4 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-03 08:44:23",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Awcc congelou 6 vezes nesta semana",
+                         "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-03 07:43:51",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 17 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-03 08:33:47",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 4 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -20,9 +20,9 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-03 07:11:06",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Inicialização lenta",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-03 07:43:51",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 17 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "",
@@ -30,9 +30,9 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-03 06:56:53",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-03 07:11:06",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Inicialização lenta",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
@@ -40,13 +40,13 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-03 06:49:11",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: código de erro 0x000000C7 (TIMER_OR_DPC_INVALID) no Windows",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-03 06:56:53",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-03 04:49:52",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Word do Microsoft 365 para Windows",
+                         "Data":  "2026-12-03 06:49:11",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: código de erro 0x000000C7 (TIMER_OR_DPC_INVALID) no Windows",
                          "Nivel":  "ok"
                      },
                      {
@@ -70,52 +70,52 @@
                   24,
                   12,
                   53,
-                  34,
-                  34,
-                  77,
-                  32,
-                  46,
-                  53,
                   43,
+                  28,
+                  74,
+                  32,
+                  53,
+                  67,
+                  22,
                   44,
-                  70,
-                  54,
-                  50,
-                  90,
-                  114,
+                  95,
+                  32,
+                  47,
+                  92,
+                  112,
                   120,
                   96,
                   122,
-                  61,
-                  120,
-                  12,
+                  71,
+                  114,
+                  8,
                   8,
                   67,
                   78,
-                  55,
-                  91,
+                  61,
+                  85,
                   30,
                   30,
                   60,
                   44,
                   44,
-                  68,
-                  53,
-                  84,
+                  90,
+                  38,
+                  77,
                   82,
+                  19,
+                  18,
+                  61,
                   16,
-                  21,
-                  53,
-                  20,
-                  70,
-                  52,
-                  91,
+                  66,
+                  55,
+                  88,
                   32,
                   42,
-                  29,
-                  5
+                  30,
+                  4
               ],
     "Ultima":  "2026-12-03 08:33:47",
-    "Gerado":  "2026-12-03 08:42:13",
-    "Data":  "2026-12-03 08:42"
+    "Gerado":  "2026-12-03 08:47:24",
+    "Data":  "2026-12-03 08:47"
 }
