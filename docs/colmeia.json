@@ -1,17 +1,17 @@
 {
     "Resolvidos":  843,
-    "Conhecimentos":  4231,
-    "Pesquisas":  45145,
-    "N48":  2770,
+    "Conhecimentos":  4246,
+    "Pesquisas":  45162,
+    "N48":  2787,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-03 12:06:45",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-03 12:15:45",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: código de erro 0x000000CE (DRIVER_UNLOADED_WITHOUT_CANCELLING_PENDING_OPERATI...",
+                         "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-03 12:06:45",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 33 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-03 12:14:29",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 50 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -20,24 +20,29 @@
                          "Nivel":  "ok"
                      },
                      {
+                         "Data":  "2026-12-03 12:13:10",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "Hoje a IA já fez 617 pesquisas em bases técnicas",
+                         "Nivel":  "info"
+                     },
+                     {
                          "Data":  "2026-12-03 12:05:26",
                          "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
                          "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 600 pesquisas em bases técnicas",
-                         "Nivel":  "info"
+                         "Texto":  "843 problemas resolvidos sozinha pela IA desde o início",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-03 11:59:58",
                          "Texto":  "A IA com aprendizado em COLMEIA fez 72 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "",
-                         "Texto":  "843 problemas resolvidos sozinha pela IA desde o início",
-                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-03 08:44:23",
@@ -50,11 +55,6 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-03 06:49:11",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: código de erro 0x000000C7 (TIMER_OR_DPC_INVALID) no Windows",
-                         "Nivel":  "ok"
-                     },
-                     {
                          "Data":  "2026-12-02 23:21",
                          "Texto":  "Nova versão 4.50.561 publicada: Correções e melhorias",
                          "Nivel":  "info"
@@ -62,27 +62,27 @@
                  ],
     "Horas":  [
                   43,
-                  34,
-                  34,
-                  63,
-                  29,
+                  51,
+                  17,
                   75,
-                  45,
+                  34,
+                  79,
+                  24,
                   44,
-                  26,
-                  93,
-                  54,
-                  23,
-                  120,
-                  156,
-                  72,
+                  92,
+                  28,
+                  53,
+                  87,
+                  84,
+                  128,
                   96,
-                  129,
-                  104,
+                  96,
+                  115,
+                  94,
                   54,
                   8,
-                  7,
-                  103,
+                  51,
+                  59,
                   78,
                   39,
                   83,
@@ -90,27 +90,27 @@
                   41,
                   56,
                   44,
-                  22,
-                  93,
+                  87,
                   56,
                   56,
-                  90,
-                  21,
-                  53,
+                  37,
+                  82,
                   20,
-                  42,
-                  62,
+                  53,
+                  24,
+                  48,
+                  65,
                   52,
-                  83,
-                  28,
-                  41,
-                  17,
-                  4,
-                  74,
-                  68,
-                  105
+                  73,
+                  32,
+                  42,
+                  12,
+                  20,
+                  89,
+                  34,
+                  122
               ],
-    "Ultima":  "2026-12-03 12:06:45",
-    "Gerado":  "2026-12-03 12:07:09",
-    "Data":  "2026-12-03 12:07"
+    "Ultima":  "2026-12-03 12:14:29",
+    "Gerado":  "2026-12-03 12:17:05",
+    "Data":  "2026-12-03 12:17"
 }
