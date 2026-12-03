@@ -1,17 +1,17 @@
 {
     "Resolvidos":  867,
-    "Conhecimentos":  4279,
+    "Conhecimentos":  4280,
     "Pesquisas":  45356,
     "N48":  2658,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-03 18:46:33",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 62 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-03 18:47:01",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Inicialização lenta",
+                         "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-03 18:43:43",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-03 18:46:33",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 62 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -20,9 +20,9 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-03 18:05:13",
-                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-03 18:43:43",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "",
@@ -30,14 +30,19 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-03 17:52:40",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 32 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-03 18:05:13",
+                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
                          "Texto":  "867 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "2026-12-03 17:52:40",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 32 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-03 15:44:09",
@@ -46,12 +51,7 @@
                      },
                      {
                          "Data":  "2026-12-03 15:44:08",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Causa",
-                         "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-12-03 15:44:08",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Cuidados",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Correção sem reiniciar (preserva o que estava aberto)",
                          "Nivel":  "ok"
                      },
                      {
@@ -66,56 +66,56 @@
                      }
                  ],
     "Horas":  [
+                  44,
                   22,
-                  44,
-                  93,
-                  34,
-                  47,
-                  92,
-                  112,
-                  120,
+                  97,
+                  54,
+                  23,
                   96,
-                  122,
-                  71,
-                  114,
+                  131,
+                  121,
+                  96,
+                  118,
+                  51,
+                  118,
                   8,
-                  8,
-                  67,
+                  7,
+                  103,
                   78,
-                  60,
-                  86,
+                  39,
+                  68,
                   30,
-                  30,
-                  60,
-                  44,
-                  44,
-                  88,
-                  40,
-                  77,
-                  82,
-                  18,
-                  19,
-                  61,
-                  16,
-                  66,
-                  53,
-                  90,
-                  32,
+                  56,
+                  56,
+                  24,
                   42,
+                  93,
+                  56,
+                  56,
+                  90,
+                  13,
+                  40,
+                  41,
                   30,
+                  61,
+                  52,
+                  87,
+                  30,
+                  40,
+                  25,
                   4,
                   74,
-                  36,
-                  66,
-                  92,
+                  68,
+                  48,
+                  78,
                   13,
                   4,
                   48,
-                  16,
                   31,
-                  78
+                  32,
+                  62
               ],
     "Ultima":  "2026-12-03 18:46:33",
-    "Gerado":  "2026-12-03 18:47:04",
-    "Data":  "2026-12-03 18:47"
+    "Gerado":  "2026-12-03 18:57:04",
+    "Data":  "2026-12-03 18:57"
 }
