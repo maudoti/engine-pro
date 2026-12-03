@@ -1,17 +1,17 @@
 {
-    "Resolvidos":  820,
-    "Conhecimentos":  4225,
-    "Pesquisas":  44829,
-    "N48":  2959,
+    "Resolvidos":  821,
+    "Conhecimentos":  4226,
+    "Pesquisas":  44836,
+    "N48":  2923,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-03 05:49:50",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 22 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-03 06:02:40",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Inicialização lenta",
+                         "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-03 05:49:30",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-03 06:01:53",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 4 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -20,23 +20,23 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-03 04:59:47",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 82 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-03 06:00:11",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 284 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 291 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-03 04:49:52",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Microsoft Entra ID",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-03 05:59:57",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 25 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "820 problemas resolvidos sozinha pela IA desde o início",
+                         "Texto":  "821 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
                      },
                      {
@@ -66,56 +66,56 @@
                      }
                  ],
     "Horas":  [
-                  215,
+                  172,
                   86,
-                  71,
-                  70,
-                  24,
-                  39,
-                  35,
-                  42,
+                  123,
+                  20,
+                  28,
+                  33,
+                  43,
                   34,
-                  60,
-                  32,
+                  34,
+                  63,
+                  29,
                   75,
                   45,
                   44,
-                  22,
-                  97,
+                  26,
+                  93,
                   54,
                   23,
+                  120,
+                  156,
+                  72,
                   96,
-                  131,
-                  121,
-                  96,
-                  118,
-                  51,
-                  118,
+                  129,
+                  104,
+                  54,
                   8,
                   7,
                   103,
                   78,
                   39,
-                  68,
+                  83,
                   30,
+                  41,
                   56,
-                  56,
-                  24,
-                  42,
+                  44,
+                  22,
                   93,
                   56,
                   56,
                   90,
-                  13,
-                  40,
-                  41,
-                  30,
-                  61,
+                  21,
+                  53,
+                  20,
+                  42,
+                  62,
                   52,
-                  87,
-                  30
+                  83,
+                  28
               ],
-    "Ultima":  "2026-12-03 05:49:50",
-    "Gerado":  "2026-12-03 05:57:04",
-    "Data":  "2026-12-03 05:57"
+    "Ultima":  "2026-12-03 06:01:53",
+    "Gerado":  "2026-12-03 06:07:04",
+    "Data":  "2026-12-03 06:07"
 }
