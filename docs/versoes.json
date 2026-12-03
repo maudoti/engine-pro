@@ -1,5 +1,12 @@
 [
     {
+        "Versao":  "4.50.565",
+        "Data":  "2026-12-03 11:57",
+        "Notas":  "Correções e melhorias",
+        "Canal":  "teste",
+        "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.565/EnginePro_Setup_4.50.565.exe"
+    },
+    {
         "Versao":  "4.50.564",
         "Data":  "2026-12-03 08:42",
         "Notas":  "Correções e melhorias",
@@ -201,12 +208,5 @@
         "Notas":  "Correções e melhorias",
         "Canal":  "teste",
         "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.549/EnginePro_Setup_4.50.549.exe"
-    },
-    {
-        "Versao":  "4.50.548",
-        "Data":  "2026-12-02 00:52",
-        "Notas":  "Correções e melhorias",
-        "Canal":  "estavel",
-        "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.548/EnginePro_Setup_4.50.548.exe"
     }
 ]
