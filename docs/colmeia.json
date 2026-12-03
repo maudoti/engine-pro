@@ -1,13 +1,23 @@
 {
-    "Resolvidos":  843,
+    "Resolvidos":  853,
     "Conhecimentos":  4261,
     "Pesquisas":  45162,
     "N48":  2761,
     "Recentes":  [
                      {
+                         "Data":  "2026-12-03 12:42:29",
+                         "Texto":  "Um novo computador entrou na COLMEIA e já aprende com todos",
+                         "Nivel":  "ok"
+                     },
+                     {
                          "Data":  "2026-12-03 12:15:45",
                          "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: código de erro 0x000000CE (DRIVER_UNLOADED_WITHOUT_CANCELLING_PENDING_OPERATI...",
                          "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "Hoje a IA já fez 617 pesquisas em bases técnicas",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-03 12:14:29",
@@ -16,18 +26,13 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 617 pesquisas em bases técnicas",
-                         "Nivel":  "info"
+                         "Texto":  "853 problemas resolvidos sozinha pela IA desde o início",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-03 12:13:10",
                          "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "",
-                         "Texto":  "843 problemas resolvidos sozinha pela IA desde o início",
-                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-03 12:05:26",
@@ -59,17 +64,17 @@
                   34,
                   34,
                   77,
-                  29,
-                  49,
-                  52,
-                  44,
+                  32,
+                  46,
+                  54,
+                  42,
                   44,
                   70,
                   54,
                   50,
-                  64,
-                  114,
-                  146,
+                  92,
+                  112,
+                  120,
                   96,
                   122,
                   61,
@@ -78,34 +83,34 @@
                   8,
                   67,
                   78,
-                  49,
-                  97,
+                  55,
+                  91,
                   30,
                   30,
                   60,
                   44,
                   44,
-                  65,
-                  56,
-                  56,
-                  110,
+                  70,
+                  51,
+                  84,
+                  82,
                   16,
                   21,
                   53,
                   20,
-                  66,
-                  56,
+                  70,
+                  52,
                   91,
                   32,
-                  35,
-                  36,
+                  42,
+                  29,
                   5,
-                  62,
-                  46,
+                  74,
+                  34,
                   68,
                   88
               ],
     "Ultima":  "2026-12-03 12:14:29",
-    "Gerado":  "2026-12-03 12:37:05",
-    "Data":  "2026-12-03 12:37"
+    "Gerado":  "2026-12-03 12:42:43",
+    "Data":  "2026-12-03 12:42"
 }
