@@ -1,10 +1,10 @@
 {
-    "Versao":  "4.50.575",
-    "Instalador":  "EnginePro_Setup_4.50.575.exe",
-    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.575/EnginePro_Setup_4.50.575.exe",
-    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.575/EnginePro_Setup_4.50.575.exe.gz",
-    "SHA256":  "C0A4CD9F36E621674D1300EE72B70EB0D25463C4E8DF04905F39D59358AAE5BF",
-    "Data":  "2026-12-04 15:55",
-    "Notas":  "Melhoria: remoção da Adobe Creative Cloud pelo removedor oficial da Adobe (--all), com o Reader gratuito de volta sem virar o padrão de PDF e o Genuine Service limpo; Correção: memória cheia em vermelho e com o mesmo número no selo de alertas, no card, na pílula e no feed; Correção: a frase Aprendeu a resolver do feed diz o problema concreto",
-    "Assinatura":  "N2kmRUEZqNSSEgXa4N58qUHIMcpaSYrdWxLxCwxLOOBHKUJDdCRrXgW9zn00Or7PLjXsXypUIgQLSDFK2CpMULIDd9GXr139MXHu82LuTQHDd+/nSBNFfQqPvvfAfw4P20cAWbc1vYxoMEZzCmsq7iQKDwy4I8N2pVk+FZ4poPjPEWt6ElD2NpfPR+ZleZ/yPOETx2r3N15IOmpqmIwKpTZv8OiEoGcF7y1AXTHbFHhTz4kSOvFY5aDyctXylMwd+mgAFNwewgXB9DPxhPDFAg25s+k0FUtJ1GHdPPaI7aboLjeILlfycNtD6K7uAr0raneWAqvcJOhvXmByOfUN5ljFPKjkPKasCB80bV1ez2hjVm1fJF9Utpe98g2nDps7eHIBm9ricZUdX0hHhq721BjwAL/41BCfhReeNkEGjI0OAdoNoi6bQZw30SBJWnpP0vMnjm3XXJuPOhb8rcs+JNpYIVHGg6bax529F7wCxBcYa5AJfK4ljoD0f9xu52YM"
+    "Versao":  "4.50.576",
+    "Instalador":  "EnginePro_Setup_4.50.576.exe",
+    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.576/EnginePro_Setup_4.50.576.exe",
+    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.576/EnginePro_Setup_4.50.576.exe.gz",
+    "SHA256":  "3EA0EF1A197D857F4AD1D40268C53B77DB5C96D6E7DDF51557A08D84235682A0",
+    "Data":  "2026-12-04 16:22",
+    "Notas":  "Correção: ícones repetidos do Engine Pro ao lado do relógio somem sozinhos depois de cada atualização (passada virtual de mouse; no Windows 11 só com o computador parado há 10 minutos)",
+    "Assinatura":  "VhRuEnjITaPmi2gN6EdchxAn4bNA0s+J8JFM7bN0OBiFpbOtUjM2SQFVF+4Mt8RfB/V770WQx/tomw+5AH4vMZzGUqbNxPdlGXLdopML9whgMvICTa6Wu4FAUI9x3V8fTSXs9uYZiC9JIq0nIfkrt2gxecFHVe9VtuKVeqRsloyvrw1Jymti2V7m/4D/zy155phrrqCvueenei1qMSTeJvmhjf4hhYFpkdA1MhZeed7lEhrGTu1/E3aBskuLbQdttz1eNHJg6kyQ6JjC2rrcnnk+bF3Hp5d9gl2y0n3Xo/YfsgEoF7jM0iOd6NRdMRDVxvlLYd7NgTyanoOyoQ0TrEgbrruTWwOD8O7u/eblfjJCAWB6wTUK8H64llkVOBUcKPAEN8vmbkc+X8Ubh/qVoHxnNP9zcRvbtZ4LS1wfkAWpsrKf4N5WEHvSdVOYB92KTdz1l8AM59B05obQNjDuRlJHMGiDtBB1hDyidFysAXu72IMvLh6Ct8QN4YCQFNK3"
 }
