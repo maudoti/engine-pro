@@ -1,10 +1,10 @@
 {
-    "Versao":  "4.50.578",
-    "Instalador":  "EnginePro_Setup_4.50.578.exe",
-    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.578/EnginePro_Setup_4.50.578.exe",
-    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.578/EnginePro_Setup_4.50.578.exe.gz",
-    "SHA256":  "89DC10420DD0498E417320816C28F5887777B4A31B58B3BAD6990FD4F3E09900",
-    "Data":  "2026-12-04 19:20",
-    "Notas":  "Conhecimentos aprovados abre na hora, 30 por vez, com busca; o Contador de uso mostra o nome de cada pessoa mesmo quando várias usam a mesma conta; os Registros das estações não mostram mais como pendente o nome repetido que já se resolveu; o feed diz o problema aprendido pelo nome do programa (ex.: Excel travando).",
-    "Assinatura":  "F8v2FR9wQZOhXby/qMGMGkAXjKKiWoleaErXerGRITr63JjMwpx2SNE/GwIdWn/Hkaj48q0I7o1SLFz8+rNfuxxBf1ONbdeAoJo2gWWj7YlT3pWC43BEHgZw9hlP2Zi5G82rwylH/Y9yqMRONVwEqhIwfif6mMih4paIVb2usEcwXL6oDxC+LWJv7Nta6flb3FY87xk/esk3QTd/FzdwUY0AXt+laI6zFUoUcLl5HxPa4nG7fSveEPkW04CJaldXMNvBIkCm6zr808AwQOxUwqA1Dk+QqGE0U+YNB/ceUBi2+gwIEfqPMExKZTcM+9OqgMJlK8/kPHrgY/4y75VuQwbDyjGjO8xrses2ox8iAemiFAMoqZMSJAOBExTDnebE7GqLyElTc2hyRzkk9fXc/5anOe2uC+JzM8/HuLzOdXdnFwxSu2mT+lOpUAp+L5DDkWa/EiVxSna9zNxFVIFh6PHjvOkiUbKW5dHmbZbBted7hWMJo5lTqpUpFEuIoRpj"
+    "Versao":  "4.50.579",
+    "Instalador":  "EnginePro_Setup_4.50.579.exe",
+    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.579/EnginePro_Setup_4.50.579.exe",
+    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.579/EnginePro_Setup_4.50.579.exe.gz",
+    "SHA256":  "61AAAAB8E6DA783E46A580DCF6D0C3E4EEF6502746502CECDBB20023C2E2C253",
+    "Data":  "2026-12-04 20:35",
+    "Notas":  "Depois da atualização automática, a janela do Engine Pro só abre de novo para a mesma pessoa que estava com ela aberta; ninguém mais vê a janela aparecer sozinha.",
+    "Assinatura":  "oGbvsJI5Du/5pMq0W8+2y4Zt/plhYdJGRJWdKYt27UpXoekL37J13CxlgcxNbILwKqAGSCxcioLuA1ko4jFO6q1iN+q1dYQce9R2g05ySj9CWW8DwN31S0wRgHSFBTulfZ8A4+2Ru22gExYkpih6KmsYW4aTdw9+z8BDL5sEmvdXMTWfnheKNBVZMcvjBiphqoham2wHJQLnVLrs5SI1JwyaXwDsBurNhSi86DwChQyrv1IzYCr95zLxfmTj4DeIS1xKD7LLnefSS8VhFl0KU3oRwRJMISNFfWivcBrCumMZHiILqIEP++2bikXNYYoz1DcvAEVesmh8yGTm2PxMGTT/QVmfF8F5fDC/jk+RvWK9weKhMdbMlgVDdZzxgTdUrgoquMLUf+u0sA6Era2nexqM2ED7pU6N9ZSglLksy0OgwLAtUMAIAqvD4tEf1keRELtpiobn/Ynz80JqJx2P6WO/6PqY8bX8NH8WtRkwHik7WX8zuC7ufxgBVRZCreQG"
 }
