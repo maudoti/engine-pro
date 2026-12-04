@@ -1,10 +1,10 @@
 {
-    "Versao":  "4.50.574",
-    "Instalador":  "EnginePro_Setup_4.50.574.exe",
-    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.574/EnginePro_Setup_4.50.574.exe",
-    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.574/EnginePro_Setup_4.50.574.exe.gz",
-    "SHA256":  "788D5ABCA27F7DFB45AD9AD3E7CF56A3A7EF21B43A45723D3FC76CD561200A6D",
-    "Data":  "2026-12-04 11:01",
-    "Notas":  "Correções e melhorias internas",
-    "Assinatura":  "m9pSOZ2Hjo3UZy5Vmr7/tIOhubov3iVggY7TRm9ZHkKnP1BbHKlaoD/CprUpDeWei0BVR55FctdwlE4xgiCXpJ8TJgFUYizryDoZLAoTNx8sISAh6x8H5ivnGd0gZT1OZCxiVy5uzp0TS+C7CaD3RfWlrF6BxiwBwKv7vLQ3i63iSlZnE9+0ZJnivCJFE/fBO3QDQQqf7zK1UXgcK8r38l2DiNqdKqn/xSvMmHXFm6y/DSgT1ZIE7gmrjo51nhM6nzeG3GSeYRBwG7fCVQM4SubJuRadvDvlP10GYYqyw1Ly6GVQXDNFQcBeF8mHdF+1G/mblQ0Phn1XqyyLv1ys2I5FUAmc69KvZC1ELSIlZAR873q1RKK9MaQ3QSxkow10gjUBD5SNFqkIbJhU1sm3BvFb+ZeepfgoxLCyczLMNUvAoKtGlUFYU2obcHvHBa2UTgRDUc49rpigwk5oXGbLqlZrKGg3A1K6RXIkW5e4m/Bi0W0wAcIHWZYtYA0cI1vM"
+    "Versao":  "4.50.575",
+    "Instalador":  "EnginePro_Setup_4.50.575.exe",
+    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.575/EnginePro_Setup_4.50.575.exe",
+    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.575/EnginePro_Setup_4.50.575.exe.gz",
+    "SHA256":  "C0A4CD9F36E621674D1300EE72B70EB0D25463C4E8DF04905F39D59358AAE5BF",
+    "Data":  "2026-12-04 15:55",
+    "Notas":  "Melhoria: remoção da Adobe Creative Cloud pelo removedor oficial da Adobe (--all), com o Reader gratuito de volta sem virar o padrão de PDF e o Genuine Service limpo; Correção: memória cheia em vermelho e com o mesmo número no selo de alertas, no card, na pílula e no feed; Correção: a frase Aprendeu a resolver do feed diz o problema concreto",
+    "Assinatura":  "N2kmRUEZqNSSEgXa4N58qUHIMcpaSYrdWxLxCwxLOOBHKUJDdCRrXgW9zn00Or7PLjXsXypUIgQLSDFK2CpMULIDd9GXr139MXHu82LuTQHDd+/nSBNFfQqPvvfAfw4P20cAWbc1vYxoMEZzCmsq7iQKDwy4I8N2pVk+FZ4poPjPEWt6ElD2NpfPR+ZleZ/yPOETx2r3N15IOmpqmIwKpTZv8OiEoGcF7y1AXTHbFHhTz4kSOvFY5aDyctXylMwd+mgAFNwewgXB9DPxhPDFAg25s+k0FUtJ1GHdPPaI7aboLjeILlfycNtD6K7uAr0raneWAqvcJOhvXmByOfUN5ljFPKjkPKasCB80bV1ez2hjVm1fJF9Utpe98g2nDps7eHIBm9ricZUdX0hHhq721BjwAL/41BCfhReeNkEGjI0OAdoNoi6bQZw30SBJWnpP0vMnjm3XXJuPOhb8rcs+JNpYIVHGg6bax529F7wCxBcYa5AJfK4ljoD0f9xu52YM"
 }
