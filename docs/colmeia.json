@@ -1,18 +1,18 @@
 {
     "Resolvidos":  912,
-    "Conhecimentos":  4327,
-    "Pesquisas":  46278,
-    "N48":  2530,
+    "Conhecimentos":  4331,
+    "Pesquisas":  46290,
+    "N48":  2503,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-04 09:47:06",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-04 09:49:43",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: OneDrive para Windows",
+                         "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-04 09:47:06",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 73 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-04 09:49:43",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Microsoft Entra ID",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
@@ -20,19 +20,19 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-04 09:36:09",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: High Definition Audio Controller com Código 55 nos Dell G15 5530: controlador...",
+                         "Data":  "2026-12-04 09:49:43",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Microsoft Teams para Windows",
                          "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 828 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 840 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-04 09:36:09",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Explorer.exe fechando com 0xc0000374 (ntdll.dll) e 0xc000027b (Windows.UI.Xam...",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-04 09:48:58",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 85 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "",
@@ -40,9 +40,9 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-04 09:36:09",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: OneDrive parado por falta de espaço no disco com o reparo Temporarios resolve...",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-04 09:48:24",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-04 09:09:45",
@@ -67,55 +67,55 @@
                  ],
     "Horas":  [
                   78,
-                  60,
-                  86,
-                  30,
-                  30,
-                  60,
-                  44,
-                  44,
-                  89,
                   39,
-                  77,
-                  82,
-                  18,
-                  19,
-                  61,
-                  16,
-                  66,
-                  54,
-                  89,
-                  32,
-                  42,
+                  68,
                   30,
+                  56,
+                  56,
+                  24,
+                  42,
+                  93,
+                  56,
+                  56,
+                  90,
+                  13,
+                  40,
+                  41,
+                  31,
+                  60,
+                  52,
+                  87,
+                  30,
+                  40,
+                  25,
                   4,
                   74,
-                  37,
-                  65,
-                  92,
+                  68,
+                  49,
+                  77,
                   13,
                   4,
                   48,
-                  16,
                   31,
-                  78,
+                  32,
+                  62,
                   6,
-                  12,
-                  43,
-                  6,
-                  2,
-                  108,
-                  38,
-                  90,
-                  138,
-                  128,
+                  37,
+                  23,
+                  1,
+                  4,
+                  119,
+                  32,
+                  110,
+                  142,
+                  115,
                   93,
-                  101,
-                  50,
+                  93,
+                  40,
                   34,
-                  73
+                  85
               ],
-    "Ultima":  "2026-12-04 09:47:06",
-    "Gerado":  "2026-12-04 09:47:10",
-    "Data":  "2026-12-04 09:47"
+    "Ultima":  "2026-12-04 09:48:58",
+    "Gerado":  "2026-12-04 09:57:06",
+    "Data":  "2026-12-04 09:57"
 }
