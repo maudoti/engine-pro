@@ -2,11 +2,21 @@
     "Resolvidos":  938,
     "Conhecimentos":  4353,
     "Pesquisas":  46564,
-    "N48":  2445,
+    "N48":  2428,
     "Recentes":  [
+                     {
+                         "Data":  "2026-12-04 16:26",
+                         "Texto":  "Nova versão 4.50.576 publicada: Correções e melhorias",
+                         "Nivel":  "info"
+                     },
                      {
                          "Data":  "2026-12-04 16:02:00",
                          "Texto":  "A IA com aprendizado em COLMEIA fez 9 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "Hoje a IA já fez 1114 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
@@ -16,18 +26,13 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 1114 pesquisas em bases técnicas",
-                         "Nivel":  "info"
+                         "Texto":  "938 problemas resolvidos sozinha pela IA desde o início",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-04 15:32:09",
                          "Texto":  "A IA com aprendizado em COLMEIA fez 39 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "",
-                         "Texto":  "938 problemas resolvidos sozinha pela IA desde o início",
-                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-04 14:59:42",
@@ -46,41 +51,36 @@
                      },
                      {
                          "Data":  "2026-12-04 09:49:43",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Microsoft Entra ID",
-                         "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-12-04 09:49:43",
                          "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: OneDrive para Windows",
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-03 12:42",
-                         "Texto":  "Nova versão 4.50.566 publicada: Correções e melhorias",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-04 09:49:43",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Microsoft Entra ID",
+                         "Nivel":  "ok"
                      }
                  ],
     "Horas":  [
-                  39,
-                  87,
+                  40,
+                  69,
                   56,
                   56,
-                  102,
-                  24,
+                  110,
+                  16,
                   21,
-                  45,
-                  24,
+                  49,
+                  20,
                   61,
-                  52,
-                  55,
-                  74,
-                  35,
+                  65,
+                  88,
+                  29,
+                  34,
                   43,
                   4,
                   41,
                   68,
-                  46,
-                  110,
+                  66,
+                  90,
                   7,
                   13,
                   32,
@@ -91,26 +91,26 @@
                   16,
                   39,
                   9,
-                  2,
-                  86,
+                  3,
+                  85,
                   54,
-                  73,
-                  106,
-                  133,
-                  105,
+                  97,
                   94,
-                  73,
+                  135,
+                  91,
+                  109,
+                  58,
                   26,
                   80,
-                  58,
-                  33,
-                  77,
+                  71,
+                  40,
+                  57,
                   51,
                   15,
                   57,
                   19
               ],
     "Ultima":  "2026-12-04 16:02:00",
-    "Gerado":  "2026-12-04 16:22:44",
-    "Data":  "2026-12-04 16:22"
+    "Gerado":  "2026-12-04 16:27:05",
+    "Data":  "2026-12-04 16:27"
 }
