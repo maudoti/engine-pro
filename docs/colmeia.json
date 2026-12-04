@@ -1,18 +1,18 @@
 {
-    "Resolvidos":  886,
-    "Conhecimentos":  4298,
-    "Pesquisas":  45661,
-    "N48":  2423,
+    "Resolvidos":  905,
+    "Conhecimentos":  4307,
+    "Pesquisas":  46174,
+    "N48":  2497,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-04 02:25:37",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 56 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-04 08:07:28",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 3 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-04 02:25:14",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-04 08:06:49",
+                         "Texto":  "Um novo computador entrou na COLMEIA e já aprende com todos",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
@@ -20,39 +20,39 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-04 01:59:54",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 54 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "",
-                         "Texto":  "Hoje a IA já fez 211 pesquisas em bases técnicas",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-12-04 01:55:25",
-                         "Texto":  "Um novo computador entrou na COLMEIA e já aprende com todos",
-                         "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "",
-                         "Texto":  "886 problemas resolvidos sozinha pela IA desde o início",
-                         "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-12-04 01:04:53",
+                         "Data":  "2026-12-04 07:41:33",
                          "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Inicialização lenta",
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-04 01:04:50",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: código de erro 0x000000D5 (DRIVER_PAGE_FAULT_IN_FREED_SPECIAL_POOL) no Windows",
+                         "Data":  "",
+                         "Texto":  "Hoje a IA já fez 724 pesquisas em bases técnicas",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "2026-12-04 07:41:33",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: código de erro 0x00000124 (WHEA_UNCORRECTABLE_ERROR) no Windows",
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-04 00:33:56",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Revisão do Windows (UBR) parada enquanto a frota avança, e quando a redefiniç...",
+                         "Data":  "",
+                         "Texto":  "905 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "2026-12-04 07:41:30",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: código de erro 0x00000116 (VIDEO_TDR_FAILURE) no Windows",
+                         "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "2026-12-04 07:41:08",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 23 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "2026-12-04 07:38:45",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-03 12:42",
@@ -61,56 +61,56 @@
                      }
                  ],
     "Horas":  [
-                  96,
-                  75,
-                  122,
-                  125,
-                  17,
-                  8,
-                  67,
+                  52,
+                  58,
                   78,
                   39,
-                  96,
-                  26,
-                  45,
-                  36,
-                  68,
-                  40,
-                  69,
-                  56,
-                  56,
-                  110,
-                  16,
-                  21,
-                  49,
-                  20,
-                  61,
-                  65,
-                  87,
+                  83,
                   30,
-                  34,
-                  43,
-                  4,
                   41,
-                  68,
-                  66,
-                  90,
+                  56,
+                  44,
+                  87,
+                  56,
+                  56,
+                  38,
+                  82,
+                  19,
+                  53,
+                  24,
+                  48,
+                  65,
+                  52,
+                  74,
+                  31,
+                  42,
+                  12,
+                  20,
+                  89,
+                  34,
+                  122,
                   7,
                   13,
                   32,
                   33,
-                  31,
-                  58,
+                  24,
+                  65,
                   22,
-                  16,
-                  39,
+                  8,
+                  47,
                   9,
-                  3,
-                  85,
-                  54,
-                  97
+                  2,
+                  86,
+                  53,
+                  70,
+                  106,
+                  131,
+                  95,
+                  110,
+                  73,
+                  26
               ],
-    "Ultima":  "2026-12-04 02:25:37",
-    "Gerado":  "2026-12-04 02:27:04",
-    "Data":  "2026-12-04 02:27"
+    "Ultima":  "2026-12-04 08:07:28",
+    "Gerado":  "2026-12-04 08:17:13",
+    "Data":  "2026-12-04 08:17"
 }
