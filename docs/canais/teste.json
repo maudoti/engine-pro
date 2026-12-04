@@ -1,10 +1,10 @@
 {
-    "Versao":  "4.50.576",
-    "Instalador":  "EnginePro_Setup_4.50.576.exe",
-    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.576/EnginePro_Setup_4.50.576.exe",
-    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.576/EnginePro_Setup_4.50.576.exe.gz",
-    "SHA256":  "3EA0EF1A197D857F4AD1D40268C53B77DB5C96D6E7DDF51557A08D84235682A0",
-    "Data":  "2026-12-04 16:22",
-    "Notas":  "Correção: ícones repetidos do Engine Pro ao lado do relógio somem sozinhos depois de cada atualização (passada virtual de mouse; no Windows 11 só com o computador parado há 10 minutos)",
-    "Assinatura":  "VhRuEnjITaPmi2gN6EdchxAn4bNA0s+J8JFM7bN0OBiFpbOtUjM2SQFVF+4Mt8RfB/V770WQx/tomw+5AH4vMZzGUqbNxPdlGXLdopML9whgMvICTa6Wu4FAUI9x3V8fTSXs9uYZiC9JIq0nIfkrt2gxecFHVe9VtuKVeqRsloyvrw1Jymti2V7m/4D/zy155phrrqCvueenei1qMSTeJvmhjf4hhYFpkdA1MhZeed7lEhrGTu1/E3aBskuLbQdttz1eNHJg6kyQ6JjC2rrcnnk+bF3Hp5d9gl2y0n3Xo/YfsgEoF7jM0iOd6NRdMRDVxvlLYd7NgTyanoOyoQ0TrEgbrruTWwOD8O7u/eblfjJCAWB6wTUK8H64llkVOBUcKPAEN8vmbkc+X8Ubh/qVoHxnNP9zcRvbtZ4LS1wfkAWpsrKf4N5WEHvSdVOYB92KTdz1l8AM59B05obQNjDuRlJHMGiDtBB1hDyidFysAXu72IMvLh6Ct8QN4YCQFNK3"
+    "Versao":  "4.50.577",
+    "Instalador":  "EnginePro_Setup_4.50.577.exe",
+    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.577/EnginePro_Setup_4.50.577.exe",
+    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.577/EnginePro_Setup_4.50.577.exe.gz",
+    "SHA256":  "712DFAECCC9F40844E3468F6EFBB499095290008AE10F7F088825856F60FF094",
+    "Data":  "2026-12-04 17:39",
+    "Notas":  "A janela do Engine Pro reabre sozinha depois da atualização automática; o cartão do motor heurístico mostra os pontos de atenção na mesma cor das pílulas, sem dizer que está tudo normal; o cartão Selo verde passa a mostrar os números nas estações; registro leve quando a janela fica parada.",
+    "Assinatura":  "O+w4+bAaygCymOX9Li4Whd/jYfzio88aqfWPAIzzmKVbtsnhuD5GevT5H/x1wNu7B6bDucLIttVKO2UheMcNfLbVX/f+IkxoU2sbEAbUvt2DOlJMwB0zCRWeuI9vBwal9rtTIpYPyF1qFDEBU24i94scHGUPWn2JHdD3U5sExmx0TEElyDaxk9CrbalAVD4Ml38fmw8myZHmyQdixyV9z82h+Ijvfc2Nzp6Q8DIBLXhoYNPAR16jeQPJnmfD/FKcJepVFNydVBDnJPlYYnZ0/mQtunXBLHyha0L81wJlCwK9OFQMjyXNZQjMnzHW3ypSqRvvqJiyeAVa6K6TpymITtVR34lD5Jr+ETW5i67evAyRW5wVE7a0O0O+rNC+VbDDlYM4Zx96bI1NcNYPA0DZeNtxnR8IAaXP2pTEOXzXA8h6C1SNrURXyA2Vilw90nR9XUft0bDL0zZ9UpSUqavlyePC73NvyIeraCVYnwODEjL6CxEeUzThpqQ58yheExRp"
 }
