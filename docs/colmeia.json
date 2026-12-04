@@ -1,17 +1,17 @@
 {
-    "Resolvidos":  870,
+    "Resolvidos":  873,
     "Conhecimentos":  4295,
     "Pesquisas":  45533,
     "N48":  2503,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-04 00:33:56",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Revisão do Windows (UBR) parada enquanto a frota avança, e quando a redefiniç...",
+                         "Data":  "2026-12-04 00:46:48",
+                         "Texto":  "Um novo computador entrou na COLMEIA e já aprende com todos",
                          "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-04 00:33:56",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Revisão",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Revisão do Windows (UBR) parada enquanto a frota avança, e quando a redefiniç...",
                          "Nivel":  "ok"
                      },
                      {
@@ -21,7 +21,7 @@
                      },
                      {
                          "Data":  "2026-12-04 00:33:56",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: BackgroundTaskHost.exe fechando com 0xc0000374 (corrupção de heap no ntdll.dl...",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Revisão",
                          "Nivel":  "ok"
                      },
                      {
@@ -30,14 +30,19 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-04 00:33:27",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 83 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-04 00:33:56",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: BackgroundTaskHost.exe fechando com 0xc0000374 (corrupção de heap no ntdll.dl...",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "870 problemas resolvidos sozinha pela IA desde o início",
+                         "Texto":  "873 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "2026-12-04 00:33:27",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 83 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-04 00:33:12",
@@ -50,11 +55,6 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-03 12:42:29",
-                         "Texto":  "Um novo computador entrou na COLMEIA e já aprende com todos",
-                         "Nivel":  "ok"
-                     },
-                     {
                          "Data":  "2026-12-03 12:42",
                          "Texto":  "Nova versão 4.50.566 publicada: Correções e melhorias",
                          "Nivel":  "info"
@@ -65,52 +65,52 @@
                   120,
                   96,
                   122,
-                  61,
-                  120,
-                  12,
+                  71,
+                  114,
+                  8,
                   8,
                   67,
                   78,
-                  56,
-                  90,
+                  60,
+                  86,
                   30,
                   30,
                   60,
                   44,
                   44,
-                  72,
-                  49,
-                  84,
+                  88,
+                  40,
+                  77,
                   82,
+                  18,
+                  19,
+                  61,
                   16,
-                  21,
-                  53,
-                  24,
                   66,
-                  52,
-                  91,
+                  53,
+                  90,
                   32,
                   42,
-                  29,
-                  5,
+                  30,
+                  4,
                   74,
-                  34,
-                  68,
-                  88,
-                  11,
-                  9,
-                  49,
+                  36,
+                  66,
+                  92,
+                  13,
+                  4,
+                  48,
                   16,
                   31,
-                  70,
-                  10,
-                  16,
+                  78,
+                  6,
+                  12,
                   43,
                   6,
                   2,
                   108
               ],
     "Ultima":  "2026-12-04 00:33:27",
-    "Gerado":  "2026-12-04 00:43:26",
-    "Data":  "2026-12-04 00:43"
+    "Gerado":  "2026-12-04 00:47:04",
+    "Data":  "2026-12-04 00:47"
 }
