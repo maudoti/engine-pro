@@ -1,18 +1,18 @@
 {
     "Resolvidos":  949,
-    "Conhecimentos":  4365,
-    "Pesquisas":  46771,
-    "N48":  2202,
+    "Conhecimentos":  4370,
+    "Pesquisas":  46777,
+    "N48":  2208,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-05 00:56:59",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 13 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-05 00:58:50",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: OneDrive para Windows",
+                         "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-04 23:58:37",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 42 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-05 00:58:49",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: xTendUtility e xTendUtilityService travando (Application Error 1000 com 0xc00...",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
@@ -20,24 +20,34 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-04 23:58:11",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-05 00:58:49",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: OneDrive parado numa versão antiga: atraso em relação aos anéis Production e...",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 13 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 19 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-04 23:49:22",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: trava excel.exe",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-05 00:58:24",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 19 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "",
                          "Texto":  "949 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "2026-12-04 23:58:37",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 42 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "2026-12-04 23:58:11",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-04 21:03:45",
@@ -50,72 +60,62 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-04 14:56:45",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: A sincronização do OneDrive não termina há 3 dia(s)",
-                         "Nivel":  "ok"
-                     },
-                     {
                          "Data":  "2026-12-04 10:08:33",
                          "Texto":  "Um novo computador entrou na COLMEIA e já aprende com todos",
-                         "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-12-04 09:49:43",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Microsoft Teams para Windows",
                          "Nivel":  "ok"
                      }
                  ],
     "Horas":  [
-                  30,
-                  61,
+                  42,
+                  62,
                   52,
-                  87,
-                  30,
-                  40,
-                  25,
+                  83,
+                  28,
+                  41,
+                  17,
                   4,
                   74,
                   68,
-                  49,
-                  77,
+                  105,
+                  21,
                   13,
                   4,
                   48,
                   31,
-                  32,
-                  62,
+                  56,
+                  38,
                   6,
-                  37,
+                  43,
+                  17,
+                  2,
+                  62,
+                  74,
+                  45,
+                  111,
+                  134,
+                  100,
+                  107,
+                  91,
                   23,
-                  1,
-                  4,
-                  119,
-                  32,
-                  110,
-                  142,
-                  115,
-                  93,
-                  92,
-                  41,
                   34,
                   85,
                   55,
-                  33,
-                  75,
-                  21,
-                  24,
+                  77,
+                  34,
+                  32,
                   57,
-                  22,
+                  19,
+                  13,
                   2,
-                  38,
+                  43,
                   11,
-                  10,
-                  50,
-                  28,
-                  27,
-                  28
+                  44,
+                  17,
+                  22,
+                  46,
+                  15
               ],
-    "Ultima":  "2026-12-05 00:56:59",
-    "Gerado":  "2026-12-05 00:57:05",
-    "Data":  "2026-12-05 00:57"
+    "Ultima":  "2026-12-05 00:58:24",
+    "Gerado":  "2026-12-05 01:07:04",
+    "Data":  "2026-12-05 01:07"
 }
