@@ -1,17 +1,17 @@
 {
     "Resolvidos":  948,
-    "Conhecimentos":  4363,
-    "Pesquisas":  46743,
-    "N48":  2214,
+    "Conhecimentos":  4365,
+    "Pesquisas":  46762,
+    "N48":  2213,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-04 23:56:52",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-05 00:06:18",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 4 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-04 23:56:52",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 26 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-04 23:58:37",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 42 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -20,23 +20,18 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-04 23:49:22",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: trava excel.exe",
-                         "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "",
-                         "Texto":  "Hoje a IA já fez 1292 pesquisas em bases técnicas",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-12-04 22:33:51",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 28 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-04 23:58:11",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
                          "Texto":  "948 problemas resolvidos sozinha pela IA desde o início",
+                         "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "2026-12-04 23:49:22",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: trava excel.exe",
                          "Nivel":  "ok"
                      },
                      {
@@ -61,61 +56,61 @@
                      },
                      {
                          "Data":  "2026-12-04 09:49:43",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: OneDrive para Windows",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Microsoft Teams para Windows",
                          "Nivel":  "ok"
                      }
                  ],
     "Horas":  [
-                  41,
-                  30,
-                  61,
+                  20,
+                  42,
+                  62,
                   52,
-                  87,
-                  30,
-                  40,
-                  25,
+                  83,
+                  28,
+                  41,
+                  17,
                   4,
                   74,
                   68,
-                  48,
-                  78,
+                  105,
+                  21,
                   13,
                   4,
                   48,
                   31,
-                  32,
-                  62,
+                  56,
+                  38,
                   6,
-                  37,
-                  23,
-                  1,
-                  4,
-                  119,
-                  31,
+                  43,
+                  17,
+                  2,
+                  62,
+                  74,
+                  45,
                   111,
-                  142,
-                  115,
-                  93,
-                  92,
-                  41,
+                  134,
+                  100,
+                  107,
+                  91,
+                  23,
                   34,
                   85,
                   55,
-                  33,
-                  75,
-                  21,
-                  24,
+                  77,
+                  34,
+                  32,
                   57,
-                  22,
+                  19,
+                  13,
                   2,
-                  38,
+                  43,
                   11,
-                  10,
-                  50,
-                  28,
-                  26
+                  44,
+                  17,
+                  22,
+                  46
               ],
-    "Ultima":  "2026-12-04 23:56:52",
-    "Gerado":  "2026-12-04 23:57:04",
-    "Data":  "2026-12-04 23:57"
+    "Ultima":  "2026-12-05 00:06:18",
+    "Gerado":  "2026-12-05 00:07:04",
+    "Data":  "2026-12-05 00:07"
 }
