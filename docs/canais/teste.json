@@ -1,10 +1,10 @@
 {
-    "Versao":  "4.50.581",
-    "Instalador":  "EnginePro_Setup_4.50.581.exe",
-    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.581/EnginePro_Setup_4.50.581.exe",
-    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.581/EnginePro_Setup_4.50.581.exe.gz",
-    "SHA256":  "7CBF77F337DC0E1DDD21048B4E25D5DB68CB5E0DD63D2A7A8D9693F94825055E",
-    "Data":  "2026-12-04 23:50",
-    "Notas":  "Conversa direta com o Claude (etapa 1): os sensores do Engine Pro abrem caso para a inteligência investigar, e as perguntas de diagnóstico só de leitura rodam escondidas, com prioridade baixa, conferidas antes pela própria estação.",
-    "Assinatura":  "ipHu7LzMlyZvbvnfdtQlcIO1qHvY4kXkr8wn6rWWqNPAl9grVTdBpwfk13uPFxheFLGxoftfsKnDpbXhQePaUksitQUfPsb+WcSoO5dzVYXQmUDVgQVnFH1tUfNMHUMDu77p8hRQdj0HQ2qI2qMnEisSAI+B8jDdY7adP3Cs91xe33JgnZzvKqIHrwAOhOm1IbLBSnoY8yeM8MRhu68HcglGGw+4lqFgvliOKkFWyJZrxfUQck9pI7JWO+lWHTpR48X1ZYFmkFXkP6CQsa4uCgUMUFPGYXteMoh19Mea5hb3G7bpOz6VMjToas4UyiqcqNJglrIfKe0/y/arySUplURqvag7+jgcx0vS09t2hAQ5+t7rdPsUXjWuC7MsHzOsLEV6twl4wC34Qyt1il+Tbn0mxnYG0Q0Dyj2+NarRUOyDef3NfX+C0EvMp080TAJMbYsqMbV5/RcM3PsjznrMZ8TZq5FvxEkFvsUBL93W1jzK6LzpVM4/2dR7O5kNFNcB"
+    "Versao":  "4.50.582",
+    "Instalador":  "EnginePro_Setup_4.50.582.exe",
+    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.582/EnginePro_Setup_4.50.582.exe",
+    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.582/EnginePro_Setup_4.50.582.exe.gz",
+    "SHA256":  "662C6417A6F7ABAD673CB1A2724D290F0C6603EC6D206209DA59A989834E8119",
+    "Data":  "2026-12-05 01:08",
+    "Notas":  "",
+    "Assinatura":  "rbsxcTjbiiBC5U5j0OcyxBNgnWKZ+ds51T+mbTxWD9Alf1OaljFMAKzW3xNqepQeDfGc1p6PM3yXq2kiIkmFWX1WOWTolhlZl1fs4cPKLZ3vN924cx4rlBeow9HyJHPQ7YkaTbXcrstiumZF96SM498zNvc/5bx+Eg2yfEs9zg6ApYrp1aVaheiBjqsB3r6FFy4QGu2rKnVdeLBIekoM2zyTi9echAQp1M31GP2S6FGZaHgHqEuNGvC9j7hhxyBVyiiBBF2uFJ5OfLqUIeiIiF3A8yIrwk8ySRnl5/weJBF86q5pRBghhERoFWFqgiA8Ap1YPIMWC5cB0FKB3xqwp9LB7q4t/a/yf0cijWcQp6bbXnEOzmooeIlGWWwksGmW/sIluvg5gqL0EyiaCYxqeXeFdviw90VinVbikytkkRr6L12KE++WAUkUPmmp7Z9tW6ESHkL9yiCr8kHjd7M+U84qDHFRMbYvqx/zFLCzqfeaKI97zRcsqj1DR4xTx4uJ"
 }
