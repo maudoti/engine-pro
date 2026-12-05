@@ -1,10 +1,10 @@
 {
-    "Versao":  "4.50.580",
-    "Instalador":  "EnginePro_Setup_4.50.580.exe",
-    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.580/EnginePro_Setup_4.50.580.exe",
-    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.580/EnginePro_Setup_4.50.580.exe.gz",
-    "SHA256":  "AD458E49CA2C4C454C642ACA8ED8677D5AFF9341AB71F4FB73F0675BA84FD378",
-    "Data":  "2026-12-04 21:42",
-    "Notas":  "Sementes da IA proativa: o inventário passa a levar os sinais pequenos que antecedem a falha (confiabilidade, falhas de aplicativo, telas azuis, engasgos e curva de memória). Ícones fantasmas: o agente sai de forma educada e a limpeza da área do relógio fica invisível.",
-    "Assinatura":  "jRyYSFFvDx5u8rHvFsFJe0nwqJc28fMFpHbVKo0mGWk+5h2KKyrr8TqsgyK9j1qxitJ/Ub+2hlGxKOXnWOiQHPG661zL5+ydFdY9fDGnrhhJvTOc0eKYT0U1RYW1fwY1gG3InJF2qfL7vVcLmPwdB5a5gLtWkbN1A/mFCkKl1Pnp7pmmGhJfZurlUNipN8S88/MSSVr6XSgLJE9RWdSL2otpFy4smROmErqYAnb5Qh4v1KrMcaPNl7DlOL/a7OoDchmgdIRk8gQVXsKTDbHQ7JPkH55RVyoJBx/QYuPynaxQNs3amozgqew4pgkpJG2HCjjUQGVfaEE8U0R/VCaQ3fd9NH20IzPpFcn3uBm2Z12iy+NEht62r6sYHcXcyJuk2mWgDDwcMXp+iyuPYpW6cnjf4FX5tq21XhVESV3hvB3PvZrekMovvjBuSi9coKm/ThQygrEPOMCUXp8m/jP2CmvNt/67PVowB8uRZqx9D/KUFqJYu6dNej8AQBUl//+u"
+    "Versao":  "4.50.581",
+    "Instalador":  "EnginePro_Setup_4.50.581.exe",
+    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.581/EnginePro_Setup_4.50.581.exe",
+    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.581/EnginePro_Setup_4.50.581.exe.gz",
+    "SHA256":  "7CBF77F337DC0E1DDD21048B4E25D5DB68CB5E0DD63D2A7A8D9693F94825055E",
+    "Data":  "2026-12-04 23:50",
+    "Notas":  "Conversa direta com o Claude (etapa 1): os sensores do Engine Pro abrem caso para a inteligência investigar, e as perguntas de diagnóstico só de leitura rodam escondidas, com prioridade baixa, conferidas antes pela própria estação.",
+    "Assinatura":  "ipHu7LzMlyZvbvnfdtQlcIO1qHvY4kXkr8wn6rWWqNPAl9grVTdBpwfk13uPFxheFLGxoftfsKnDpbXhQePaUksitQUfPsb+WcSoO5dzVYXQmUDVgQVnFH1tUfNMHUMDu77p8hRQdj0HQ2qI2qMnEisSAI+B8jDdY7adP3Cs91xe33JgnZzvKqIHrwAOhOm1IbLBSnoY8yeM8MRhu68HcglGGw+4lqFgvliOKkFWyJZrxfUQck9pI7JWO+lWHTpR48X1ZYFmkFXkP6CQsa4uCgUMUFPGYXteMoh19Mea5hb3G7bpOz6VMjToas4UyiqcqNJglrIfKe0/y/arySUplURqvag7+jgcx0vS09t2hAQ5+t7rdPsUXjWuC7MsHzOsLEV6twl4wC34Qyt1il+Tbn0mxnYG0Q0Dyj2+NarRUOyDef3NfX+C0EvMp080TAJMbYsqMbV5/RcM3PsjznrMZ8TZq5FvxEkFvsUBL93W1jzK6LzpVM4/2dR7O5kNFNcB"
 }
