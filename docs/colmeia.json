@@ -5,13 +5,13 @@
     "N48":  1893,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-05 15:45:43",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 37 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-05 15:49",
+                         "Texto":  "Nova versão 4.50.583 publicada: Correções e melhorias",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-05 15:19:53",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-05 15:45:43",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 37 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -20,9 +20,9 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-05 14:49:37",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: O Outlook novo registrou falhas no componente WebView2",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-05 15:19:53",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "",
@@ -30,8 +30,8 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-05 14:49:33",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Código de erro 0x80070002 (ERROR_FILE_NOT_FOUND) no Windows",
+                         "Data":  "2026-12-05 14:49:37",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: O Outlook novo registrou falhas no componente WebView2",
                          "Nivel":  "ok"
                      },
                      {
@@ -40,13 +40,13 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-05 14:36:08",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 15 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-05 14:49:33",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Código de erro 0x80070002 (ERROR_FILE_NOT_FOUND) no Windows",
+                         "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-05 08:29",
-                         "Texto":  "Nova versão 4.50.582 publicada: Correções e melhorias",
+                         "Data":  "2026-12-05 14:36:08",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 15 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -56,25 +56,25 @@
                      }
                  ],
     "Horas":  [
-                  16,
-                  31,
-                  78,
+                  27,
+                  23,
+                  75,
                   6,
                   12,
                   43,
                   6,
                   2,
-                  108,
-                  38,
+                  113,
+                  33,
                   90,
                   138,
                   128,
                   93,
-                  100,
-                  51,
+                  110,
+                  41,
                   34,
-                  72,
-                  48,
+                  85,
+                  35,
                   40,
                   74,
                   34,
@@ -92,20 +92,20 @@
                   13,
                   45,
                   8,
-                  7,
-                  7,
-                  25,
                   8,
-                  37,
-                  25,
+                  6,
+                  29,
+                  5,
+                  55,
+                  6,
                   2,
                   3,
-                  59,
-                  63,
+                  77,
+                  45,
                   15,
                   37
               ],
     "Ultima":  "2026-12-05 15:45:43",
-    "Gerado":  "2026-12-05 15:47:05",
-    "Data":  "2026-12-05 15:47"
+    "Gerado":  "2026-12-05 15:51:01",
+    "Data":  "2026-12-05 15:51"
 }
