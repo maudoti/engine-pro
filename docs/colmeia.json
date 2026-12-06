@@ -1,13 +1,23 @@
 {
     "Resolvidos":  975,
     "Conhecimentos":  4421,
-    "Pesquisas":  47265,
-    "N48":  1843,
+    "Pesquisas":  47269,
+    "N48":  1847,
     "Recentes":  [
+                     {
+                         "Data":  "2026-12-05 22:19:04",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 4 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
+                     },
                      {
                          "Data":  "2026-12-05 22:05",
                          "Texto":  "Nova versão 4.50.584 publicada: Correções e melhorias",
                          "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "Agora: a IA está pesquisando em bases técnicas de diversos países",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-05 21:41:08",
@@ -16,7 +26,7 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 507 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 511 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
@@ -30,33 +40,28 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-05 20:59:53",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 17 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
-                     },
-                     {
                          "Data":  "2026-12-04 10:08:33",
                          "Texto":  "Um novo computador entrou na COLMEIA e já aprende com todos",
                          "Nivel":  "ok"
                      }
                  ],
     "Horas":  [
-                  2,
-                  86,
-                  53,
-                  70,
-                  104,
-                  133,
-                  93,
-                  112,
-                  73,
+                  3,
+                  85,
+                  54,
+                  97,
+                  94,
+                  135,
+                  91,
+                  109,
+                  58,
                   26,
-                  70,
-                  46,
-                  55,
-                  77,
-                  34,
-                  32,
+                  80,
+                  71,
+                  40,
+                  57,
+                  51,
+                  15,
                   57,
                   19,
                   14,
@@ -66,31 +71,31 @@
                   44,
                   22,
                   21,
-                  42,
-                  18,
-                  31,
-                  22,
-                  5,
-                  9,
-                  8,
-                  25,
-                  5,
-                  54,
+                  46,
+                  15,
+                  39,
+                  14,
                   7,
-                  2,
-                  42,
-                  37,
-                  58,
-                  25,
+                  7,
+                  19,
                   16,
                   2,
-                  32,
-                  26,
-                  23,
-                  48,
-                  8
+                  58,
+                  3,
+                  3,
+                  54,
+                  57,
+                  25,
+                  36,
+                  5,
+                  2,
+                  45,
+                  15,
+                  24,
+                  45,
+                  12
               ],
-    "Ultima":  "2026-12-05 21:41:08",
-    "Gerado":  "2026-12-05 22:17:04",
-    "Data":  "2026-12-05 22:17"
+    "Ultima":  "2026-12-05 22:19:04",
+    "Gerado":  "2026-12-05 22:27:04",
+    "Data":  "2026-12-05 22:27"
 }
