@@ -2,7 +2,7 @@
     "Resolvidos":  979,
     "Conhecimentos":  4460,
     "Pesquisas":  47788,
-    "N48":  1544,
+    "N48":  1534,
     "Recentes":  [
                      {
                          "Data":  "2026-12-06 09:06:45",
@@ -16,8 +16,8 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Agora: a IA está pesquisando em bases técnicas de diversos países",
-                         "Nivel":  "ok"
+                         "Texto":  "Hoje a IA já fez 507 pesquisas em bases técnicas",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-06 08:33:37",
@@ -26,17 +26,12 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 507 pesquisas em bases técnicas",
-                         "Nivel":  "info"
+                         "Texto":  "979 problemas resolvidos sozinha pela IA desde o início",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-06 05:22:50",
                          "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Fim do aviso ao fechar com a diretiva ClearBrowsingDataOnExit e falhas do Edge 158 que continuam abertas",
-                         "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "",
-                         "Texto":  "979 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
                      },
                      {
@@ -51,11 +46,11 @@
                      }
                  ],
     "Horas":  [
-                  46,
-                  55,
-                  77,
-                  34,
-                  32,
+                  71,
+                  40,
+                  57,
+                  51,
+                  15,
                   57,
                   19,
                   14,
@@ -65,42 +60,42 @@
                   44,
                   22,
                   21,
-                  42,
-                  18,
-                  31,
-                  22,
-                  5,
-                  9,
-                  8,
-                  25,
-                  5,
-                  54,
+                  46,
+                  15,
+                  39,
+                  14,
                   7,
-                  2,
-                  42,
-                  37,
-                  58,
-                  25,
+                  7,
+                  19,
                   16,
                   2,
-                  32,
-                  26,
-                  23,
-                  48,
-                  8,
-                  12,
-                  38,
-                  32,
-                  47,
+                  58,
+                  3,
+                  3,
+                  54,
+                  57,
+                  25,
+                  36,
                   5,
-                  7,
-                  95,
+                  2,
+                  45,
+                  15,
+                  24,
+                  45,
+                  12,
+                  8,
+                  42,
+                  32,
+                  44,
+                  5,
+                  6,
+                  116,
                   106,
-                  84,
+                  63,
                   45,
                   52
               ],
     "Ultima":  "2026-12-06 09:06:45",
-    "Gerado":  "2026-12-06 09:17:04",
-    "Data":  "2026-12-06 09:17"
+    "Gerado":  "2026-12-06 09:27:04",
+    "Data":  "2026-12-06 09:27"
 }
