@@ -1,17 +1,17 @@
 {
     "Resolvidos":  975,
-    "Conhecimentos":  4421,
+    "Conhecimentos":  4422,
     "Pesquisas":  47273,
-    "N48":  1850,
+    "N48":  1849,
     "Recentes":  [
+                     {
+                         "Data":  "2026-12-05 23:05:20",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Excel travando mesmo depois do reparo automático",
+                         "Nivel":  "ok"
+                     },
                      {
                          "Data":  "2026-12-05 22:49:26",
                          "Texto":  "A IA com aprendizado em COLMEIA fez 8 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-12-05 22:05",
-                         "Texto":  "Nova versão 4.50.584 publicada: Correções e melhorias",
                          "Nivel":  "info"
                      },
                      {
@@ -20,8 +20,8 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-05 21:41:08",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 39 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-05 22:05",
+                         "Texto":  "Nova versão 4.50.584 publicada: Correções e melhorias",
                          "Nivel":  "info"
                      },
                      {
@@ -30,8 +30,8 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-05 21:02:40",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-05 21:41:08",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 39 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -40,62 +40,67 @@
                          "Nivel":  "ok"
                      },
                      {
+                         "Data":  "2026-12-05 21:02:40",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
+                     },
+                     {
                          "Data":  "2026-12-04 10:08:33",
                          "Texto":  "Um novo computador entrou na COLMEIA e já aprende com todos",
                          "Nivel":  "ok"
                      }
                  ],
     "Horas":  [
-                  4,
-                  119,
-                  32,
-                  110,
-                  142,
-                  115,
-                  93,
-                  92,
-                  41,
+                  62,
+                  74,
+                  45,
+                  111,
+                  134,
+                  100,
+                  107,
+                  91,
+                  23,
                   34,
                   85,
                   55,
-                  33,
-                  75,
-                  21,
-                  24,
+                  77,
+                  34,
+                  32,
                   57,
-                  22,
+                  19,
+                  13,
                   2,
-                  38,
+                  43,
                   11,
-                  10,
-                  50,
-                  28,
-                  27,
-                  28,
-                  12,
-                  45,
-                  9,
-                  7,
-                  7,
+                  44,
+                  17,
+                  22,
+                  46,
+                  15,
+                  34,
+                  20,
+                  6,
+                  8,
+                  6,
                   28,
                   5,
                   55,
                   6,
-                  2,
                   3,
+                  2,
                   77,
-                  45,
-                  15,
-                  37,
-                  3,
-                  2,
-                  57,
-                  16,
-                  21,
-                  42,
+                  58,
+                  4,
+                  35,
+                  4,
+                  32,
+                  26,
+                  23,
+                  48,
+                  8,
                   8
               ],
     "Ultima":  "2026-12-05 22:49:26",
-    "Gerado":  "2026-12-05 22:57:05",
-    "Data":  "2026-12-05 22:57"
+    "Gerado":  "2026-12-05 23:07:05",
+    "Data":  "2026-12-05 23:07"
 }
