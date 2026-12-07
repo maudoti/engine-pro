@@ -1,18 +1,18 @@
 {
     "Resolvidos":  983,
-    "Conhecimentos":  4492,
-    "Pesquisas":  48242,
-    "N48":  1401,
+    "Conhecimentos":  4507,
+    "Pesquisas":  48283,
+    "N48":  1441,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-07 04:10:12",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 11 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-07 04:32:43",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Sincronização do OneDrive muito lenta",
+                         "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-07 04:09:58",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-07 04:32:43",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Erro 0x800F0922 (CBS_E_INSTALLERS_FAILED) no Windows Update",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
@@ -20,24 +20,39 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-07 03:59:54",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 39 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-07 04:32:43",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Erro 0x80070043 (ERROR_BAD_NET_NAME) ao abrir pasta ou unidade de rede",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 178 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 219 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-07 01:14:42",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Nome de computador duplicado em estações de imagem clonada e disputa do navegador mestre",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-07 04:32:14",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 52 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "",
                          "Texto":  "983 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "2026-12-07 04:31:43",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "2026-12-07 04:30:10",
+                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
+                         "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "2026-12-07 03:59:54",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 39 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-06 20:15",
@@ -47,55 +62,55 @@
                  ],
     "Horas":  [
                   7,
-                  19,
-                  16,
+                  22,
+                  12,
                   2,
                   58,
                   3,
                   3,
                   54,
-                  57,
-                  25,
-                  36,
-                  5,
-                  2,
-                  45,
+                  69,
                   15,
-                  24,
-                  45,
+                  34,
+                  5,
+                  3,
+                  44,
+                  25,
+                  25,
+                  34,
                   12,
-                  8,
-                  42,
-                  32,
+                  12,
+                  46,
+                  24,
                   44,
                   5,
-                  6,
-                  116,
+                  37,
                   106,
-                  63,
-                  45,
-                  52,
-                  20,
-                  8,
+                  101,
+                  68,
+                  42,
+                  46,
+                  12,
+                  4,
                   34,
                   22,
                   16,
                   54,
                   18,
-                  8,
-                  40,
-                  2,
-                  1,
+                  12,
                   36,
+                  2,
+                  2,
+                  35,
                   8,
-                  8,
-                  43,
-                  26,
-                  44,
+                  9,
+                  52,
+                  21,
+                  47,
                   40,
-                  26
+                  59
               ],
-    "Ultima":  "2026-12-07 04:10:12",
-    "Gerado":  "2026-12-07 04:27:03",
-    "Data":  "2026-12-07 04:27"
+    "Ultima":  "2026-12-07 04:32:14",
+    "Gerado":  "2026-12-07 04:37:03",
+    "Data":  "2026-12-07 04:37"
 }
