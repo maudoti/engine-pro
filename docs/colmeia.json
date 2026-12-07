@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1038,
-    "Conhecimentos":  4530,
-    "Pesquisas":  48672,
-    "N48":  1449,
+    "Conhecimentos":  4534,
+    "Pesquisas":  48708,
+    "N48":  1484,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-07 20:33:36",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-07 20:57:00",
+                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
+                         "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-07 20:33:36",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 22 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-07 20:57:00",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 57 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -20,24 +20,29 @@
                          "Nivel":  "ok"
                      },
                      {
+                         "Data":  "2026-12-07 20:56:56",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "Hoje a IA já fez 643 pesquisas em bases técnicas",
+                         "Nivel":  "info"
+                     },
+                     {
                          "Data":  "2026-12-07 20:06:06",
                          "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: A sincronização do OneDrive não termina",
                          "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 608 pesquisas em bases técnicas",
-                         "Nivel":  "info"
+                         "Texto":  "1.038 problemas resolvidos sozinha pela IA desde o início",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-07 19:45:47",
                          "Texto":  "A IA com aprendizado em COLMEIA fez 45 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "",
-                         "Texto":  "1.038 problemas resolvidos sozinha pela IA desde o início",
-                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-06 20:15",
@@ -47,16 +52,16 @@
                  ],
     "Horas":  [
                   42,
-                  4,
-                  12,
-                  50,
-                  24,
-                  41,
+                  8,
                   8,
                   55,
-                  106,
-                  99,
-                  48,
+                  53,
+                  8,
+                  7,
+                  73,
+                  109,
+                  89,
+                  37,
                   42,
                   46,
                   12,
@@ -66,24 +71,24 @@
                   16,
                   60,
                   8,
-                  8,
-                  37,
+                  40,
+                  5,
                   2,
-                  1,
-                  39,
+                  32,
+                  8,
                   11,
                   2,
                   60,
-                  13,
-                  47,
-                  40,
-                  68,
-                  15,
-                  5,
+                  43,
+                  25,
+                  32,
+                  78,
                   6,
+                  5,
+                  5,
                   4,
-                  26,
-                  17,
+                  29,
+                  14,
                   10,
                   47,
                   22,
@@ -93,9 +98,9 @@
                   15,
                   70,
                   45,
-                  22
+                  57
               ],
-    "Ultima":  "2026-12-07 20:33:36",
-    "Gerado":  "2026-12-07 20:47:03",
-    "Data":  "2026-12-07 20:47"
+    "Ultima":  "2026-12-07 20:57:00",
+    "Gerado":  "2026-12-07 20:57:04",
+    "Data":  "2026-12-07 20:57"
 }
