@@ -2,16 +2,16 @@
     "Resolvidos":  1038,
     "Conhecimentos":  4565,
     "Pesquisas":  48840,
-    "N48":  1521,
+    "N48":  1513,
     "Recentes":  [
+                     {
+                         "Data":  "2026-12-08 00:36:54",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Microsoft 365 Apps com janela em branco que não fecha ao abrir Outlook",
+                         "Nivel":  "ok"
+                     },
                      {
                          "Data":  "2026-12-08 00:22:34",
                          "Texto":  "A IA com aprendizado em COLMEIA fez 59 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-12-08 00:18:50",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
@@ -20,9 +20,9 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-08 00:15:11",
-                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-08 00:18:50",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "",
@@ -30,9 +30,9 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-07 23:38:07",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 7 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-08 00:15:11",
+                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
@@ -40,67 +40,67 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-07 22:01",
-                         "Texto":  "Nova versão 4.50.596 publicada: Correções e melhorias",
+                         "Data":  "2026-12-07 23:38:07",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 7 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-07 20:06:06",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: A sincronização do OneDrive não termina",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-07 22:01",
+                         "Texto":  "Nova versão 4.50.596 publicada: Correções e melhorias",
+                         "Nivel":  "info"
                      }
                  ],
     "Horas":  [
-                  32,
+                  24,
                   44,
                   5,
-                  6,
-                  116,
+                  37,
                   106,
-                  63,
-                  45,
-                  52,
-                  20,
-                  8,
+                  102,
+                  67,
+                  42,
+                  46,
+                  12,
+                  4,
                   34,
                   22,
                   16,
                   54,
                   18,
-                  8,
-                  40,
-                  2,
-                  1,
+                  12,
                   36,
+                  2,
+                  2,
+                  35,
                   8,
-                  8,
-                  43,
-                  26,
-                  44,
+                  9,
+                  52,
+                  21,
+                  47,
                   40,
-                  26,
-                  62,
-                  6,
-                  4,
-                  5,
+                  59,
                   23,
-                  17,
+                  5,
+                  3,
+                  5,
+                  29,
+                  11,
                   14,
                   35,
                   26,
-                  10,
-                  64,
-                  12,
+                  19,
+                  59,
+                  8,
                   0,
                   60,
                   47,
-                  23,
-                  103,
+                  45,
+                  81,
                   15,
                   6,
                   66
               ],
     "Ultima":  "2026-12-08 00:22:34",
-    "Gerado":  "2026-12-08 00:27:03",
-    "Data":  "2026-12-08 00:27"
+    "Gerado":  "2026-12-08 00:37:04",
+    "Data":  "2026-12-08 00:37"
 }
