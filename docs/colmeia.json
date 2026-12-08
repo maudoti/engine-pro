@@ -1,22 +1,32 @@
 {
     "Resolvidos":  1062,
     "Conhecimentos":  4621,
-    "Pesquisas":  48906,
-    "N48":  1118,
+    "Pesquisas":  48921,
+    "N48":  1133,
     "Recentes":  [
+                     {
+                         "Data":  "2026-12-08 09:21:47",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 15 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "2026-12-08 09:21:42",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "Agora: a IA está pesquisando em bases técnicas de diversos países",
+                         "Nivel":  "ok"
+                     },
                      {
                          "Data":  "2026-12-08 08:50:10",
                          "Texto":  "A IA com aprendizado em COLMEIA fez 32 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-08 08:49:59",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
-                         "Nivel":  "info"
-                     },
-                     {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 125 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 140 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
@@ -28,11 +38,6 @@
                          "Data":  "",
                          "Texto":  "1.062 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-12-08 07:55:35",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 1 pesquisa em bases técnicas de diversos países",
-                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-07 22:01",
@@ -49,24 +54,24 @@
                   54,
                   18,
                   8,
-                  36,
-                  6,
+                  40,
+                  2,
                   1,
-                  32,
-                  12,
+                  36,
                   8,
-                  35,
-                  34,
+                  8,
+                  43,
+                  26,
                   44,
-                  24,
-                  42,
+                  40,
+                  26,
                   62,
-                  5,
-                  5,
+                  6,
+                  4,
                   5,
                   23,
-                  11,
-                  20,
+                  17,
+                  14,
                   35,
                   26,
                   10,
@@ -76,11 +81,11 @@
                   60,
                   47,
                   23,
-                  95,
-                  16,
-                  13,
-                  22,
-                  53,
+                  103,
+                  15,
+                  6,
+                  66,
+                  9,
                   15,
                   0,
                   0,
@@ -88,9 +93,9 @@
                   0,
                   0,
                   1,
-                  32
+                  47
               ],
-    "Ultima":  "2026-12-08 08:50:10",
-    "Gerado":  "2026-12-08 09:17:04",
-    "Data":  "2026-12-08 09:17"
+    "Ultima":  "2026-12-08 09:21:47",
+    "Gerado":  "2026-12-08 09:27:05",
+    "Data":  "2026-12-08 09:27"
 }
