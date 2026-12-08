@@ -16,8 +16,8 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Agora: a IA está pesquisando em bases técnicas de diversos países",
-                         "Nivel":  "ok"
+                         "Texto":  "Hoje a IA já fez 710 pesquisas em bases técnicas",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-07 22:01",
@@ -26,18 +26,13 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 710 pesquisas em bases técnicas",
-                         "Nivel":  "info"
+                         "Texto":  "1.038 problemas resolvidos sozinha pela IA desde o início",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-07 21:49:57",
                          "Texto":  "A IA com aprendizado em COLMEIA fez 16 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "",
-                         "Texto":  "1.038 problemas resolvidos sozinha pela IA desde o início",
-                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-07 20:57:31",
@@ -51,14 +46,14 @@
                      }
                  ],
     "Horas":  [
-                  38,
+                  42,
                   32,
-                  47,
+                  44,
                   5,
-                  7,
-                  95,
+                  6,
+                  116,
                   106,
-                  84,
+                  63,
                   45,
                   52,
                   20,
@@ -69,24 +64,24 @@
                   54,
                   18,
                   8,
-                  36,
-                  6,
+                  40,
+                  2,
                   1,
-                  32,
-                  12,
+                  36,
                   8,
-                  35,
-                  34,
+                  8,
+                  43,
+                  26,
                   44,
-                  24,
-                  42,
+                  40,
+                  26,
                   62,
-                  5,
-                  5,
+                  6,
+                  4,
                   5,
                   23,
-                  11,
-                  20,
+                  17,
+                  14,
                   35,
                   26,
                   10,
@@ -96,11 +91,11 @@
                   60,
                   47,
                   23,
-                  95,
-                  16,
-                  13
+                  103,
+                  15,
+                  6
               ],
     "Ultima":  "2026-12-07 22:58:32",
-    "Gerado":  "2026-12-07 23:17:04",
-    "Data":  "2026-12-07 23:17"
+    "Gerado":  "2026-12-07 23:27:04",
+    "Data":  "2026-12-07 23:27"
 }
