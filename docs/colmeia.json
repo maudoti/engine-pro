@@ -1,26 +1,16 @@
 {
     "Resolvidos":  1038,
-    "Conhecimentos":  4608,
+    "Conhecimentos":  4611,
     "Pesquisas":  48873,
-    "N48":  1396,
+    "N48":  1389,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-08 04:41:21",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 9 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-12-08 04:30:39",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "",
-                         "Texto":  "Agora: a IA está pesquisando em bases técnicas de diversos países",
+                         "Data":  "2026-12-08 05:05:22",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Erro ao compartilhar contatos (correção em distribuição) e Ajuda que não abre",
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-08 02:14:22",
+                         "Data":  "2026-12-08 04:41:21",
                          "Texto":  "A IA com aprendizado em COLMEIA fez 9 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
@@ -30,13 +20,23 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-08 00:15:11",
-                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-08 04:30:39",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "",
                          "Texto":  "1.038 problemas resolvidos sozinha pela IA desde o início",
+                         "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "2026-12-08 02:14:22",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 9 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "2026-12-08 00:15:11",
+                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
                          "Nivel":  "ok"
                      },
                      {
@@ -46,56 +46,56 @@
                      }
                  ],
     "Horas":  [
-                  109,
-                  89,
-                  37,
-                  42,
-                  46,
-                  12,
+                  112,
+                  95,
+                  45,
+                  52,
+                  20,
+                  4,
                   6,
                   43,
-                  19,
-                  16,
-                  60,
+                  27,
+                  9,
+                  59,
                   8,
                   40,
                   5,
                   2,
                   32,
+                  12,
                   8,
-                  11,
-                  2,
-                  60,
-                  43,
-                  25,
+                  21,
+                  40,
+                  44,
                   32,
-                  78,
-                  6,
+                  33,
+                  70,
+                  5,
                   5,
                   5,
                   4,
-                  29,
-                  14,
-                  10,
-                  47,
+                  31,
+                  12,
+                  42,
+                  15,
                   22,
                   9,
                   67,
                   0,
-                  15,
-                  70,
+                  26,
+                  59,
                   45,
-                  58,
-                  53,
-                  7,
+                  95,
+                  16,
                   13,
+                  7,
                   68,
-                  0,
-                  15,
+                  11,
+                  4,
                   0,
                   9
               ],
     "Ultima":  "2026-12-08 04:41:21",
-    "Gerado":  "2026-12-08 04:57:04",
-    "Data":  "2026-12-08 04:57"
+    "Gerado":  "2026-12-08 05:07:04",
+    "Data":  "2026-12-08 05:07"
 }
