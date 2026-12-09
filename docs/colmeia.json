@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1161,
     "Conhecimentos":  4691,
-    "Pesquisas":  49624,
-    "N48":  1316,
+    "Pesquisas":  49631,
+    "N48":  1322,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-09 05:59:46",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 43 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-09 06:09:48",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-09 05:59:40",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-09 06:09:48",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 7 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -20,19 +20,19 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-09 05:41:51",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Narrador do Windows na tela de bloqueio (CVE-2026-135312, divulgada publicamente antes da correção)",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-09 05:59:46",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 43 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 328 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 335 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-09 04:55:42",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 54 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-09 05:41:51",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Narrador do Windows na tela de bloqueio (CVE-2026-135312, divulgada publicamente antes da correção)",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
@@ -58,25 +58,25 @@
     "Horas":  [
                   5,
                   5,
-                  4,
-                  31,
-                  12,
-                  42,
-                  15,
-                  22,
-                  9,
-                  67,
-                  0,
+                  23,
+                  11,
+                  20,
+                  35,
                   26,
-                  59,
-                  45,
+                  10,
+                  64,
+                  12,
+                  0,
+                  60,
+                  47,
+                  23,
                   95,
                   16,
                   13,
-                  7,
-                  68,
-                  11,
-                  4,
+                  22,
+                  53,
+                  15,
+                  0,
                   0,
                   9,
                   0,
@@ -90,22 +90,22 @@
                   2,
                   29,
                   45,
-                  23,
-                  74,
-                  51,
-                  12,
+                  45,
+                  83,
+                  24,
+                  8,
                   0,
                   7,
                   31,
-                  72,
-                  57,
-                  31,
+                  89,
+                  41,
+                  44,
+                  56,
+                  21,
                   59,
-                  29,
-                  58,
-                  36
+                  39
               ],
-    "Ultima":  "2026-12-09 05:59:46",
-    "Gerado":  "2026-12-09 06:07:06",
-    "Data":  "2026-12-09 06:07"
+    "Ultima":  "2026-12-09 06:09:48",
+    "Gerado":  "2026-12-09 06:17:05",
+    "Data":  "2026-12-09 06:17"
 }
