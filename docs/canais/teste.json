@@ -1,13 +1,13 @@
 {
-    "Versao":  "4.50.608",
-    "Instalador":  "EnginePro_Setup_4.50.608.exe",
-    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.608/EnginePro_Setup_4.50.608.exe",
-    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.608/EnginePro_Setup_4.50.608.exe.gz",
-    "SHA256":  "7D2863A275FB1C6B8D18681493A8B4C83A301DC8A1AF5E5E97B790E8758817D5",
-    "Data":  "2026-12-09 18:24",
-    "Notas":  "Melhoria: quedas provocadas de propósito (0xE2 e 0xDEADDEAD) ficam fora da regra de 2 telas azuis em 7 dias; Melhoria: campo do botão de ligar segurado lido só como reforço, com os campos crus no dossiê; Novo: relatório semanal da frota com reincidência, só no computador do TI; Novo: modo sombra para a escolha de reparo, que registra sem aplicar; Novo: medição do tempo de abertura e das telas da janela; Novo: nota de saúde da frota com pesos fixos, só no computador do TI; Melhoria: riscos da frota com previsão do disco em dias e botão de ação; Novo: dica do dia sobre Windows e Office no feed; Novo: medição de CPU e duração de cada trabalho do laço",
-    "Assinatura":  "N0h0Wfqd1Qwezgb/b/P5zN/I1whcxi9pzYULN/C5QmYa0NBgVcw1wP+Id+sEdlhrb12R4IArrnaq0evLOmOO/QcKbeYClCG3c9blwb05bUBKeHn8favSthxixtMohgV+m8oXFwDN5oNteX9HSwHbg+HLntvT72DdchilMnPEylTzi3z/WuKA6cfvGUkrFNtzUXNA7l5L7K2siZR767SRv94SQa5NW6H5/g64LWghWtsDUvpVrw2PnGn3FDe+ZcpxivXpRl7ADRHeXQj9Pql2AAlrdN9qpboa80Og9cZXPk3HY7++CB1usUWhPwqZCdx/meLcBUhz/W/Al/FyusFYrP9g0kk2CHN+8MBqAwK7u/+riCGuUdM9ADph2zzmF496C6b7b/EXfkMbI7NddL2ZiAkb/HzxzGhQHnwAM5ccpzW5UWDiqW9LJTBxpfGz64rsgf1jiyB5W+rBHpSigdPON1T4W9zVyqyZ321LuABuzStU3eehNcvjBHqcMQgRdMTX",
+    "Versao":  "4.50.609",
+    "Instalador":  "EnginePro_Setup_4.50.609.exe",
+    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.609/EnginePro_Setup_4.50.609.exe",
+    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.609/EnginePro_Setup_4.50.609.exe.gz",
+    "SHA256":  "98652098B5B2FFA54BF3C09564A02EA5DD2AF3C759AE4D8EE0141B2402A86940",
+    "Data":  "2026-12-09 19:23",
+    "Notas":  "Melhoria: o feed e o site só dizem aprendeu a resolver quando há reparo comprovado na frota, o resto aparece como estudou como resolver; Correção: quem pesquisou um estudo não conta mais como conferente na aprovação; Novo: no computador do TI, estudos de correção de segurança conferidos no inventário da frota, com envio da atualização do Windows às pendentes depois da confirmação; Novo: no computador do TI, eventos citados em estudos medidos na frota como proposta de sensor, sem nada rodar nas estações",
+    "Assinatura":  "kTYL56XYMKWgKow7H4MqAlODiJhU1IK5+YdFZTz7ksVQw2woFeRE0MkGIWSDhVgFhA5BjX3mXnh4iqpGrbvM/b4toHhTkP1Mef487099kKxNa7lACDHY/lmsQjXGqIT2GLiIh/fsU5FBny8I5vAbv/Bj/tP/cR5E0ki1OjffLFCIoc9DgjFihlPBpKCA93RLsMYoCIIB7XOd9FzNKf357mrbC43AL4GxEZFvd4P5BLlKZVrxoBmc8dT9QaG9bNTkxb36PjqlEiEFa0cUE6edgHtMJ8P0yyMxzhXiQwxFxjDMj/iKfDOEA67sSQa1hH+WuXJsAGn4Df6z01Ud8Nwi/PEWibYWrpTmNG8I8/Phy1W4tBiTpBLh5iRrpXN8q8r52Yo+GiPREPeIsMjbXLR0jRXFIV5qCbNBKVZ0+5pMqWGuGdl8WatU1HRMbuoIVdh6YuHh9i9jfWTBersqkWKqtAtZpT9y90RjscA0gMdTTDvzhZIk2U3u5ULI3Lm1NnFG",
     "Canal":  "teste",
-    "Emissao":  "2026-12-09T21:24:43Z",
-    "Assinatura2":  "mSZtBnnDhvi8T9ikUas6HG7u3k13XaOXknqIv4XKqaZK3i5apSYPSEJnrg/I1LV+71zZrw6A8oywQD2CHv7KqFLFopghYC6Y/YfK43E1vdKQla8bSPep9CRdYn14d0AciZ6I+niIG4gzdqapJdnc/cBJPs3H5dVRHoJKAEUD33fJ03E/W45o1Nn3z/IEHh7ayNGRTVu36z5fP0kMhCzyjVFkj4n0/BcZnmVZ05GhDnTgCJlfyCwZpz+7VrXhGqQo1P7FXeXGsxhHPn6UdbU7KHQDU3llETZno3Px9T4Wr7TiuqURamK9y8J/wmm1bn6QdzEglSCVTY2ru2vOPpR7EkEvBh8hU2SBLn70GBfsFEx5OqNTpfUEm6L2Ef6SC6ilUimrK47emRUASGVeixbVUw6Q4ZGET8DG6C9XI+wTqsDI8qxYw3wmy0xKB4WWa/GKOeqfdtuUnqUjYTZQ2zlTDmm9KqiyPLx+MggJUX43EPumZdWRsPkchMT2O77A91CH"
+    "Emissao":  "2026-12-09T22:23:11Z",
+    "Assinatura2":  "M4Yrt/OQJo12CINroSP0De37d/xb84N28ZKaO7KV04bU9R9lSkaVu7qPSKw6kwtyd8rJK1AKwe/ZMFlJ+d4X4FfBLE+2DN2UcylRv+yjZybDRV/6NGEpbf9Raektq1oMaBq1hz2K3U8D+mCFm7KuHh/QmBBBd1OSUxidWf1+zeu4t8M+eDM9FHyPT9kPwSFuoSJAudcvl/N6YyhxUWNdSg5acABG0f2JAD8TMBiSVbn23HVv65EwYBC/pHEW+L8UvgV7LV6XyLpbiXhX4Sm8+U7Wx/lgfUJMDx10S4Phly1a5Gi5zjJ3SQ9rdpO3zTtLAGZskx0MJ9693CsCeqOzbAhW/QGxsFp4KUQOwipPFPCckqP5+tibWQ1tWvmPrlAwoWJsY5Pp3HiaxhBOZsxhzQr+JrHuw6CgQWqZiq/YxE0DT90I53Qrfr+r8CnyMi8nKBY2gMcgbRxCFmufg+z5ciHg20dCTZyyy9WAmjKrieJAB3bFDm6VQitKIOnqa+Nc"
 }
