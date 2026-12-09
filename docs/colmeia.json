@@ -2,16 +2,16 @@
     "Resolvidos":  1186,
     "Conhecimentos":  4695,
     "Pesquisas":  49746,
-    "N48":  1339,
+    "N48":  1338,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-09 12:03:22",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 32 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-09 12:17",
+                         "Texto":  "Nova versão 4.50.604 publicada: Correções e melhorias",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-09 12:03:18",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-09 12:03:22",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 32 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -20,9 +20,9 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-09 12:01:32",
-                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-09 12:03:18",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "",
@@ -30,9 +30,9 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-09 11:31:24",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 2 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-09 12:01:32",
+                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
@@ -40,8 +40,8 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-08 23:56",
-                         "Texto":  "Nova versão 4.50.603 publicada: Correções e melhorias",
+                         "Data":  "2026-12-09 11:31:24",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 2 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -51,21 +51,21 @@
                      }
                  ],
     "Horas":  [
-                  15,
-                  22,
-                  9,
-                  67,
-                  0,
                   26,
-                  59,
-                  45,
+                  10,
+                  64,
+                  12,
+                  0,
+                  60,
+                  47,
+                  23,
                   95,
                   16,
                   13,
-                  7,
-                  68,
-                  11,
-                  4,
+                  22,
+                  53,
+                  15,
+                  0,
                   0,
                   9,
                   0,
@@ -79,28 +79,28 @@
                   2,
                   29,
                   45,
-                  23,
-                  74,
-                  51,
-                  12,
+                  45,
+                  83,
+                  24,
+                  8,
                   0,
                   7,
                   31,
-                  72,
-                  57,
+                  89,
+                  41,
+                  44,
+                  56,
+                  21,
+                  60,
+                  38,
+                  28,
+                  8,
                   31,
-                  59,
-                  29,
-                  58,
-                  36,
-                  35,
-                  7,
-                  32,
-                  11,
-                  3,
-                  34
+                  13,
+                  2,
+                  33
               ],
     "Ultima":  "2026-12-09 12:03:22",
-    "Gerado":  "2026-12-09 12:07:06",
-    "Data":  "2026-12-09 12:07"
+    "Gerado":  "2026-12-09 12:17:06",
+    "Data":  "2026-12-09 12:17"
 }
