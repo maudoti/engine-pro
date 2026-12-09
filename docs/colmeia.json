@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1141,
-    "Conhecimentos":  4676,
-    "Pesquisas":  49512,
-    "N48":  1296,
+    "Conhecimentos":  4677,
+    "Pesquisas":  49525,
+    "N48":  1301,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-09 03:13:18",
+                         "Data":  "2026-12-09 03:34:32",
                          "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-09 03:13:18",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 23 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-09 03:34:32",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 36 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -26,27 +26,17 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 216 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 229 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-09 01:19:07",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Relação de confiança entre a estação e o domínio falhou",
+                         "Data":  "2026-12-09 00:01:58",
+                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
                          "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
                          "Texto":  "1.141 problemas resolvidos sozinha pela IA desde o início",
-                         "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-12-09 01:19:07",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: NETLOGON 5783 \"a configuração da sessão do controlador de domínio não responde",
-                         "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-12-09 00:01:58",
-                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
                          "Nivel":  "ok"
                      },
                      {
@@ -61,43 +51,43 @@
                      }
                  ],
     "Horas":  [
-                  26,
-                  62,
-                  6,
-                  4,
-                  5,
+                  59,
                   23,
-                  17,
+                  5,
+                  3,
+                  5,
+                  29,
+                  11,
                   14,
                   35,
                   26,
-                  10,
-                  64,
-                  12,
+                  19,
+                  59,
+                  8,
                   0,
                   60,
                   47,
-                  23,
-                  103,
+                  45,
+                  81,
                   15,
                   6,
                   66,
                   9,
                   15,
                   0,
-                  0,
-                  9,
+                  4,
+                  5,
                   0,
                   0,
                   1,
                   47,
-                  16,
-                  28,
+                  30,
+                  14,
                   40,
                   3,
                   2,
-                  29,
-                  45,
+                  52,
+                  22,
                   45,
                   83,
                   24,
@@ -105,12 +95,12 @@
                   5,
                   2,
                   45,
-                  75,
-                  41,
-                  55,
-                  45
+                  94,
+                  22,
+                  66,
+                  47
               ],
-    "Ultima":  "2026-12-09 03:13:18",
-    "Gerado":  "2026-12-09 03:27:05",
-    "Data":  "2026-12-09 03:27"
+    "Ultima":  "2026-12-09 03:34:32",
+    "Gerado":  "2026-12-09 03:37:05",
+    "Data":  "2026-12-09 03:37"
 }
