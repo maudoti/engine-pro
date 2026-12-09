@@ -1,16 +1,16 @@
 {
     "Resolvidos":  1152,
-    "Conhecimentos":  4678,
-    "Pesquisas":  49533,
-    "N48":  1291,
+    "Conhecimentos":  4687,
+    "Pesquisas":  49567,
+    "N48":  1284,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-09 04:16:51",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 6 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-09 04:33:44",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 40 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-09 04:16:47",
+                         "Data":  "2026-12-09 04:33:17",
                          "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
@@ -20,28 +20,23 @@
                          "Nivel":  "ok"
                      },
                      {
+                         "Data":  "2026-12-09 04:32:04",
+                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
+                         "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "Hoje a IA já fez 271 pesquisas em bases técnicas",
+                         "Nivel":  "info"
+                     },
+                     {
                          "Data":  "2026-12-09 03:55:16",
                          "Texto":  "A IA com aprendizado em COLMEIA fez 38 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 237 pesquisas em bases técnicas",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-12-09 01:19:07",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu a resolver: Relação de confiança entre a estação e o domínio falhou",
-                         "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "",
                          "Texto":  "1.152 problemas resolvidos sozinha pela IA desde o início",
-                         "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-12-09 00:01:58",
-                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
                          "Nivel":  "ok"
                      },
                      {
@@ -56,42 +51,42 @@
                      }
                  ],
     "Horas":  [
-                  62,
-                  6,
-                  4,
-                  5,
                   23,
-                  17,
+                  5,
+                  3,
+                  5,
+                  29,
+                  11,
                   14,
                   35,
                   26,
-                  10,
-                  64,
-                  12,
+                  19,
+                  59,
+                  8,
                   0,
                   60,
                   47,
-                  23,
-                  103,
+                  45,
+                  81,
                   15,
                   6,
                   66,
                   9,
                   15,
                   0,
-                  0,
-                  9,
+                  4,
+                  5,
                   0,
                   0,
                   1,
                   47,
-                  16,
-                  28,
+                  30,
+                  14,
                   40,
                   3,
                   2,
-                  29,
-                  45,
+                  52,
+                  22,
                   45,
                   83,
                   24,
@@ -99,13 +94,13 @@
                   5,
                   2,
                   45,
-                  75,
-                  41,
-                  55,
-                  45,
-                  21
+                  94,
+                  22,
+                  66,
+                  47,
+                  42
               ],
-    "Ultima":  "2026-12-09 04:16:51",
-    "Gerado":  "2026-12-09 04:27:05",
-    "Data":  "2026-12-09 04:27"
+    "Ultima":  "2026-12-09 04:33:44",
+    "Gerado":  "2026-12-09 04:37:06",
+    "Data":  "2026-12-09 04:37"
 }
