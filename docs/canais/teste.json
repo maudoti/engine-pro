@@ -1,13 +1,13 @@
 {
-    "Versao":  "4.50.602",
-    "Instalador":  "EnginePro_Setup_4.50.602.exe",
-    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.602/EnginePro_Setup_4.50.602.exe",
-    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.602/EnginePro_Setup_4.50.602.exe.gz",
-    "SHA256":  "5B0A62BDCB97457D2BA8853B3853C6C8753808571E716D032409AA83EFC63A5B",
-    "Data":  "2026-12-08 14:40",
+    "Versao":  "4.50.603",
+    "Instalador":  "EnginePro_Setup_4.50.603.exe",
+    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.603/EnginePro_Setup_4.50.603.exe",
+    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.603/EnginePro_Setup_4.50.603.exe.gz",
+    "SHA256":  "013A85DE90E4EEE12F588CB6895D855F87ED5DAFF0513A82E7B91A4601108850",
+    "Data":  "2026-12-08 23:43",
     "Notas":  "Correções e melhorias de estabilidade e segurança.",
-    "Assinatura":  "eiENuFbTARkew/MTigIBwXJuJdMfdfU1v/gaA24ANjE6LU4X68ldLfx99dbA3yYdNTjv4E5wEOUQxR3ZVfTalyMb/IrYsw3t+oHCC5BsBTmrX9kF+2Ll+pcPrFZ3Bfg9EB+kkg4uFpRDLjPiIeRrK/9hm3lEJP6jopDtGZaUdzi8BKBKvIxXMQt1wpBYgMxemS1g+zi35nSJxSaOb0AA+Z1qbdavx3asdQeOr8iSmt1fkISaeP6Y2br8vlEwjp/ZdMwcJQioSqTZGsTW11p+FzzxlyomlNWuRSMlbG9vY86BdKqKn5qV+h77mC/ymuMc0739Cjk4FAUeUaiNMEEWxPRtQhbx7KWVu/he4nuSYrnyUP157mrWt+sprQaWx6Yv/w6TonbJWN6lObnbHq7cf/l5EI6TJpM1xrvpUqGmLOUsMMUR2QWp049fE7gBYBDbc6Q3N6BOq/re6SB4zex3NkcRP5GMW6JpTDWJ2gvexO3HQ5owo+YxVWPm5ix4iBNO",
+    "Assinatura":  "tmNB5LzBjs8Xgb6YCBfWjKYFm3nFOUVnbEZy8A00dZjJN6c9/MZczrJRfroxJGMswa8Hbo/6JfUYhiqczlSibv3Si3uqay73sDeb4DEH8AaJtg8szFgY/ZK1ZH8CsC5lD4fQf7qiqUngJAt6/3MUvHneFi+RzWnQA2i67MXEdOUQBUjyzPcxlcjjbwSwdYj3bqbfAhjPwk2AtBcAeuvZfZ7u3CV9cg1ImcOmGFK9TVDTd3o6nEAxWRmowJkWKtfNuuhY9+sp68qKqCvKJe+7BVfubA0KVV5yb08oJ8pQsFUVGTWrmxn1YKhJNqyoPzNXLmks6/d+vx3hqZOvG3ABDpbO+60asRtZBbioq20KcfgsLvMwRbGFhwqNJAqKuBiautj83aLEz9M4uKvW2zOMToEK8YuQx3trrVU3fUOAZH6z56LrPFoctU82JRpl6maYmR+F5jGOKaBLBMrhFaNUOCFDXZ2jBOM824gHY4SiueTrDojEfgKapeaZhi3qzerh",
     "Canal":  "teste",
-    "Emissao":  "2026-12-08T17:40:42Z",
-    "Assinatura2":  "PcUk6uKu5rub5dQMYmO39JnEUrs9OJVoZ+Fk+iVpGW7mb2GsGh5Jme84XBE8PlgU2RpURRTK8fzNiVpoVFEwF3+B8w3IGpk60w35bJRmqZcVczILd+FQpJDUQUh/2eGwLhtOCastMJEGd7tEc2tsIfApGvfIr+s9LTB/JV60w9elOKURhUS9r7ZUpUhvtZ0eVe11q+a2rRbO9p/vx+y4GxdnHiOGQLkR2RGNsD7UlJs+yx1t8vrxnDIR32TGmbyWay4Lcrb354Sc8e4FBXYotf9qDs9ph8083BIVI0HMbjwSyAcnA8NJFTxEdmXPQV07LnkuyS1AajWQMgGQk9iKAtbqmG2T6RJ/UtpJvPycZemrFdFh7SLzdEdeiyX9n55H+yVxozi5EWUqxO7mwaa0FT+gJNrA0BHOavhIEWCflRJsfMOeYRkpxXkAkLTvzWcKuolt5L0F5FjndFaVlUj6ZLnZ2YdmbY0gUDjCjfU8ddr+7vc+DsbRbO0TbzbEn94A"
+    "Emissao":  "2026-12-09T02:43:44Z",
+    "Assinatura2":  "sfl63neknvYpH8oWN2imJRE0/OiQTY/jn9oeMWiZ7XanS8ku3jWiUjdvyqEiFztnKOnZUyAcZh8zsSwxq/3GnfAbphjwkHo/cOl28EN9ybZWSiQi0TAVQdGySL8dnXLdzjEO8fBAU84KWFqUrIaF+yA6L4H8kazThGecN7Goc+SUuVh/4qN8FQHYjYqXWIRtagdg+35LtrOL/eHxVOzkmLirLiZWUUZxhjBMt/C+RZVwKLDIS4NIZZqfFCELApZ+AnCxDILpRODhqQx40HxvrcowbMEiXMTka7cvj//QUvzdOePw/HGpJYjHpRP0AKOLOl/hiHLVJIQ6NQbHwws0lPwvY0sFehrWAr10KL9yVD7UqrwadmCGMajQhgSR4kcSiGH6XS2+hOsRUhG7hFMsLDljlcnZ55VP0lYcPYdUNfcHET8FpXSk17rPe9tOAwq16gN5KXYcwoAhau3AaiCR1VMZwgNLkjT0kS5TgG6VqdiKK6VoNrMizmQasR4/fX1E"
 }
