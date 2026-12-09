@@ -1,13 +1,13 @@
 {
-    "Versao":  "4.50.607",
-    "Instalador":  "EnginePro_Setup_4.50.607.exe",
-    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.607/EnginePro_Setup_4.50.607.exe",
-    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.607/EnginePro_Setup_4.50.607.exe.gz",
-    "SHA256":  "B1D865123629DDFB25CE6E9C9D7BE987DBE4900AF1623EAF8F23E4FF687845AC",
-    "Data":  "2026-12-09 15:07",
-    "Notas":  "Correções e melhorias de estabilidade e segurança.",
-    "Assinatura":  "BJrYIHuh1oaUzJfQGmJGSe+0PHppKQNJPzITt4+xrnyreN44r/uckECryNUhC2bj3gH+KDvDo4e8FQ02yygIozC7eHyYna0tNwOakl8oqOa6Inbg4e4ZTP8KehufpeVUfmfnc2dcK9ifMMh0zpjSOtnUUvZGmaVhE7olAeMVWDzlzvFcAfn3amKtHLkYIN66+gRK8vBEe/fb3srGjVnVaKgoAZqQWyYgWxNTqkINtI8ldvX57Ufx0W96RPQ1WQZf/XG5UEGwxRkrfQy31ZdmOEDoNpYWvf7r7w99eJ0vXwVtW+lHhtuYiH9hgoKxZ/crHlKw+cNCf0ILY5mPfbzobQf8NnVpo0gRCDl96UjZSfVXJ3e/UTxnHtseFcvyCXgKUK6p/ZxbHNOgsj6NT18GHVYSWAhWKP+G/yWGvKOrzttPpYMLHvSv85avMbyCuwQMk5V9znxLxPm7MePobVYhTbrXf05m6WrJXGSvJhuqPomK5IvYFNGOD4dflByvXfUg",
+    "Versao":  "4.50.608",
+    "Instalador":  "EnginePro_Setup_4.50.608.exe",
+    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.608/EnginePro_Setup_4.50.608.exe",
+    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.608/EnginePro_Setup_4.50.608.exe.gz",
+    "SHA256":  "7D2863A275FB1C6B8D18681493A8B4C83A301DC8A1AF5E5E97B790E8758817D5",
+    "Data":  "2026-12-09 18:24",
+    "Notas":  "Melhoria: quedas provocadas de propósito (0xE2 e 0xDEADDEAD) ficam fora da regra de 2 telas azuis em 7 dias; Melhoria: campo do botão de ligar segurado lido só como reforço, com os campos crus no dossiê; Novo: relatório semanal da frota com reincidência, só no computador do TI; Novo: modo sombra para a escolha de reparo, que registra sem aplicar; Novo: medição do tempo de abertura e das telas da janela; Novo: nota de saúde da frota com pesos fixos, só no computador do TI; Melhoria: riscos da frota com previsão do disco em dias e botão de ação; Novo: dica do dia sobre Windows e Office no feed; Novo: medição de CPU e duração de cada trabalho do laço",
+    "Assinatura":  "N0h0Wfqd1Qwezgb/b/P5zN/I1whcxi9pzYULN/C5QmYa0NBgVcw1wP+Id+sEdlhrb12R4IArrnaq0evLOmOO/QcKbeYClCG3c9blwb05bUBKeHn8favSthxixtMohgV+m8oXFwDN5oNteX9HSwHbg+HLntvT72DdchilMnPEylTzi3z/WuKA6cfvGUkrFNtzUXNA7l5L7K2siZR767SRv94SQa5NW6H5/g64LWghWtsDUvpVrw2PnGn3FDe+ZcpxivXpRl7ADRHeXQj9Pql2AAlrdN9qpboa80Og9cZXPk3HY7++CB1usUWhPwqZCdx/meLcBUhz/W/Al/FyusFYrP9g0kk2CHN+8MBqAwK7u/+riCGuUdM9ADph2zzmF496C6b7b/EXfkMbI7NddL2ZiAkb/HzxzGhQHnwAM5ccpzW5UWDiqW9LJTBxpfGz64rsgf1jiyB5W+rBHpSigdPON1T4W9zVyqyZ321LuABuzStU3eehNcvjBHqcMQgRdMTX",
     "Canal":  "teste",
-    "Emissao":  "2026-12-09T18:07:00Z",
-    "Assinatura2":  "JUQ8E3vqXdSI6ws9nTqWYTmsj4IntlU2EeQq5qph2FRbwZ+1ToSBT1a5c66vWx9imGSFyJEvH/6FR8+VxBB81AEVt9lzoTcS+7OK+gbzhdd+k5/Vx5YSOovlZ2OpC1x7eYKidaq6TxijzJeYwHnlmj70LdtY8U+M/NNJc2DBMWhRC9do4WnVX4qe4Ys/jE18LPS/HCsCMQ8ovhvGBn6NT/jKgU931fLcIqLzSHqp9ZTK2Qw2OWkyLzd4MS6Fzf2nXB4M1ZUNqM12+g5k9e29+AZDkV1ghiaKeVOWBrui6LnlrCpk/gIx2sIaRFxuxFF2YLd4COolZZjEUjKz8bkEblZ0gPoh7S0gacXyN3AUBGIomdZ4UkXXC34fueou8VCBoI9Hu2ttBbN0SuG7eMyvawKNYKxlbiER0e9FZ1U9b6H3lhvBYHGQoghqCAE4jhYplAFdzL7CiWYkOfo/nlXn0rG+aMbiM4jHB6pONHBRmdmgdpYlqU6K6CL4bqVNf8By"
+    "Emissao":  "2026-12-09T21:24:43Z",
+    "Assinatura2":  "mSZtBnnDhvi8T9ikUas6HG7u3k13XaOXknqIv4XKqaZK3i5apSYPSEJnrg/I1LV+71zZrw6A8oywQD2CHv7KqFLFopghYC6Y/YfK43E1vdKQla8bSPep9CRdYn14d0AciZ6I+niIG4gzdqapJdnc/cBJPs3H5dVRHoJKAEUD33fJ03E/W45o1Nn3z/IEHh7ayNGRTVu36z5fP0kMhCzyjVFkj4n0/BcZnmVZ05GhDnTgCJlfyCwZpz+7VrXhGqQo1P7FXeXGsxhHPn6UdbU7KHQDU3llETZno3Px9T4Wr7TiuqURamK9y8J/wmm1bn6QdzEglSCVTY2ru2vOPpR7EkEvBh8hU2SBLn70GBfsFEx5OqNTpfUEm6L2Ef6SC6ilUimrK47emRUASGVeixbVUw6Q4ZGET8DG6C9XI+wTqsDI8qxYw3wmy0xKB4WWa/GKOeqfdtuUnqUjYTZQ2zlTDmm9KqiyPLx+MggJUX43EPumZdWRsPkchMT2O77A91CH"
 }
