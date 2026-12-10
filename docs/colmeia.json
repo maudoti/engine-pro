@@ -1,17 +1,17 @@
 {
-    "Resolvidos":  1293,
-    "Conhecimentos":  4735,
+    "Resolvidos":  1302,
+    "Conhecimentos":  4737,
     "Pesquisas":  50458,
-    "N48":  1351,
+    "N48":  1338,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-10 16:55:48",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-10 17:07:22",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Atualização de segurança do .NET Framework falhando com 0x80070490",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-10 16:55:48",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 20 pesquisas em bases técnicas de diversos países",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
@@ -20,8 +20,8 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-10 15:42:10",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 29 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-10 16:55:48",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 20 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -30,50 +30,55 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-09 15:28",
-                         "Texto":  "Nova versão 4.50.607 publicada: Correções e melhorias",
+                         "Data":  "2026-12-10 15:42:10",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 29 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "1.293 problemas resolvidos sozinha pela IA desde o início",
+                         "Texto":  "1.302 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "2026-12-09 15:28",
+                         "Texto":  "Nova versão 4.50.607 publicada: Correções e melhorias",
+                         "Nivel":  "info"
                      }
                  ],
     "Horas":  [
-                  74,
-                  51,
-                  12,
+                  80,
+                  35,
+                  8,
                   0,
                   7,
                   31,
                   72,
-                  57,
-                  31,
-                  59,
-                  29,
                   58,
-                  36,
-                  35,
-                  7,
-                  32,
-                  11,
-                  3,
-                  34,
+                  44,
+                  56,
+                  18,
+                  58,
+                  43,
+                  28,
+                  8,
+                  31,
+                  13,
+                  2,
+                  33,
                   19,
-                  19,
-                  38,
+                  20,
+                  37,
                   81,
                   15,
-                  7,
-                  56,
+                  46,
+                  17,
                   33,
                   49,
                   28,
                   14,
-                  30,
-                  70,
+                  53,
                   71,
+                  47,
                   69,
                   0,
                   0,
@@ -91,6 +96,6 @@
                   20
               ],
     "Ultima":  "2026-12-10 16:55:48",
-    "Gerado":  "2026-12-10 17:07:07",
-    "Data":  "2026-12-10 17:07"
+    "Gerado":  "2026-12-10 17:15:09",
+    "Data":  "2026-12-10 17:15"
 }
