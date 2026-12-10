@@ -1,13 +1,13 @@
 {
-    "Versao":  "4.50.609",
-    "Instalador":  "EnginePro_Setup_4.50.609.exe",
-    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.609/EnginePro_Setup_4.50.609.exe",
-    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.609/EnginePro_Setup_4.50.609.exe.gz",
-    "SHA256":  "98652098B5B2FFA54BF3C09564A02EA5DD2AF3C759AE4D8EE0141B2402A86940",
-    "Data":  "2026-12-09 19:23",
-    "Notas":  "Melhoria: o feed e o site só dizem aprendeu a resolver quando há reparo comprovado na frota, o resto aparece como estudou como resolver; Correção: quem pesquisou um estudo não conta mais como conferente na aprovação; Novo: no computador do TI, estudos de correção de segurança conferidos no inventário da frota, com envio da atualização do Windows às pendentes depois da confirmação; Novo: no computador do TI, eventos citados em estudos medidos na frota como proposta de sensor, sem nada rodar nas estações",
-    "Assinatura":  "kTYL56XYMKWgKow7H4MqAlODiJhU1IK5+YdFZTz7ksVQw2woFeRE0MkGIWSDhVgFhA5BjX3mXnh4iqpGrbvM/b4toHhTkP1Mef487099kKxNa7lACDHY/lmsQjXGqIT2GLiIh/fsU5FBny8I5vAbv/Bj/tP/cR5E0ki1OjffLFCIoc9DgjFihlPBpKCA93RLsMYoCIIB7XOd9FzNKf357mrbC43AL4GxEZFvd4P5BLlKZVrxoBmc8dT9QaG9bNTkxb36PjqlEiEFa0cUE6edgHtMJ8P0yyMxzhXiQwxFxjDMj/iKfDOEA67sSQa1hH+WuXJsAGn4Df6z01Ud8Nwi/PEWibYWrpTmNG8I8/Phy1W4tBiTpBLh5iRrpXN8q8r52Yo+GiPREPeIsMjbXLR0jRXFIV5qCbNBKVZ0+5pMqWGuGdl8WatU1HRMbuoIVdh6YuHh9i9jfWTBersqkWKqtAtZpT9y90RjscA0gMdTTDvzhZIk2U3u5ULI3Lm1NnFG",
+    "Versao":  "4.50.610",
+    "Instalador":  "EnginePro_Setup_4.50.610.exe",
+    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.610/EnginePro_Setup_4.50.610.exe",
+    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.610/EnginePro_Setup_4.50.610.exe.gz",
+    "SHA256":  "0644A82E2523519492B8F8BF187481DE0420F2DB7E22AA98E5794E3F51152B4C",
+    "Data":  "2026-12-10 16:05",
+    "Notas":  "Correção: no computador do TI, clicar no texto de uma linha do cartão do motor heurístico faz a ação da linha (antes abria o Autodiagnóstico); Melhoria: o cartão Aprendeu recentemente passa a se chamar Estudou recentemente e só marca resolve na prática o estudo com reparo comprovado na frota",
+    "Assinatura":  "ZDe7aVXW7Cw0TjgLXQbcEfjfFpdY7oMLLht1x0Xant39Foyfs5j06Ys7QfoFRqPetjruMsUXtsjwyTOa+g+P/h8DQhQPGvmrH6ZRhpPptfPPEQJBFRPrT5NOPN9pqmGd0dpaRZvnIndeqSaCHaC+ivAnJsA+xkDEY2OBzsirmljvODVjJ7KKd8kPpVx/mkMshFpHmu/LQRVuDt71RI30xq+BqbUgoAkEsxvfgk51ELWEShTfs1m/syldk9AvWDsLhNuOCIMtdOEQ9TNvoGmBQ+T5HTlCwDTeELPJkdqx0nxUy14Er7Ru/43i7KzfZfzFQFNJeYHmlaUH8SDDN4IA/m4rBX9CGlDDTKZSe1EPkRsbh/9/DBlKzlubPoVuU8sHiZ7reTKr3+xeGkI6XjJYCfHm4dF+BKnX+l5V/OU+YJKYSElTSxloGcxj/dFhnDzSnH1MkS4hnSAoHqx2USVYsQ60JesdOquBINNEX/ccuLnczq9BSmHwQ5zuvh1dLZhf",
     "Canal":  "teste",
-    "Emissao":  "2026-12-09T22:23:11Z",
-    "Assinatura2":  "M4Yrt/OQJo12CINroSP0De37d/xb84N28ZKaO7KV04bU9R9lSkaVu7qPSKw6kwtyd8rJK1AKwe/ZMFlJ+d4X4FfBLE+2DN2UcylRv+yjZybDRV/6NGEpbf9Raektq1oMaBq1hz2K3U8D+mCFm7KuHh/QmBBBd1OSUxidWf1+zeu4t8M+eDM9FHyPT9kPwSFuoSJAudcvl/N6YyhxUWNdSg5acABG0f2JAD8TMBiSVbn23HVv65EwYBC/pHEW+L8UvgV7LV6XyLpbiXhX4Sm8+U7Wx/lgfUJMDx10S4Phly1a5Gi5zjJ3SQ9rdpO3zTtLAGZskx0MJ9693CsCeqOzbAhW/QGxsFp4KUQOwipPFPCckqP5+tibWQ1tWvmPrlAwoWJsY5Pp3HiaxhBOZsxhzQr+JrHuw6CgQWqZiq/YxE0DT90I53Qrfr+r8CnyMi8nKBY2gMcgbRxCFmufg+z5ciHg20dCTZyyy9WAmjKrieJAB3bFDm6VQitKIOnqa+Nc"
+    "Emissao":  "2026-12-10T19:05:57Z",
+    "Assinatura2":  "M8cPiGTunKBM0MiO6hRIF9fQ2s08HxA8MjRGdQh4NHKdpkK+X6snzSBXYc8V4//oPPrSXj4BKQcoM5D3dseuFIlfk1XRzgOdAOI0/W+t0TYukL3ctBTXSHJ/64R1miO1REozsvb9+ndC2Vs04tDWLGDbJjI6V91BWD+HI5rkzK/BKkkdvzQYvy6fKDw8W9AbmiB5bSDqNIgc6NZBpGn64smjoS1gEd2b/jG/hVoc7Z1ZbqzhCGziSJcSY4bcUKRbVogin0a1aVnocSPuUXq1uAzsTjWQEzLVF68BrT44kvbHCrStCWVqHJNF/FJ/j3X25kOi4yyMXrfaVna2fDp6UBHX7Snk9ZAI5AGn7VSlSs6hGdJZwmQJBCRqSnTJse4rWd1ElDuwvMoc01k+Mhd1KU9TdLy6+th5SP1YpnogRy4oNn9n86bp/urxLv6EbLMHmJhVCvXTS7cZvy9CyD+o3+B6Tuv3qpRRgPTLXLrLH2vw8cVRU2w8N6G7TogmuzKa"
 }
