@@ -16,8 +16,8 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Agora: a IA está pesquisando em bases técnicas de diversos países",
-                         "Nivel":  "ok"
+                         "Texto":  "Hoje a IA já fez 166 pesquisas em bases técnicas",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-11 09:32:40",
@@ -26,18 +26,13 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 166 pesquisas em bases técnicas",
-                         "Nivel":  "info"
+                         "Texto":  "1.354 problemas resolvidos sozinha pela IA desde o início",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-11 09:04:06",
                          "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Travamento com Object Enabler ou plug-in ainda em .NET 8 e o erro fatal e0434352h",
                          "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "",
-                         "Texto":  "1.354 problemas resolvidos sozinha pela IA desde o início",
-                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-11 09:04:04",
@@ -53,21 +48,21 @@
     "Horas":  [
                   2,
                   33,
+                  38,
                   19,
-                  37,
+                  80,
                   20,
-                  81,
-                  15,
-                  46,
+                  22,
+                  39,
                   17,
                   33,
-                  49,
-                  28,
+                  64,
+                  13,
                   14,
-                  53,
+                  77,
                   71,
-                  47,
                   69,
+                  23,
                   0,
                   0,
                   0,
@@ -81,9 +76,9 @@
                   0,
                   34,
                   12,
-                  20,
                   29,
-                  54,
+                  48,
+                  26,
                   27,
                   16,
                   67,
@@ -91,16 +86,16 @@
                   18,
                   1,
                   3,
-                  30,
+                  42,
                   22,
-                  37,
-                  0,
+                  25,
                   0,
                   8,
+                  0,
                   31,
                   26
               ],
     "Ultima":  "2026-12-11 10:06:43",
-    "Gerado":  "2026-12-11 10:17:04",
-    "Data":  "2026-12-11 10:17"
+    "Gerado":  "2026-12-11 10:27:04",
+    "Data":  "2026-12-11 10:27"
 }
