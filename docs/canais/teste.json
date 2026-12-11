@@ -1,13 +1,13 @@
 {
-    "Versao":  "4.50.611",
-    "Instalador":  "EnginePro_Setup_4.50.611.exe",
-    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.611/EnginePro_Setup_4.50.611.exe",
-    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.611/EnginePro_Setup_4.50.611.exe.gz",
-    "SHA256":  "0346D9E21E8843C0C9B8394A83145483DCC2CA79AD2A45A20B26F9F341A1CC01",
-    "Data":  "2026-12-10 17:15",
-    "Notas":  "Correção: o título do topo não diz mais Tudo em ordem quando há alerta, mostra quantos alertas pedem atenção; Correção: no computador do TI, a janela da frota mostra os aprendizados de segurança conferidos mesmo quando é aberta logo depois de o programa iniciar; Correção: os resumos mostram o número medido nas frases sobre a máquina, sem trocar por oculto",
-    "Assinatura":  "tJWSy9nb/UmaO09qBrhF3WT+k5LfPln54hVpPd7QRYlXVLxJGv3GZshqXzpQVuyWo1Fc+lbGJWPbhnNbzqowOReWr4dc680EVaKpQiPn8yKk2bFURlAcC1TWhut78Tyb9jy0U6PER1shBOScs04aEEFCgdW2IfKurcSgkyprDDinQFQrLgaW7YPrKLEZ6zTBRcVbl92jJ9opzx5gLgwfpY1OwFqK2MqlNMIU0fkeHPggSS7OPjY2ufN/x2MclY2ZI3SEwDIo+Sv2DLG9xzD6BMrswbXIh6VBEi/AJUJi6NttPzZK6MoLVyospOHDz7aLVrllHvZYU5JWMhXGFM5PMxrMXFzegGDLSmHM4rsJ7kbRn1+WGiSwjo9e+4Ht4iKRzBPrABxOI9lq48bgJV9h0XgZw1EJH9m7ZoaOwcf4cduG6ZWXFyccrKe2h3/LHNfsdq+wI+/hM+6zWVExOyQvxwcFN7qlPdA3wD2ZLejn6Qfau/nUTtECU1Lte2aapM8Y",
+    "Versao":  "4.50.612",
+    "Instalador":  "EnginePro_Setup_4.50.612.exe",
+    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.612/EnginePro_Setup_4.50.612.exe",
+    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.612/EnginePro_Setup_4.50.612.exe.gz",
+    "SHA256":  "CCE2C6AB746CF0608A3B62F1123B12B6DD396A60F3C12704B94F6385379BAEBB",
+    "Data":  "2026-12-11 02:55",
+    "Notas":  "Correção: no computador do TI, os servidores nunca entram na conferência das correções de segurança nem no envio da atualização em lote",
+    "Assinatura":  "FsV/BkldseV2JYPH3BefGkxxmNbVlsItB3EjQEVFoKRs/xeYbw2/eEpqR9Wd/d6pDyv4MgEUCAr3eC7NrQWPaidAxps7bjiSDJdKvTTJF5q09PBGG+2WfKMD/NxGk0RCw90besqLU4EMSYbyx31k9tAbLIH6vXfI5XO94KIJ6u8YkPTXL+esVq7/sUm+9aGfLwfJ8NqDjERAOa/8yWjyJRmWGqzLnuQ88nwtnDEu+R3f5VGFY6jRaniE2FmB2AzrCJgrlBmQLw7bhoRFzcLaREyXGxo8Ks4KtfOD7y7mk0kN99ht0f14eZKndx30qdZRP16BKMNByGYFoGC1gO5VnS7tg1LdrGBOX1VqARLICHzNPKwS4zPKAW+bo7Fgk6fUIt5biQIEApKb22xEoQiS6XBmCO4LndBRh1F2G3wog6X3URKrjbl9Oo4/nyYg59+BM4h7J20ADF/FxvohT0+avUHPRpfxjFSS+G0rQwFGcWzooQRDrEnIZLAqcEpy78YA",
     "Canal":  "teste",
-    "Emissao":  "2026-12-10T20:15:07Z",
-    "Assinatura2":  "OvrSPcv6ktlnlqJf+TiTzt+Kk1SYMPOehEodtzqCdrwm7JdK22qk27fN5dsI+VbepAYXF0eDzkjEaZ9D/faBezlK/YZA/X8k2Mjj6exGWhnJ6ovWDAZ5NpPa7epw8gQSqSx86c3qbkHBCQJ7nlfJ8GQC1nco1XwQ8c5RVRKJR0ubkXgZleBmvr7fVLf0PkVX0Pbjud147nVY8hWxH1QL3MYFwKCRc3yEXkRpDfWmw6awcEExYbVpqYXKBpL7miOoNA0pOvGn3ZqC33XpjU8TzYkBwUQTH57XlsgMNJ9G2QTQZ9ytnv6agD9BKv3JK0zhpsJ9+IalM3sj09Oyzli9UiRqkNSLD0GI9sZFQc33EeOqlPJgcdqCkVr6EwLDjNWoizdxUojDV7HOLYrsV0SeqTq2M6QUZzqvx6LzZtbGHXq1nVAMsbOwzhPj4WUaIKVw34ZkgTCOjFmajF65ReFlDyfAGpS5fHCqMHqzIHXltwXHP9tWk+0MmIM8CnrjnAu+"
+    "Emissao":  "2026-12-11T05:55:56Z",
+    "Assinatura2":  "TQ4hVJo3E7qDqSNYa6ePzJkpSs3ibaGzFqnMnGC2+M/LSrBpCPCgzzswGfL/1asrbT5aDqMeqaPur/yNF1eFMlsfK7SIkKZYFhuyBFSMilMJhedmbTVcIBdbiNVq4+yFZYwkZMVqHcDVIgrUgkEhbaCAkLMe+1SvF1STIOqdJvdE2Vflq8Q/c+AhUXvBoLO+pzGXcrDRtmH6/fETkFJsPmNQMDuBYSCaXE3/8l7GZmC5tCXljGDlSp0gQizyrdQUBso1RxFLX1ptSUxgD6XqK3E83AxKQZQNVj9VxERiG4aJjAN+E9a0YlPcBAz1+3d4EChKa074nuSG7NSNZiW7FxMNER5L9QqrZv5ODYr43Yjlqcze2wH/SwQ+LkOwE4/VrMT5l8c6INHII2biHbjWbde+ov6cH+dVVuxs/AaE5niyhTKOlDeg24O0be6o4zCrhWnXocT6RcAhdkqPOpGIXntREw4ht49nSjisXwX08ZIEWAelzkVZC+Raol3hYVeD"
 }
