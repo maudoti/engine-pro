@@ -1,13 +1,13 @@
 {
-    "Versao":  "4.50.612",
-    "Instalador":  "EnginePro_Setup_4.50.612.exe",
-    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.612/EnginePro_Setup_4.50.612.exe",
-    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.612/EnginePro_Setup_4.50.612.exe.gz",
-    "SHA256":  "CCE2C6AB746CF0608A3B62F1123B12B6DD396A60F3C12704B94F6385379BAEBB",
-    "Data":  "2026-12-11 02:55",
-    "Notas":  "Correção: no computador do TI, os servidores nunca entram na conferência das correções de segurança nem no envio da atualização em lote",
-    "Assinatura":  "FsV/BkldseV2JYPH3BefGkxxmNbVlsItB3EjQEVFoKRs/xeYbw2/eEpqR9Wd/d6pDyv4MgEUCAr3eC7NrQWPaidAxps7bjiSDJdKvTTJF5q09PBGG+2WfKMD/NxGk0RCw90besqLU4EMSYbyx31k9tAbLIH6vXfI5XO94KIJ6u8YkPTXL+esVq7/sUm+9aGfLwfJ8NqDjERAOa/8yWjyJRmWGqzLnuQ88nwtnDEu+R3f5VGFY6jRaniE2FmB2AzrCJgrlBmQLw7bhoRFzcLaREyXGxo8Ks4KtfOD7y7mk0kN99ht0f14eZKndx30qdZRP16BKMNByGYFoGC1gO5VnS7tg1LdrGBOX1VqARLICHzNPKwS4zPKAW+bo7Fgk6fUIt5biQIEApKb22xEoQiS6XBmCO4LndBRh1F2G3wog6X3URKrjbl9Oo4/nyYg59+BM4h7J20ADF/FxvohT0+avUHPRpfxjFSS+G0rQwFGcWzooQRDrEnIZLAqcEpy78YA",
+    "Versao":  "4.50.613",
+    "Instalador":  "EnginePro_Setup_4.50.613.exe",
+    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.613/EnginePro_Setup_4.50.613.exe",
+    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.613/EnginePro_Setup_4.50.613.exe.gz",
+    "SHA256":  "6000BBA2C15934892E6064F095FE4BEF7101A62C3AF9B83AD6A340A27CAD8B17",
+    "Data":  "2026-12-11 03:45",
+    "Notas":  "Correção: o título do topo nunca mostra menos pontos de atenção que os alertas do selo; Correção: no computador do TI, o aviso de leitura de e-mail parada some quando a leitura volta; Correção: o dossiê de tela azul diz por que o driver culpado ainda não foi apontado, e a análise dos arquivos de tela azul roda sozinha, em segundo plano, nas máquinas que já têm o depurador da Microsoft",
+    "Assinatura":  "DxQ5gfWwGkw0c8UWQZX4zDBP45xhWK6Z2KOo/VTfKVcKrRp4J6dcAZ5Fs/CS7D10LJMAAlz8BDgCa4yRytjVaMolwczendUEHeOEBtSG34kZl37aRwiCcWPlHewawA1ZmehKiUZrf2Jrx7/FxVpVhyzdKxTUhCiCughQ+OXO0IxP5MhizY/0mNAIUYkE0kwI8CNJxdOTw9umUPiPqdKy3YhEt/6YhU3eUeI6NSHkF+oExhjMNT0iQJMB4W5/Ku9Ww5zDnsWkP3iJ+C2KSR5x6bsXTH2HRA7F1Q3H+Ysks4TsN8YB3uPdWAsuddgvgx3TA6dnLt/x0fDTQPR5WE1i6xFvCRdC2uP08CPrteHU21VYaTpVl3o+hVIKXfqk7UNRtvAktDRtj/hCXYRnXZKacQhohJUnsmbM5BOsQ49hRdvezkl+ev7hBwvmQ9IeXOiNmOZS1jdtVyjsgRyKiLiLBXjgDA92SLFvWEMrJkdrZtmoz+7lobKwy/5R14NKkrhw",
     "Canal":  "teste",
-    "Emissao":  "2026-12-11T05:55:56Z",
-    "Assinatura2":  "TQ4hVJo3E7qDqSNYa6ePzJkpSs3ibaGzFqnMnGC2+M/LSrBpCPCgzzswGfL/1asrbT5aDqMeqaPur/yNF1eFMlsfK7SIkKZYFhuyBFSMilMJhedmbTVcIBdbiNVq4+yFZYwkZMVqHcDVIgrUgkEhbaCAkLMe+1SvF1STIOqdJvdE2Vflq8Q/c+AhUXvBoLO+pzGXcrDRtmH6/fETkFJsPmNQMDuBYSCaXE3/8l7GZmC5tCXljGDlSp0gQizyrdQUBso1RxFLX1ptSUxgD6XqK3E83AxKQZQNVj9VxERiG4aJjAN+E9a0YlPcBAz1+3d4EChKa074nuSG7NSNZiW7FxMNER5L9QqrZv5ODYr43Yjlqcze2wH/SwQ+LkOwE4/VrMT5l8c6INHII2biHbjWbde+ov6cH+dVVuxs/AaE5niyhTKOlDeg24O0be6o4zCrhWnXocT6RcAhdkqPOpGIXntREw4ht49nSjisXwX08ZIEWAelzkVZC+Raol3hYVeD"
+    "Emissao":  "2026-12-11T06:45:44Z",
+    "Assinatura2":  "om2saLXbSCAd/M+Bg7OObdaXZYUKAAC3C55pMnMv7hevS9cdyQ/oGUkYm1da+IjGVXPxvBrRB3R6sPEbG/Epzmj+XlghqiDbGM3Zj1Z6vjTK5KZZVK0FgNuSG+jSyrFoVpGKdeDxlMOGqunBsh+gc43JLuHP9DOWXwmf2dZpNU6A/3nMt99YGHF9EuQpkS0u2ermLAu0npt7bgfURHjYT1j14STMZ/zVDT212CUlsVSm00FNbfkmGHloQ+nhxgib+vrpswOzPWwS51LYinnAE+vK5oBYsKbk6O2tilLhDe5xHyc1Sa8k49sZTzigeTZ5iVcD0pTVVmGq3m3LXNTZb1lZ9GHkGXzSacDSYpQ5iDyQ8XeWsMfUcQTUHwT4lysykaADktRY/zE/O3yc1Lc1gh++KoHuwn/Ebew9cSDBiLzZSIYVn2dFoJ9OiSc+E+Q2xJEGm/7LCUYhF6yRcKPAzFYw58Mz5LSC358j8YEfH76qRXJzzhV+5BhrJC4npzux"
 }
