@@ -1,8 +1,8 @@
 {
-    "Resolvidos":  1347,
+    "Resolvidos":  1348,
     "Conhecimentos":  4783,
     "Pesquisas":  50789,
-    "N48":  1123,
+    "N48":  1122,
     "Recentes":  [
                      {
                          "Data":  "2026-12-11 07:24:36",
@@ -26,12 +26,12 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "1.347 problemas resolvidos sozinha pela IA desde o início",
+                         "Texto":  "1.348 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-11 04:41:19",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Tela azul 0x27 RDR_FILE_SYSTEM com mrxsmb20.sys em notebook com Arquivos Offline e unidades mapeadas",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Tela azul 0x8E KERNEL_MODE_EXCEPTION_NOT_HANDLED com driver de vídeo Intel em Dell Latitude e OptiPlex",
                          "Nivel":  "info"
                      },
                      {
@@ -41,24 +41,24 @@
                      }
                  ],
     "Horas":  [
-                  32,
-                  11,
-                  3,
-                  34,
+                  31,
+                  13,
+                  2,
+                  33,
                   19,
-                  19,
-                  38,
+                  37,
+                  20,
                   81,
                   15,
-                  7,
-                  56,
+                  46,
+                  17,
                   33,
                   49,
                   28,
                   14,
-                  30,
-                  70,
+                  53,
                   71,
+                  47,
                   69,
                   0,
                   0,
@@ -75,22 +75,22 @@
                   12,
                   20,
                   29,
-                  41,
-                  40,
-                  15,
-                  55,
-                  23,
+                  54,
                   27,
+                  16,
+                  67,
+                  19,
+                  18,
                   1,
                   3,
-                  23,
-                  29,
+                  30,
+                  22,
                   37,
                   0,
                   0,
                   8
               ],
     "Ultima":  "2026-12-11 07:24:36",
-    "Gerado":  "2026-12-11 08:07:04",
-    "Data":  "2026-12-11 08:07"
+    "Gerado":  "2026-12-11 08:17:05",
+    "Data":  "2026-12-11 08:17"
 }
