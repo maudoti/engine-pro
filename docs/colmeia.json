@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1323,
-    "Conhecimentos":  4761,
-    "Pesquisas":  50758,
-    "N48":  1223,
+    "Conhecimentos":  4776,
+    "Pesquisas":  50774,
+    "N48":  1207,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-11 04:27:04",
+                         "Data":  "2026-12-11 04:28:44",
                          "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-11 04:27:04",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 22 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-11 04:28:44",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 40 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -26,49 +26,44 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 76 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 94 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-10 17:07:22",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Atualização de segurança do .NET Framework falhando com 0x80070490",
+                         "Data":  "2026-12-09 15:28",
+                         "Texto":  "Nova versão 4.50.607 publicada: Correções e melhorias",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
                          "Texto":  "1.323 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-12-09 15:28",
-                         "Texto":  "Nova versão 4.50.607 publicada: Correções e melhorias",
-                         "Nivel":  "info"
                      }
                  ],
     "Horas":  [
-                  63,
-                  42,
+                  35,
+                  43,
                   21,
-                  8,
-                  31,
-                  13,
+                  1,
+                  42,
                   2,
-                  33,
+                  3,
+                  32,
                   38,
                   19,
                   80,
                   20,
                   22,
                   39,
-                  17,
-                  33,
-                  64,
-                  13,
-                  14,
+                  34,
+                  34,
+                  46,
+                  23,
+                  4,
                   77,
                   71,
-                  69,
-                  23,
+                  72,
+                  20,
                   0,
                   0,
                   0,
@@ -77,12 +72,12 @@
                   4,
                   16,
                   9,
-                  0,
-                  18,
-                  0,
-                  34,
                   12,
-                  29,
+                  6,
+                  1,
+                  33,
+                  24,
+                  17,
                   48,
                   26,
                   27,
@@ -93,9 +88,9 @@
                   1,
                   3,
                   42,
-                  22
+                  40
               ],
-    "Ultima":  "2026-12-11 04:27:04",
-    "Gerado":  "2026-12-11 04:27:09",
-    "Data":  "2026-12-11 04:27"
+    "Ultima":  "2026-12-11 04:28:44",
+    "Gerado":  "2026-12-11 04:37:06",
+    "Data":  "2026-12-11 04:37"
 }
