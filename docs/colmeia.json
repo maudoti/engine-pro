@@ -1,12 +1,32 @@
 {
     "Resolvidos":  1354,
     "Conhecimentos":  4789,
-    "Pesquisas":  50820,
-    "N48":  1122,
+    "Pesquisas":  50834,
+    "N48":  1125,
     "Recentes":  [
+                     {
+                         "Data":  "2026-12-11 09:32:40",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 44 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "2026-12-11 09:32:22",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "Agora: a IA está pesquisando em bases técnicas de diversos países",
+                         "Nivel":  "ok"
+                     },
                      {
                          "Data":  "2026-12-11 09:04:06",
                          "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Travamento com Object Enabler ou plug-in ainda em .NET 8 e o erro fatal e0434352h",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "Hoje a IA já fez 154 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
@@ -16,23 +36,8 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 140 pesquisas em bases técnicas",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-12-11 09:03:29",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 30 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "",
                          "Texto":  "1.354 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-12-11 09:03:14",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
-                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-11 08:29:39",
@@ -46,24 +51,24 @@
                      }
                  ],
     "Horas":  [
-                  13,
                   2,
-                  33,
+                  3,
+                  32,
                   38,
                   19,
                   80,
                   20,
                   22,
                   39,
-                  17,
-                  33,
-                  64,
-                  13,
-                  14,
+                  34,
+                  34,
+                  46,
+                  23,
+                  4,
                   77,
                   71,
-                  69,
-                  23,
+                  72,
+                  20,
                   0,
                   0,
                   0,
@@ -72,12 +77,12 @@
                   4,
                   16,
                   9,
-                  0,
-                  18,
-                  0,
-                  34,
                   12,
-                  29,
+                  6,
+                  1,
+                  33,
+                  24,
+                  17,
                   48,
                   26,
                   27,
@@ -88,14 +93,14 @@
                   1,
                   3,
                   42,
-                  22,
-                  25,
+                  40,
+                  7,
                   0,
                   8,
-                  0,
-                  31
+                  1,
+                  44
               ],
-    "Ultima":  "2026-12-11 09:03:29",
-    "Gerado":  "2026-12-11 09:27:04",
-    "Data":  "2026-12-11 09:27"
+    "Ultima":  "2026-12-11 09:32:40",
+    "Gerado":  "2026-12-11 09:37:04",
+    "Data":  "2026-12-11 09:37"
 }
