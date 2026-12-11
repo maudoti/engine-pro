@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1323,
     "Conhecimentos":  4783,
-    "Pesquisas":  50774,
+    "Pesquisas":  50781,
     "N48":  1200,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-11 04:41:20",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Tela azul 0x1A MEMORY_MANAGEMENT com parâmetro 1 igual a 0x41790",
+                         "Data":  "2026-12-11 04:51:38",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 47 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-11 04:41:19",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Tela azul 0x27 RDR_FILE_SYSTEM com mrxsmb20.sys em notebook com Arquivos Offline e unidades mapeadas",
+                         "Data":  "2026-12-11 04:41:20",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Tela azul 0x1A MEMORY_MANAGEMENT com parâmetro 1 igual a 0x41790",
                          "Nivel":  "info"
                      },
                      {
@@ -20,18 +20,18 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-11 04:28:44",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-11 04:41:19",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Tela azul 0x27 RDR_FILE_SYSTEM com mrxsmb20.sys em notebook com Arquivos Offline e unidades mapeadas",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 94 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 101 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-11 04:28:44",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 40 pesquisas em bases técnicas de diversos países",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
@@ -52,7 +52,7 @@
                  ],
     "Horas":  [
                   35,
-                  43,
+                  36,
                   14,
                   1,
                   42,
@@ -61,35 +61,35 @@
                   51,
                   19,
                   38,
-                  61,
-                  28,
+                  81,
+                  8,
                   14,
                   39,
                   34,
-                  34,
-                  46,
+                  40,
+                  40,
                   23,
                   4,
                   100,
                   71,
-                  66,
-                  3,
+                  69,
+                  0,
                   0,
                   0,
                   0,
                   0,
                   4,
                   12,
-                  4,
-                  9,
+                  13,
+                  0,
                   12,
                   6,
                   4,
                   42,
-                  12,
-                  17,
-                  48,
-                  39,
+                  20,
+                  29,
+                  41,
+                  26,
                   29,
                   55,
                   23,
@@ -98,9 +98,9 @@
                   3,
                   0,
                   42,
-                  40
+                  47
               ],
-    "Ultima":  "2026-12-11 04:28:44",
-    "Gerado":  "2026-12-11 04:47:04",
-    "Data":  "2026-12-11 04:47"
+    "Ultima":  "2026-12-11 04:51:38",
+    "Gerado":  "2026-12-11 04:57:04",
+    "Data":  "2026-12-11 04:57"
 }
