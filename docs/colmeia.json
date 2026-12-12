@@ -1,13 +1,33 @@
 {
-    "Resolvidos":  1397,
+    "Resolvidos":  1398,
     "Conhecimentos":  4865,
-    "Pesquisas":  51758,
-    "N48":  1175,
+    "Pesquisas":  51772,
+    "N48":  1189,
     "Recentes":  [
+                     {
+                         "Data":  "2026-12-12 20:56:50",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "2026-12-12 20:56:50",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 14 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "Agora: a IA está pesquisando em bases técnicas de diversos países",
+                         "Nivel":  "ok"
+                     },
                      {
                          "Data":  "2026-12-12 18:02:43",
                          "Texto":  "A IA com aprendizado em COLMEIA aprendeu resolver: Código de erro 0x800F0907 (CBS_E_GROUPPOLICY_DISALLOWED) no Windows",
                          "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "Hoje a IA já fez 475 pesquisas em bases técnicas",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-12 18:02:02",
@@ -16,23 +36,8 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 461 pesquisas em bases técnicas",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-12-12 18:01:49",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "",
-                         "Texto":  "1.397 problemas resolvidos sozinha pela IA desde o início",
+                         "Texto":  "1.398 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-12-12 17:59:41",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 19 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-12 03:51",
@@ -48,8 +53,8 @@
                   3,
                   0,
                   42,
-                  40,
-                  7,
+                  47,
+                  0,
                   0,
                   8,
                   1,
@@ -58,39 +63,39 @@
                   12,
                   39,
                   8,
-                  0,
-                  93,
-                  65,
-                  62,
+                  10,
+                  83,
+                  75,
+                  52,
                   114,
                   11,
-                  0,
-                  31,
-                  1,
-                  1,
-                  0,
-                  25,
-                  38,
-                  4,
-                  28,
-                  71,
-                  63,
-                  24,
-                  24,
+                  3,
                   29,
-                  4,
                   0,
-                  88,
+                  1,
+                  0,
+                  49,
+                  14,
+                  4,
+                  40,
+                  62,
+                  72,
+                  12,
+                  30,
+                  27,
+                  0,
+                  17,
+                  71,
                   0,
                   0,
                   19,
                   12,
+                  6,
+                  26,
                   0,
-                  32,
-                  0,
-                  0
+                  14
               ],
-    "Ultima":  "2026-12-12 18:02:02",
-    "Gerado":  "2026-12-12 20:47:04",
-    "Data":  "2026-12-12 20:47"
+    "Ultima":  "2026-12-12 20:56:50",
+    "Gerado":  "2026-12-12 20:57:04",
+    "Data":  "2026-12-12 20:57"
 }
