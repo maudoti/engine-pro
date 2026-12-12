@@ -5,8 +5,18 @@
     "N48":  1019,
     "Recentes":  [
                      {
+                         "Data":  "2026-12-12 03:51",
+                         "Texto":  "Nova versão 4.50.614 publicada: Correções e melhorias",
+                         "Nivel":  "info"
+                     },
+                     {
                          "Data":  "2026-12-12 03:14:15",
                          "Texto":  "A IA com aprendizado em COLMEIA fez 4 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "Hoje a IA já fez 67 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
@@ -16,22 +26,12 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 67 pesquisas em bases técnicas",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-12-12 01:49:29",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "",
                          "Texto":  "1.389 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-12 01:14",
-                         "Texto":  "Nova versão 4.50.613 publicada: Correções e melhorias",
+                         "Data":  "2026-12-12 01:49:29",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
@@ -57,16 +57,16 @@
                   0,
                   4,
                   12,
-                  4,
-                  9,
+                  13,
+                  0,
                   12,
                   6,
                   4,
                   42,
-                  12,
-                  17,
-                  48,
-                  39,
+                  20,
+                  29,
+                  41,
+                  26,
                   29,
                   55,
                   23,
@@ -75,8 +75,8 @@
                   3,
                   0,
                   42,
-                  40,
-                  7,
+                  47,
+                  0,
                   0,
                   8,
                   1,
@@ -85,22 +85,22 @@
                   12,
                   39,
                   8,
-                  0,
-                  93,
-                  65,
-                  62,
+                  10,
+                  83,
+                  75,
+                  52,
                   114,
                   11,
+                  3,
+                  29,
                   0,
-                  31,
-                  1,
                   1,
                   0,
-                  25,
-                  38,
+                  49,
+                  14,
                   4
               ],
     "Ultima":  "2026-12-12 03:14:15",
-    "Gerado":  "2026-12-12 03:47:06",
-    "Data":  "2026-12-12 03:47"
+    "Gerado":  "2026-12-12 03:57:06",
+    "Data":  "2026-12-12 03:57"
 }
