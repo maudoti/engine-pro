@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1389,
     "Conhecimentos":  4840,
-    "Pesquisas":  51380,
-    "N48":  1035,
+    "Pesquisas":  51392,
+    "N48":  1047,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-12 04:33:29",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Desenho DWG corrompido no AutoCAD",
+                         "Data":  "2026-12-12 04:42:20",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-12 04:33:28",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Erro 0x8007017C ao abrir arquivo somente online do OneDrive",
+                         "Data":  "2026-12-12 04:42:20",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 28 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -20,18 +20,18 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-12 04:33:02",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 16 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-12 04:33:29",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Desenho DWG corrompido no AutoCAD",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 83 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 95 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-12 04:32:12",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-12 04:33:28",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Erro 0x8007017C ao abrir arquivo somente online do OneDrive",
                          "Nivel":  "info"
                      },
                      {
@@ -54,25 +54,25 @@
                   0,
                   0,
                   0,
-                  0,
                   4,
-                  16,
+                  12,
+                  4,
                   9,
                   12,
                   6,
-                  1,
-                  33,
-                  24,
+                  4,
+                  42,
+                  12,
                   17,
                   48,
-                  26,
-                  27,
-                  16,
-                  67,
-                  19,
+                  39,
+                  29,
+                  55,
+                  23,
                   18,
-                  1,
+                  10,
                   3,
+                  0,
                   42,
                   40,
                   7,
@@ -83,8 +83,8 @@
                   26,
                   12,
                   39,
-                  3,
-                  5,
+                  8,
+                  0,
                   93,
                   65,
                   62,
@@ -95,12 +95,12 @@
                   1,
                   1,
                   0,
-                  0,
-                  61,
-                  6,
-                  16
+                  25,
+                  38,
+                  4,
+                  28
               ],
-    "Ultima":  "2026-12-12 04:33:02",
-    "Gerado":  "2026-12-12 04:37:05",
-    "Data":  "2026-12-12 04:37"
+    "Ultima":  "2026-12-12 04:42:20",
+    "Gerado":  "2026-12-12 04:47:04",
+    "Data":  "2026-12-12 04:47"
 }
