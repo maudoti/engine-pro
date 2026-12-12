@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1389,
-    "Conhecimentos":  4828,
-    "Pesquisas":  51368,
-    "N48":  1022,
+    "Conhecimentos":  4840,
+    "Pesquisas":  51380,
+    "N48":  1035,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-12 04:26:40",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-12 04:33:29",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Desenho DWG corrompido no AutoCAD",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-12 04:26:40",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 3 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-12 04:33:28",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Erro 0x8007017C ao abrir arquivo somente online do OneDrive",
                          "Nivel":  "info"
                      },
                      {
@@ -20,24 +20,29 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-12 04:18:01",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Erro 0x800F0988 (PSFX_E_INVALID_DELTA_COMBINATION) no Windows Update",
+                         "Data":  "2026-12-12 04:33:02",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 16 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 70 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 83 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-12 03:51",
-                         "Texto":  "Nova versão 4.50.614 publicada: Correções e melhorias",
+                         "Data":  "2026-12-12 04:32:12",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
                          "Texto":  "1.389 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "2026-12-12 03:51",
+                         "Texto":  "Nova versão 4.50.614 publicada: Correções e melhorias",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-12 03:14:15",
@@ -53,12 +58,12 @@
                   4,
                   16,
                   9,
-                  0,
-                  18,
-                  0,
-                  34,
                   12,
-                  29,
+                  6,
+                  1,
+                  33,
+                  24,
+                  17,
                   48,
                   26,
                   27,
@@ -69,33 +74,33 @@
                   1,
                   3,
                   42,
-                  22,
-                  25,
+                  40,
+                  7,
                   0,
                   8,
-                  0,
-                  31,
+                  1,
+                  44,
                   26,
-                  26,
-                  36,
-                  6,
+                  12,
+                  39,
+                  3,
                   5,
-                  60,
-                  80,
-                  48,
-                  120,
-                  36,
-                  1,
+                  93,
+                  65,
+                  62,
+                  114,
+                  11,
+                  0,
                   31,
                   1,
-                  0,
                   1,
+                  0,
                   0,
                   61,
                   6,
-                  3
+                  16
               ],
-    "Ultima":  "2026-12-12 04:26:40",
-    "Gerado":  "2026-12-12 04:27:04",
-    "Data":  "2026-12-12 04:27"
+    "Ultima":  "2026-12-12 04:33:02",
+    "Gerado":  "2026-12-12 04:37:05",
+    "Data":  "2026-12-12 04:37"
 }
