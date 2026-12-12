@@ -1,13 +1,13 @@
 {
-    "Versao":  "4.50.613",
-    "Instalador":  "EnginePro_Setup_4.50.613.exe",
-    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.613/EnginePro_Setup_4.50.613.exe",
-    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.613/EnginePro_Setup_4.50.613.exe.gz",
-    "SHA256":  "6000BBA2C15934892E6064F095FE4BEF7101A62C3AF9B83AD6A340A27CAD8B17",
-    "Data":  "2026-12-11 03:45",
-    "Notas":  "Correção: o título do topo nunca mostra menos pontos de atenção que os alertas do selo; Correção: no computador do TI, o aviso de leitura de e-mail parada some quando a leitura volta; Correção: o dossiê de tela azul diz por que o driver culpado ainda não foi apontado, e a análise dos arquivos de tela azul roda sozinha, em segundo plano, nas máquinas que já têm o depurador da Microsoft",
-    "Assinatura":  "DxQ5gfWwGkw0c8UWQZX4zDBP45xhWK6Z2KOo/VTfKVcKrRp4J6dcAZ5Fs/CS7D10LJMAAlz8BDgCa4yRytjVaMolwczendUEHeOEBtSG34kZl37aRwiCcWPlHewawA1ZmehKiUZrf2Jrx7/FxVpVhyzdKxTUhCiCughQ+OXO0IxP5MhizY/0mNAIUYkE0kwI8CNJxdOTw9umUPiPqdKy3YhEt/6YhU3eUeI6NSHkF+oExhjMNT0iQJMB4W5/Ku9Ww5zDnsWkP3iJ+C2KSR5x6bsXTH2HRA7F1Q3H+Ysks4TsN8YB3uPdWAsuddgvgx3TA6dnLt/x0fDTQPR5WE1i6xFvCRdC2uP08CPrteHU21VYaTpVl3o+hVIKXfqk7UNRtvAktDRtj/hCXYRnXZKacQhohJUnsmbM5BOsQ49hRdvezkl+ev7hBwvmQ9IeXOiNmOZS1jdtVyjsgRyKiLiLBXjgDA92SLFvWEMrJkdrZtmoz+7lobKwy/5R14NKkrhw",
+    "Versao":  "4.50.614",
+    "Instalador":  "EnginePro_Setup_4.50.614.exe",
+    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.614/EnginePro_Setup_4.50.614.exe",
+    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.614/EnginePro_Setup_4.50.614.exe.gz",
+    "SHA256":  "5B445D6890042F3FAF9CF0ECE3CB4D7450E71D3F929C48D52655D11AE77A0AEB",
+    "Data":  "2026-12-12 02:35",
+    "Notas":  "Perguntas da COLMEIA sobre a nossa frota viram conferência no inventário; telas azuis: o Engine Pro instala o WinDbg e analisa os dumps sozinho, só onde há investigação aberta, com a máquina parada, em prioridade baixa e com teto de 1 GB nos símbolos",
+    "Assinatura":  "ibclvpaggpEb6NWtdhAO2jAbw8X9TtZwLMBc85qLgGgl5C3Vxy9c7mM0u5ctHIH6h1yP5waDeQ6bF8BVEy64nP/2qt/d8LZSlcxXMWU7re43U8bfTy+XTviOlPCh8pLsJr//bLCM9//lnGbxYa0Qa+u+ukcZiefNH7hXDYn6SDDNoGCaWYTKHBbKWC/cQXl4hRjm175gxLycwlDc3S1y25XjvwayMo9M8l7CTnAWXo7SSEJyTRAKZQJIrrn5WnZA9LESP/dnf4xsEF+A354wg2ilW6ynRaqf5SdQqR0UaHRNI7KKw7A38+mhhdE7jU1PK5BxGecTstmi5xxAY7t5IXT75HJm96HW6AE9AydUH2Xe6mj13fPXI4ems2d2ecDxtILxFPim82+LUDTVOVSgU3CTMFh0/jmBB2wb3Bl1/T//StOucVYz8hBKnaMuOJeWbWoWFcEz7EP9OKusaXovxvEULGsqbndjOISUeJ6LKnEc6IkgaEK6pdk4f2+IHI2S",
     "Canal":  "estavel",
-    "Emissao":  "2026-12-12T04:14:05Z",
-    "Assinatura2":  "dBjbxpceV4tw4RIjnUaPvbDSv8nbGOPSfEJ6ZH5YP9HoJEjSXsTHJKUypxUDSqOBPvDHJCZto2BCHAaf7jWTqj9Bs/rU5yy21WamC8v2CO+C2UClSNj6ePV5PbWBzU/5uZUkYA6ErZitwrXRFcpmNViPf87s8oPHlfMSoqj3ZDPpVAnLFX6bQUk0YsHKE9EDapQQfPf/GDkHHmzdHEtmymjckl/gd/zMPsAXkHVXTIBd4mzN2eZ2jgYs559b6TrHTWiIxvFioKdbFEpMifJpm+EvF4Q78zhFP8QD4zKTiFiUfDgd7+fTgb4QN8N44hYoRQJ7l+PVMdHJJzt8B/dfASMlX51vvpwG/wKhwxrDAotT0nb0Kw7ktcaDVzMv7EVfz7LtakAYTdDPsP9q8FdUgDMI4q1+5RzmuNG6rqU/64K/8Q/6R7RnF3BR0yl2rZB54muCYL6zQlxBxtmaCAY3TR/s41J1EVasnhjJXIERYZkTSiXFyC0jlm3ojqodkEut"
+    "Emissao":  "2026-12-12T06:51:15Z",
+    "Assinatura2":  "QIoT0pvuBtQoFRgmLx4feHL1kJKNRUiFvQ9pXMDQQQbD3/rGSppMvDmCjloi/qMkeWRUuTyIg7hegZh0ZPpHARbJAFPLldKZtlrFXsoGjFOcgCj7HPyaJKuWdj8PzD7bqIxizBNjFebpSnDe7rFWLQ8ZkvgpMEUqh757IlJzVROiilLKd91+3f/nhp5soCp3GprpWfkJ89BXpmqSy7SztxTIYv30B9eFSsYk8CcqmglWeaZ3c3KK/w2L19kGnxWH3tUDTVEYSyB2OmclTTPrhaElz2yEV5Rs54mnNU8lQJEcqjAeHVp81AVeH7lKFyDbbU41CEThtwP6lsDH/fDFT+Mu5RTHxJxRWrOcK7URJhBH2gOWFyC7JmYmE7dfyIRfhMpRCYiorJ2sMUpakYVZRVytg/3uvyOo9YVUiG6N/DXOLTBkntSx8I7ZRHstU4/CtdfsW/gdjRiBIGEpEnahXDOztrFVW/5UKN8TYQiF0HatcFiFY3KclSAZeO/tJPr4"
 }
