@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1391,
     "Conhecimentos":  4840,
-    "Pesquisas":  51514,
-    "N48":  1169,
+    "Pesquisas":  51526,
+    "N48":  1181,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-12 06:34:38",
+                         "Data":  "2026-12-12 06:45:29",
                          "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-12 06:34:38",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 36 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-12 06:45:29",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 48 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -26,7 +26,7 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 217 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 229 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
@@ -52,25 +52,25 @@
                  ],
     "Horas":  [
                   0,
-                  0,
                   4,
-                  16,
+                  12,
+                  4,
                   9,
                   12,
                   6,
-                  1,
-                  33,
-                  24,
+                  4,
+                  42,
+                  12,
                   17,
                   48,
-                  26,
-                  27,
-                  16,
-                  67,
-                  19,
+                  39,
+                  29,
+                  55,
+                  23,
                   18,
-                  1,
+                  10,
                   3,
+                  0,
                   42,
                   40,
                   7,
@@ -81,8 +81,8 @@
                   26,
                   12,
                   39,
-                  3,
-                  5,
+                  8,
+                  0,
                   93,
                   65,
                   62,
@@ -93,14 +93,14 @@
                   1,
                   1,
                   0,
-                  0,
-                  61,
-                  6,
-                  16,
-                  74,
-                  60
+                  25,
+                  38,
+                  4,
+                  28,
+                  71,
+                  63
               ],
-    "Ultima":  "2026-12-12 06:34:38",
-    "Gerado":  "2026-12-12 06:37:05",
-    "Data":  "2026-12-12 06:37"
+    "Ultima":  "2026-12-12 06:45:29",
+    "Gerado":  "2026-12-12 06:47:05",
+    "Data":  "2026-12-12 06:47"
 }
