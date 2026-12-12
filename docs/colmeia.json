@@ -1,8 +1,8 @@
 {
     "Resolvidos":  1392,
-    "Conhecimentos":  4841,
+    "Conhecimentos":  4842,
     "Pesquisas":  51574,
-    "N48":  1229,
+    "N48":  1225,
     "Recentes":  [
                      {
                          "Data":  "2026-12-12 08:30:37",
@@ -40,30 +40,35 @@
                          "Nivel":  "ok"
                      },
                      {
+                         "Data":  "2026-12-12 04:33:28",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Erro 0x8007017C ao abrir arquivo somente online do OneDrive",
+                         "Nivel":  "info"
+                     },
+                     {
                          "Data":  "2026-12-12 03:51",
                          "Texto":  "Nova versão 4.50.614 publicada: Correções e melhorias",
                          "Nivel":  "info"
                      }
                  ],
     "Horas":  [
+                  12,
                   4,
-                  16,
                   9,
                   12,
                   6,
-                  1,
-                  33,
-                  24,
+                  4,
+                  42,
+                  12,
                   17,
                   48,
-                  26,
-                  27,
-                  16,
-                  67,
-                  19,
+                  39,
+                  29,
+                  55,
+                  23,
                   18,
-                  1,
+                  10,
                   3,
+                  0,
                   42,
                   40,
                   7,
@@ -74,8 +79,8 @@
                   26,
                   12,
                   39,
-                  3,
-                  5,
+                  8,
+                  0,
                   93,
                   65,
                   62,
@@ -86,16 +91,16 @@
                   1,
                   1,
                   0,
-                  0,
-                  61,
-                  6,
-                  16,
-                  74,
-                  60,
-                  36,
+                  25,
+                  38,
+                  4,
+                  28,
+                  71,
+                  63,
+                  24,
                   24
               ],
     "Ultima":  "2026-12-12 08:30:37",
-    "Gerado":  "2026-12-12 08:37:06",
-    "Data":  "2026-12-12 08:37"
+    "Gerado":  "2026-12-12 08:47:04",
+    "Data":  "2026-12-12 08:47"
 }
