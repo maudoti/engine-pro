@@ -1,5 +1,5 @@
 {
-    "Resolvidos":  1398,
+    "Resolvidos":  1399,
     "Conhecimentos":  4874,
     "Pesquisas":  51843,
     "N48":  1154,
@@ -26,7 +26,7 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "1.398 problemas resolvidos sozinha pela IA desde o início",
+                         "Texto":  "1.399 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
                      },
                      {
@@ -57,8 +57,8 @@
                  ],
     "Horas":  [
                   3,
-                  23,
-                  29,
+                  30,
+                  22,
                   37,
                   0,
                   0,
@@ -81,11 +81,11 @@
                   1,
                   0,
                   57,
-                  6,
-                  4,
-                  52,
+                  10,
+                  0,
+                  64,
                   62,
-                  60,
+                  48,
                   24,
                   41,
                   4,
@@ -93,9 +93,9 @@
                   54,
                   34,
                   0,
-                  0,
-                  19,
-                  12,
+                  11,
+                  16,
+                  4,
                   32,
                   0,
                   0,
@@ -106,6 +106,6 @@
                   0
               ],
     "Ultima":  "2026-12-13 00:04:44",
-    "Gerado":  "2026-12-13 01:07:04",
-    "Data":  "2026-12-13 01:07"
+    "Gerado":  "2026-12-13 01:17:05",
+    "Data":  "2026-12-13 01:17"
 }
