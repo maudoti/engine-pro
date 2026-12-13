@@ -1,13 +1,23 @@
 {
     "Resolvidos":  1421,
     "Conhecimentos":  4899,
-    "Pesquisas":  52569,
-    "N48":  1780,
+    "Pesquisas":  52584,
+    "N48":  1795,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-13 06:56:02",
+                         "Data":  "2026-12-13 07:29:54",
                          "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "2026-12-13 07:29:54",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 15 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "Agora: a IA está pesquisando em bases técnicas de diversos países",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-13 06:56:02",
@@ -16,7 +26,7 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 757 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 772 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
@@ -40,11 +50,6 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-13 05:54:29",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 125 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
-                     },
-                     {
                          "Data":  "2026-12-13 04:29:31",
                          "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
                          "Nivel":  "ok"
@@ -56,36 +61,36 @@
                      }
                  ],
     "Horas":  [
-                  0,
-                  31,
+                  1,
+                  44,
                   26,
-                  26,
-                  36,
-                  6,
+                  12,
+                  39,
+                  3,
                   5,
-                  60,
-                  80,
-                  48,
-                  120,
-                  36,
-                  1,
+                  93,
+                  65,
+                  62,
+                  114,
+                  11,
+                  0,
                   31,
                   1,
-                  0,
                   1,
+                  0,
                   0,
                   61,
                   6,
-                  3,
-                  75,
+                  16,
+                  74,
                   60,
                   36,
                   24,
-                  41,
+                  29,
                   4,
                   0,
-                  54,
-                  34,
+                  88,
+                  0,
                   0,
                   11,
                   16,
@@ -93,19 +98,19 @@
                   32,
                   0,
                   0,
-                  14,
+                  22,
                   16,
-                  24,
+                  16,
                   31,
                   0,
-                  90,
+                  120,
                   150,
-                  150,
-                  165,
-                  125,
-                  46
+                  183,
+                  127,
+                  116,
+                  45
               ],
-    "Ultima":  "2026-12-13 06:56:02",
-    "Gerado":  "2026-12-13 07:27:04",
-    "Data":  "2026-12-13 07:27"
+    "Ultima":  "2026-12-13 07:29:54",
+    "Gerado":  "2026-12-13 07:37:04",
+    "Data":  "2026-12-13 07:37"
 }
