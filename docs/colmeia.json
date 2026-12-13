@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1421,
-    "Conhecimentos":  5004,
+    "Conhecimentos":  5012,
     "Pesquisas":  53049,
-    "N48":  1785,
+    "N48":  1782,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-13 20:41:49",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-13 20:47:37",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Sincronização do OneDrive muito lenta",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-13 20:41:49",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 21 pesquisas em bases técnicas de diversos países",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
@@ -20,8 +20,8 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-13 19:44:52",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 20 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-13 20:41:49",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 21 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -30,28 +30,13 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-13 17:59:49",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0x00000709 (ERROR_INVALID_PRINTER_NAME) no Windows",
+                         "Data":  "2026-12-13 19:44:52",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 20 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
                          "Texto":  "1.421 problemas resolvidos sozinha pela IA desde o início",
-                         "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-12-13 17:49:43",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu resolver: Código de erro 0x80070017 (ERROR_CRC) no Windows",
-                         "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-12-13 17:49:43",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0xCAA82EE2 (AAD_TIMEOUT) no Windows",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-12-13 14:48:57",
-                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
                          "Nivel":  "ok"
                      },
                      {
@@ -61,56 +46,56 @@
                      }
                  ],
     "Horas":  [
-                  31,
-                  1,
-                  1,
-                  0,
-                  25,
-                  38,
-                  4,
-                  28,
-                  71,
-                  63,
-                  24,
-                  24,
                   29,
-                  4,
                   0,
-                  88,
+                  1,
+                  0,
+                  49,
+                  14,
+                  4,
+                  40,
+                  62,
+                  72,
+                  12,
+                  30,
+                  27,
+                  0,
+                  17,
+                  71,
                   0,
                   0,
                   19,
                   12,
+                  6,
+                  26,
                   0,
-                  32,
-                  0,
-                  0,
-                  22,
-                  16,
-                  16,
+                  14,
+                  8,
+                  24,
+                  8,
                   31,
-                  0,
-                  150,
-                  150,
-                  153,
-                  152,
-                  91,
-                  45,
                   30,
-                  48,
-                  16,
-                  0,
-                  58,
+                  150,
+                  150,
+                  150,
+                  150,
+                  96,
+                  30,
+                  52,
+                  13,
+                  14,
+                  30,
+                  44,
                   32,
-                  32,
-                  83,
-                  56,
+                  70,
+                  30,
+                  55,
                   11,
-                  47,
-                  31,
+                  58,
+                  20,
                   21
               ],
     "Ultima":  "2026-12-13 20:41:49",
-    "Gerado":  "2026-12-13 20:47:04",
-    "Data":  "2026-12-13 20:47"
+    "Gerado":  "2026-12-13 20:57:04",
+    "Data":  "2026-12-13 20:57"
 }
