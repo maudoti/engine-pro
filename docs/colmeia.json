@@ -1,12 +1,32 @@
 {
     "Resolvidos":  1421,
     "Conhecimentos":  4971,
-    "Pesquisas":  52854,
-    "N48":  1875,
+    "Pesquisas":  52883,
+    "N48":  1904,
     "Recentes":  [
+                     {
+                         "Data":  "2026-12-13 15:26:38",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "2026-12-13 15:26:38",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 29 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "Agora: a IA está pesquisando em bases técnicas de diversos países",
+                         "Nivel":  "ok"
+                     },
                      {
                          "Data":  "2026-12-13 14:50:48",
                          "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0xCAA20003 (AAD_AUTHORIZATION) no Windows",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "Hoje a IA já fez 1071 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
@@ -16,17 +36,12 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 1042 pesquisas em bases técnicas",
-                         "Nivel":  "info"
+                         "Texto":  "1.421 problemas resolvidos sozinha pela IA desde o início",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-13 14:50:47",
                          "Texto":  "A IA com aprendizado em COLMEIA aprendeu resolver: Código de erro 0x8007232B (DNS_ERROR_RCODE_NAME_ERROR) no Windows",
-                         "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "",
-                         "Texto":  "1.421 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
                      },
                      {
@@ -35,19 +50,9 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-13 14:50:14",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
-                         "Nivel":  "info"
-                     },
-                     {
                          "Data":  "2026-12-13 14:48:57",
                          "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
                          "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-12-13 13:52:54",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 32 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-13 00:08",
@@ -56,22 +61,22 @@
                      }
                  ],
     "Horas":  [
-                  65,
-                  63,
+                  80,
+                  48,
                   120,
                   36,
                   1,
-                  30,
-                  2,
+                  31,
+                  1,
                   0,
                   1,
                   0,
-                  57,
-                  10,
-                  0,
-                  64,
-                  62,
-                  48,
+                  61,
+                  6,
+                  3,
+                  75,
+                  60,
+                  36,
                   24,
                   41,
                   4,
@@ -87,25 +92,25 @@
                   0,
                   14,
                   16,
-                  16,
-                  39,
+                  24,
+                  31,
                   0,
-                  60,
-                  155,
-                  166,
-                  149,
+                  90,
+                  150,
+                  150,
+                  165,
                   125,
-                  71,
-                  30,
-                  52,
-                  25,
+                  46,
+                  43,
+                  50,
+                  14,
                   2,
-                  30,
-                  44,
-                  48,
-                  54
+                  58,
+                  32,
+                  32,
+                  83
               ],
-    "Ultima":  "2026-12-13 14:50:19",
-    "Gerado":  "2026-12-13 15:17:04",
-    "Data":  "2026-12-13 15:17"
+    "Ultima":  "2026-12-13 15:26:38",
+    "Gerado":  "2026-12-13 15:27:04",
+    "Data":  "2026-12-13 15:27"
 }
