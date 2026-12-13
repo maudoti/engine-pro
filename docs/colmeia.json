@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1412,
     "Conhecimentos":  4891,
-    "Pesquisas":  52233,
-    "N48":  1478,
+    "Pesquisas":  52296,
+    "N48":  1522,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-13 04:17:32",
+                         "Data":  "2026-12-13 04:31:21",
                          "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-13 04:17:32",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 60 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-13 04:31:21",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 123 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -20,18 +20,18 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-13 03:54:43",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 150 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-13 04:29:31",
+                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 421 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 484 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-13 01:53:54",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Erro 0x8007017C ao abrir arquivo somente online do OneDrive",
+                         "Data":  "2026-12-13 03:54:43",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 150 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -40,50 +40,50 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-13 00:08",
-                         "Texto":  "Nova versão 4.50.615 publicada: Correções e melhorias",
+                         "Data":  "2026-12-13 01:53:54",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Erro 0x8007017C ao abrir arquivo somente online do OneDrive",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-13 00:03:20",
-                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-13 00:08",
+                         "Texto":  "Nova versão 4.50.615 publicada: Correções e melhorias",
+                         "Nivel":  "info"
                      }
                  ],
     "Horas":  [
-                  25,
+                  7,
                   0,
                   8,
-                  0,
-                  31,
+                  1,
+                  44,
                   26,
-                  26,
-                  36,
-                  6,
+                  12,
+                  39,
+                  3,
                   5,
-                  60,
-                  80,
-                  48,
-                  120,
-                  36,
-                  1,
+                  93,
+                  65,
+                  62,
+                  114,
+                  11,
+                  0,
                   31,
                   1,
-                  0,
                   1,
+                  0,
                   0,
                   61,
                   6,
-                  3,
-                  75,
+                  16,
+                  74,
                   60,
                   36,
                   24,
-                  41,
+                  29,
                   4,
                   0,
-                  54,
-                  34,
+                  88,
+                  0,
                   0,
                   11,
                   16,
@@ -91,16 +91,16 @@
                   32,
                   0,
                   0,
-                  14,
+                  22,
                   16,
-                  24,
+                  16,
                   31,
                   0,
-                  90,
+                  120,
                   150,
-                  150
+                  183
               ],
-    "Ultima":  "2026-12-13 04:17:32",
-    "Gerado":  "2026-12-13 04:27:04",
-    "Data":  "2026-12-13 04:27"
+    "Ultima":  "2026-12-13 04:31:21",
+    "Gerado":  "2026-12-13 04:37:05",
+    "Data":  "2026-12-13 04:37"
 }
