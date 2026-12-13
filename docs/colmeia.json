@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1399,
-    "Conhecimentos":  4874,
+    "Conhecimentos":  4889,
     "Pesquisas":  51843,
-    "N48":  1154,
+    "N48":  1151,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-13 00:08",
-                         "Texto":  "Nova versão 4.50.615 publicada: Correções e melhorias",
+                         "Data":  "2026-12-13 01:46:18",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Banco de uso de recursos do Windows corrompido",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-13 00:05:25",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0x80240017 (WU_E_NOT_APPLICABLE) no Windows",
+                         "Data":  "2026-12-13 00:08",
+                         "Texto":  "Nova versão 4.50.615 publicada: Correções e melhorias",
                          "Nivel":  "info"
                      },
                      {
@@ -43,20 +43,10 @@
                          "Data":  "2026-12-12 23:26:01",
                          "Texto":  "A IA com aprendizado em COLMEIA fez 8 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-12-12 20:57:33",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0x800736CC (ERROR_SXS_FILE_HASH_MISMATCH) no Windows",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-12-12 20:57:32",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0x8007371B (ERROR_SXS_TRANSACTION_CLOSURE_INCOMPLETE) no Windows",
-                         "Nivel":  "info"
                      }
                  ],
     "Horas":  [
-                  3,
+                  0,
                   42,
                   40,
                   7,
@@ -67,8 +57,8 @@
                   26,
                   12,
                   39,
-                  3,
-                  5,
+                  8,
+                  0,
                   93,
                   65,
                   62,
@@ -79,13 +69,13 @@
                   1,
                   1,
                   0,
-                  0,
-                  61,
-                  6,
-                  16,
-                  74,
-                  60,
-                  36,
+                  25,
+                  38,
+                  4,
+                  28,
+                  71,
+                  63,
+                  24,
                   24,
                   29,
                   4,
@@ -93,9 +83,9 @@
                   88,
                   0,
                   0,
-                  11,
-                  16,
-                  4,
+                  19,
+                  12,
+                  0,
                   32,
                   0,
                   0,
@@ -106,6 +96,6 @@
                   0
               ],
     "Ultima":  "2026-12-13 00:04:44",
-    "Gerado":  "2026-12-13 01:37:05",
-    "Data":  "2026-12-13 01:37"
+    "Gerado":  "2026-12-13 01:47:05",
+    "Data":  "2026-12-13 01:47"
 }
