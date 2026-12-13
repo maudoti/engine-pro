@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1421,
-    "Conhecimentos":  4910,
-    "Pesquisas":  52614,
-    "N48":  1824,
+    "Conhecimentos":  4925,
+    "Pesquisas":  52651,
+    "N48":  1861,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-13 08:46:12",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu resolver: Código de erro 0xC0000142 (DLL_INIT_FAILED) no Windows",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-13 08:52:15",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Erro 0xC0000135 (STATUS_DLL_NOT_FOUND) ao abrir programa",
+                         "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-13 08:46:11",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0xC1900200 (MOSETUP_E_COMPAT_SYSREQ_BLOCK) no Windows",
+                         "Data":  "2026-12-13 08:52:15",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Erro 0x8007052E (ERROR_LOGON_FAILURE, Win32 1326) por senha antiga guardada em tarefa agendada",
                          "Nivel":  "info"
                      },
                      {
@@ -20,18 +20,18 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-13 08:27:13",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 15 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-13 08:52:14",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0x80072F8F (ERROR_INTERNET_SECURE_FAILURE) no Windows",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 802 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 839 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-13 08:27:13",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-13 08:51:47",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 52 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -40,14 +40,19 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-13 07:54:42",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 30 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-13 08:51:47",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-13 04:29:31",
+                         "Data":  "2026-12-13 08:51:24",
                          "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
                          "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "2026-12-13 07:54:42",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 30 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-13 00:08",
@@ -61,51 +66,51 @@
                   12,
                   39,
                   8,
-                  0,
-                  93,
-                  65,
-                  62,
+                  9,
+                  84,
+                  75,
+                  52,
                   114,
                   11,
-                  0,
-                  31,
-                  1,
-                  1,
-                  0,
-                  25,
-                  38,
-                  4,
-                  28,
-                  71,
-                  63,
-                  24,
-                  24,
+                  3,
                   29,
-                  4,
                   0,
-                  88,
+                  1,
+                  0,
+                  49,
+                  14,
+                  4,
+                  40,
+                  62,
+                  72,
+                  12,
+                  29,
+                  28,
+                  0,
+                  17,
+                  71,
                   0,
                   0,
                   19,
                   12,
+                  6,
+                  26,
                   0,
-                  32,
-                  0,
-                  0,
-                  22,
-                  16,
-                  16,
+                  14,
+                  8,
+                  24,
+                  8,
                   31,
-                  0,
+                  30,
                   150,
                   150,
-                  153,
-                  152,
-                  91,
-                  45,
-                  30
+                  150,
+                  150,
+                  96,
+                  30,
+                  52
               ],
-    "Ultima":  "2026-12-13 08:27:13",
-    "Gerado":  "2026-12-13 08:47:05",
-    "Data":  "2026-12-13 08:47"
+    "Ultima":  "2026-12-13 08:51:47",
+    "Gerado":  "2026-12-13 08:57:03",
+    "Data":  "2026-12-13 08:57"
 }
