@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1421,
-    "Conhecimentos":  4972,
-    "Pesquisas":  52927,
-    "N48":  1850,
+    "Conhecimentos":  4982,
+    "Pesquisas":  52939,
+    "N48":  1862,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-13 16:36:59",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-13 16:43:16",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0x800F0831 (CBS_E_STORE_CORRUPTION) no Windows",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-13 16:36:59",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 16 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-13 16:43:16",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0x8004060C (MAPI_E_STORE_FULL) no Windows",
                          "Nivel":  "info"
                      },
                      {
@@ -20,18 +20,18 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-13 16:05:55",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0x80240034 (WU_E_DOWNLOAD_FAILED) no Windows",
+                         "Data":  "2026-12-13 16:42:36",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 28 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 1115 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 1127 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-13 15:58:46",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 57 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-13 16:42:36",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
@@ -40,13 +40,13 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-13 14:50:48",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0xCAA20003 (AAD_AUTHORIZATION) no Windows",
+                         "Data":  "2026-12-13 16:05:55",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0x80240034 (WU_E_DOWNLOAD_FAILED) no Windows",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-13 14:50:47",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0xC004F213 (SL_E_NO_PRODUCT_KEY_FOUND) no Windows",
+                         "Data":  "2026-12-13 15:58:46",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 57 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -69,13 +69,13 @@
                   1,
                   1,
                   0,
-                  0,
-                  61,
-                  6,
-                  16,
-                  74,
-                  60,
-                  36,
+                  25,
+                  38,
+                  4,
+                  28,
+                  71,
+                  63,
+                  24,
                   24,
                   29,
                   4,
@@ -83,9 +83,9 @@
                   88,
                   0,
                   0,
-                  11,
-                  16,
-                  4,
+                  19,
+                  12,
+                  0,
                   32,
                   0,
                   0,
@@ -94,11 +94,11 @@
                   16,
                   31,
                   0,
-                  120,
                   150,
-                  183,
-                  127,
-                  116,
+                  150,
+                  153,
+                  152,
+                  91,
                   45,
                   30,
                   48,
@@ -108,9 +108,9 @@
                   32,
                   32,
                   83,
-                  44
+                  56
               ],
-    "Ultima":  "2026-12-13 16:36:59",
-    "Gerado":  "2026-12-13 16:37:04",
-    "Data":  "2026-12-13 16:37"
+    "Ultima":  "2026-12-13 16:42:36",
+    "Gerado":  "2026-12-13 16:47:04",
+    "Data":  "2026-12-13 16:47"
 }
