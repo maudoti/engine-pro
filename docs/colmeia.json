@@ -16,8 +16,8 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Agora: a IA está pesquisando em bases técnicas de diversos países",
-                         "Nivel":  "ok"
+                         "Texto":  "Hoje a IA já fez 483 pesquisas em bases técnicas",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-12 20:57:33",
@@ -26,18 +26,13 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 483 pesquisas em bases técnicas",
-                         "Nivel":  "info"
+                         "Texto":  "1.398 problemas resolvidos sozinha pela IA desde o início",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-12 20:57:32",
                          "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0x8007371B (ERROR_SXS_TRANSACTION_CLOSURE_INCOMPLETE) no Windows",
                          "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "",
-                         "Texto":  "1.398 problemas resolvidos sozinha pela IA desde o início",
-                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-12 20:57:30",
@@ -62,8 +57,8 @@
                   3,
                   0,
                   42,
-                  40,
-                  7,
+                  47,
+                  0,
                   0,
                   8,
                   1,
@@ -72,40 +67,40 @@
                   12,
                   39,
                   8,
-                  0,
-                  93,
-                  65,
-                  62,
+                  10,
+                  83,
+                  75,
+                  52,
                   114,
                   11,
-                  0,
-                  31,
-                  1,
-                  1,
-                  0,
-                  25,
-                  38,
-                  4,
-                  28,
-                  71,
-                  63,
-                  24,
-                  24,
+                  3,
                   29,
-                  4,
                   0,
-                  88,
+                  1,
+                  0,
+                  49,
+                  14,
+                  4,
+                  40,
+                  62,
+                  72,
+                  12,
+                  30,
+                  27,
+                  0,
+                  18,
+                  70,
                   0,
                   0,
                   19,
                   12,
+                  6,
+                  26,
                   0,
-                  32,
-                  0,
-                  0,
-                  22
+                  14,
+                  8
               ],
     "Ultima":  "2026-12-12 21:30:30",
-    "Gerado":  "2026-12-12 21:47:05",
-    "Data":  "2026-12-12 21:47"
+    "Gerado":  "2026-12-12 21:57:05",
+    "Data":  "2026-12-12 21:57"
 }
