@@ -1,17 +1,17 @@
 {
-    "Resolvidos":  1406,
-    "Conhecimentos":  4890,
-    "Pesquisas":  52227,
-    "N48":  1480,
+    "Resolvidos":  1412,
+    "Conhecimentos":  4891,
+    "Pesquisas":  52233,
+    "N48":  1478,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-13 04:17:01",
+                         "Data":  "2026-12-13 04:17:32",
                          "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-13 04:17:01",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 51 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-13 04:17:32",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 60 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -26,7 +26,7 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 412 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 421 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
@@ -36,13 +36,8 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "1.406 problemas resolvidos sozinha pela IA desde o início",
+                         "Texto":  "1.412 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-12-13 01:46:18",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Banco de uso de recursos do Windows corrompido",
-                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-13 00:08",
@@ -56,33 +51,33 @@
                      }
                  ],
     "Horas":  [
-                  37,
-                  0,
+                  25,
                   0,
                   8,
+                  0,
                   31,
                   26,
-                  14,
-                  48,
+                  26,
+                  36,
                   6,
                   5,
                   60,
-                  65,
-                  63,
+                  80,
+                  48,
                   120,
                   36,
                   1,
-                  30,
-                  2,
+                  31,
+                  1,
                   0,
                   1,
                   0,
-                  57,
-                  10,
-                  0,
-                  64,
-                  62,
-                  48,
+                  61,
+                  6,
+                  3,
+                  75,
+                  60,
+                  36,
                   24,
                   41,
                   4,
@@ -98,14 +93,14 @@
                   0,
                   14,
                   16,
-                  16,
-                  39,
+                  24,
+                  31,
                   0,
-                  60,
-                  155,
-                  166
+                  90,
+                  150,
+                  150
               ],
-    "Ultima":  "2026-12-13 04:17:01",
-    "Gerado":  "2026-12-13 04:17:05",
-    "Data":  "2026-12-13 04:17"
+    "Ultima":  "2026-12-13 04:17:32",
+    "Gerado":  "2026-12-13 04:27:04",
+    "Data":  "2026-12-13 04:27"
 }
