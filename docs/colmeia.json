@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1421,
-    "Conhecimentos":  4900,
+    "Conhecimentos":  4910,
     "Pesquisas":  52614,
     "N48":  1824,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-13 08:27:13",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-13 08:46:12",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu resolver: Código de erro 0xC0000142 (DLL_INIT_FAILED) no Windows",
+                         "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-13 08:27:13",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 15 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-13 08:46:11",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0xC1900200 (MOSETUP_E_COMPAT_SYSREQ_BLOCK) no Windows",
                          "Nivel":  "info"
                      },
                      {
@@ -20,8 +20,8 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-13 07:54:42",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 30 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-13 08:27:13",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 15 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -30,8 +30,8 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-13 06:13:01",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0xC1900101 (MOSETUP_E_ROLLBACK (driver)) no Windows",
+                         "Data":  "2026-12-13 08:27:13",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
@@ -40,13 +40,8 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-13 06:12:57",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0x80072EFD (ERROR_INTERNET_CANNOT_CONNECT) no Windows",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-12-13 06:12:52",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0x80246007 (WU_E_DM_NOTDOWNLOADED) no Windows",
+                         "Data":  "2026-12-13 07:54:42",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 30 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -65,8 +60,8 @@
                   26,
                   12,
                   39,
-                  3,
-                  5,
+                  8,
+                  0,
                   93,
                   65,
                   62,
@@ -77,13 +72,13 @@
                   1,
                   1,
                   0,
-                  0,
-                  61,
-                  6,
-                  16,
-                  74,
-                  60,
-                  36,
+                  25,
+                  38,
+                  4,
+                  28,
+                  71,
+                  63,
+                  24,
                   24,
                   29,
                   4,
@@ -91,9 +86,9 @@
                   88,
                   0,
                   0,
-                  11,
-                  16,
-                  4,
+                  19,
+                  12,
+                  0,
                   32,
                   0,
                   0,
@@ -102,15 +97,15 @@
                   16,
                   31,
                   0,
-                  120,
                   150,
-                  183,
-                  127,
-                  116,
+                  150,
+                  153,
+                  152,
+                  91,
                   45,
                   30
               ],
     "Ultima":  "2026-12-13 08:27:13",
-    "Gerado":  "2026-12-13 08:37:04",
-    "Data":  "2026-12-13 08:37"
+    "Gerado":  "2026-12-13 08:47:05",
+    "Data":  "2026-12-13 08:47"
 }
