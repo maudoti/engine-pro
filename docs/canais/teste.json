@@ -1,13 +1,13 @@
 {
-    "Versao":  "4.50.614",
-    "Instalador":  "EnginePro_Setup_4.50.614.exe",
-    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.614/EnginePro_Setup_4.50.614.exe",
-    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.614/EnginePro_Setup_4.50.614.exe.gz",
-    "SHA256":  "5B445D6890042F3FAF9CF0ECE3CB4D7450E71D3F929C48D52655D11AE77A0AEB",
-    "Data":  "2026-12-12 02:35",
-    "Notas":  "Perguntas da COLMEIA sobre a nossa frota viram conferência no inventário; telas azuis: o Engine Pro instala o WinDbg e analisa os dumps sozinho, só onde há investigação aberta, com a máquina parada, em prioridade baixa e com teto de 1 GB nos símbolos",
-    "Assinatura":  "ibclvpaggpEb6NWtdhAO2jAbw8X9TtZwLMBc85qLgGgl5C3Vxy9c7mM0u5ctHIH6h1yP5waDeQ6bF8BVEy64nP/2qt/d8LZSlcxXMWU7re43U8bfTy+XTviOlPCh8pLsJr//bLCM9//lnGbxYa0Qa+u+ukcZiefNH7hXDYn6SDDNoGCaWYTKHBbKWC/cQXl4hRjm175gxLycwlDc3S1y25XjvwayMo9M8l7CTnAWXo7SSEJyTRAKZQJIrrn5WnZA9LESP/dnf4xsEF+A354wg2ilW6ynRaqf5SdQqR0UaHRNI7KKw7A38+mhhdE7jU1PK5BxGecTstmi5xxAY7t5IXT75HJm96HW6AE9AydUH2Xe6mj13fPXI4ems2d2ecDxtILxFPim82+LUDTVOVSgU3CTMFh0/jmBB2wb3Bl1/T//StOucVYz8hBKnaMuOJeWbWoWFcEz7EP9OKusaXovxvEULGsqbndjOISUeJ6LKnEc6IkgaEK6pdk4f2+IHI2S",
+    "Versao":  "4.50.615",
+    "Instalador":  "EnginePro_Setup_4.50.615.exe",
+    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.615/EnginePro_Setup_4.50.615.exe",
+    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.615/EnginePro_Setup_4.50.615.exe.gz",
+    "SHA256":  "A0A794C681E8E5400BF226357F713F631BBF6AE8FC413DC9955F291405C5FB24",
+    "Data":  "2026-12-12 23:24",
+    "Notas":  "COLMEIA: proposta genérica de dado novo vira resumo semanal no relatório do TI; previsões: a tendência da memória deixa de virar previsão conferida (errava 8 de 8)",
+    "Assinatura":  "BUlHWfWKcFOCbE1bZwIdG8CNvR9eqMLllJJ+3Gp7NzSSMvt9JWJ6YXz8HSZC3muuU1AZzvTpP8A/G4NLJtzc0Xmdg6MhT2ROncP5yN6dPczA/AUTFQ9pbFMDi8n/ucthGT0eXffgECAxYdWowWzCUofd5WAW56EMjuLKTmkf4j7iTlCyPKbVkpRCVvlzh3lKtIX7msRr+eWmg1PPQtJlqw8b9QKYPw2TpPZlXEVlouxw/hGKUjcIdPD5nwwvqtNt2/5tmhjXX6UnJFCwIAmyM7mgZlKG6eXT2umhn/XkmGV4Lw9K5nk6ozNAClr+hL0pIDbarNGr3L56zrxovIH6YTQYUhghimcb3gCXV/E1p+fF9Piph7Utb+VQXHZLYVrt2aMMMs50Di68jWqjF983+EAACulmVBceYKW3mUASflfZADySaHKxmAWslE1yToSGOA1nJi1O1JVfJXfVgQCjZWQyyiT/8ckjcmuj6kYha9YSdNHmKzuJEUmTVarERWyl",
     "Canal":  "teste",
-    "Emissao":  "2026-12-12T05:35:17Z",
-    "Assinatura2":  "uGcueGspBfE4KdCEoRBzchzcIrcJkOzcT56gckPaFYtau9+2EnSWAOzxBo5KBQExwc1YXLkGwzwGd6qJ6sFnqzN3TT3Q3Bc63oqcQiv2PaVQYzlse/VwUZpsICWMQkAEuX1zHkgDWlh+zTXObBovpKrGQIlmsc4Fysas4sbIPJ/+wr9hpo7tHYHKfjra6cFUAxB7ZuD6XyRF4tx9HH0mWNUhI8zel8NBrkI+WzB+xM8hT392rrExQXu23W1CKqaad8HkvX3PARSfuqdoQZAsRvtfDQPIqeOHDonFKJekYAhXgkE/wvpdn1KxyXZhrDhgVHp9Z3t24WmNaqPlJepSIDEPCM8Vua46DlfNuB9BETLluK/KOzabrt01W2/ks5qYi/8zZ79lup2v9xvtE8fpqqgr57d5303+QukLJcPSerUbdBIjy3dgbG8UxxWNYeuQyfiXSAjWDl1qztKp/5x0aAjAQ2k6Bvl0G7tnTprRr7exTajRQ1iFwG5bgSYzwGae"
+    "Emissao":  "2026-12-13T02:24:00Z",
+    "Assinatura2":  "jK3CPa9HmKAdNioQA9iw1OGRcGDvBvxl/kUFS+RuDrUTXHH3IwJgk8apGTRf2cGFARm3O9IwWDpfpaV2XavbMb6zv9TAuR2jSXhPUFYbt+gQ9xx76zMLAOZHIHIoiFr2w6zGNbzOy0svvhjFjVj72TiggfeHSGQK/v9I8XvPZaAwV2CEdMmDKFjMutp74PKBDqZ2k8DWDp7pqkRz3tCQDlf93wLb9lCYDWzn2hHkeGGd+ftHFdwj/W+dmXqwJJ+D5xF+lZxnMkWLRjx8xe//xZrEByARDD1/cexhXsXTY4yBjrfhJS4yaVFYIhHCTL0+TySXiB5X4cUnJPUVgeRVUcSM6W2Dz9JKzuwCew1ZLsZCyUxxoGEYZgCGGgkUW7ft2L3+zJWhvxrSCLag04o7yqRthPkJW5HgO1QczTBn0XX4o+ZAbYe4YjfF/O2BYQg8VkS72O+0NLpTh5ybJ0V+0GDiR6SjoiGbpTnDTA/l1HsNwW1zLIA0COVPn2K0xLAZ"
 }
