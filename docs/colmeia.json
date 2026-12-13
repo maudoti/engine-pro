@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1421,
     "Conhecimentos":  4972,
-    "Pesquisas":  52911,
-    "N48":  1867,
+    "Pesquisas":  52913,
+    "N48":  1855,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-13 16:05:55",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0x80240034 (WU_E_DOWNLOAD_FAILED) no Windows",
+                         "Data":  "2026-12-13 16:26:52",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-13 15:58:46",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-13 16:26:52",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 2 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -20,18 +20,18 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-13 15:58:46",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 57 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-13 16:05:55",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0x80240034 (WU_E_DOWNLOAD_FAILED) no Windows",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 1099 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 1101 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-13 14:50:48",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0xCAA20003 (AAD_AUTHORIZATION) no Windows",
+                         "Data":  "2026-12-13 15:58:46",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 57 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -40,13 +40,13 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-13 14:50:47",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0xC004F213 (SL_E_NO_PRODUCT_KEY_FOUND) no Windows",
+                         "Data":  "2026-12-13 14:50:48",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0xCAA20003 (AAD_AUTHORIZATION) no Windows",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-13 14:50:19",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 70 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-13 14:50:47",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0xC004F213 (SL_E_NO_PRODUCT_KEY_FOUND) no Windows",
                          "Nivel":  "info"
                      },
                      {
@@ -61,21 +61,21 @@
                      }
                  ],
     "Horas":  [
-                  63,
+                  48,
                   120,
                   36,
                   1,
-                  30,
-                  2,
+                  31,
+                  1,
                   0,
                   1,
                   0,
-                  57,
-                  10,
-                  0,
-                  64,
-                  62,
-                  48,
+                  61,
+                  6,
+                  3,
+                  75,
+                  60,
+                  36,
                   24,
                   41,
                   4,
@@ -91,26 +91,26 @@
                   0,
                   14,
                   16,
-                  16,
-                  39,
+                  24,
+                  31,
                   0,
-                  60,
-                  155,
-                  166,
-                  149,
+                  90,
+                  150,
+                  150,
+                  165,
                   125,
-                  71,
-                  30,
-                  52,
-                  25,
+                  46,
+                  43,
+                  50,
+                  14,
                   2,
-                  30,
-                  44,
-                  48,
-                  54,
-                  57
+                  58,
+                  32,
+                  32,
+                  83,
+                  30
               ],
-    "Ultima":  "2026-12-13 15:58:46",
-    "Gerado":  "2026-12-13 16:17:04",
-    "Data":  "2026-12-13 16:17"
+    "Ultima":  "2026-12-13 16:26:52",
+    "Gerado":  "2026-12-13 16:27:04",
+    "Data":  "2026-12-13 16:27"
 }
