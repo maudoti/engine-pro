@@ -16,8 +16,8 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Agora: a IA está pesquisando em bases técnicas de diversos países",
-                         "Nivel":  "ok"
+                         "Texto":  "Hoje a IA já fez 769 pesquisas em bases técnicas",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-14 09:49:27",
@@ -26,18 +26,13 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 769 pesquisas em bases técnicas",
-                         "Nivel":  "info"
+                         "Texto":  "1.473 problemas resolvidos sozinha pela IA desde o início",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-14 09:14:10",
                          "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Outlook desconectado ou com e-mails presos na Caixa de Saída",
                          "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "",
-                         "Texto":  "1.473 problemas resolvidos sozinha pela IA desde o início",
-                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-14 09:14:10",
@@ -60,9 +55,9 @@
                   88,
                   0,
                   0,
-                  11,
-                  16,
-                  4,
+                  19,
+                  12,
+                  0,
                   32,
                   0,
                   0,
@@ -71,11 +66,11 @@
                   16,
                   31,
                   0,
-                  120,
                   150,
-                  183,
-                  127,
-                  116,
+                  150,
+                  153,
+                  152,
+                  91,
                   45,
                   30,
                   48,
@@ -85,27 +80,27 @@
                   32,
                   32,
                   83,
-                  44,
-                  23,
+                  56,
+                  11,
                   47,
+                  31,
                   21,
-                  21,
-                  61,
-                  61,
-                  35,
+                  82,
+                  37,
+                  28,
                   74,
                   30,
-                  56,
+                  83,
                   108,
-                  127,
-                  101,
+                  100,
                   126,
-                  51,
-                  10,
-                  52,
+                  113,
+                  39,
+                  20,
+                  42,
                   61
               ],
     "Ultima":  "2026-12-14 10:27:04",
-    "Gerado":  "2026-12-14 10:37:04",
-    "Data":  "2026-12-14 10:37"
+    "Gerado":  "2026-12-14 10:47:05",
+    "Data":  "2026-12-14 10:47"
 }
