@@ -2,16 +2,16 @@
     "Resolvidos":  1421,
     "Conhecimentos":  5039,
     "Pesquisas":  53300,
-    "N48":  2003,
+    "N48":  1978,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-14 01:30:22",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 8 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-14 01:46:11",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código 55 (CM_PROB_CONSOLE_LOCKED) no High Definition Audio Controller com a tela travada",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-14 00:56:04",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 69 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-14 01:30:22",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 8 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -20,8 +20,8 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-14 00:54:42",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-14 00:56:04",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 69 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -30,9 +30,9 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-14 00:25:03",
-                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-14 00:54:42",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "",
@@ -40,9 +40,9 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-13 23:52:40",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Cache de documentos do Office corrompido",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-14 00:25:03",
+                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-13 00:08",
@@ -51,12 +51,12 @@
                      }
                  ],
     "Horas":  [
-                  61,
-                  6,
-                  16,
-                  74,
-                  60,
-                  36,
+                  38,
+                  4,
+                  28,
+                  72,
+                  62,
+                  24,
                   24,
                   29,
                   4,
@@ -64,9 +64,9 @@
                   88,
                   0,
                   0,
-                  11,
-                  16,
-                  4,
+                  19,
+                  12,
+                  0,
                   32,
                   0,
                   0,
@@ -75,11 +75,11 @@
                   16,
                   31,
                   0,
-                  120,
                   150,
-                  183,
-                  127,
-                  116,
+                  150,
+                  153,
+                  152,
+                  91,
                   45,
                   30,
                   48,
@@ -89,18 +89,18 @@
                   32,
                   32,
                   83,
-                  44,
-                  23,
+                  56,
+                  11,
                   47,
+                  31,
                   21,
-                  21,
-                  61,
-                  61,
-                  35,
+                  82,
+                  37,
+                  28,
                   74,
                   30
               ],
     "Ultima":  "2026-12-14 01:30:22",
-    "Gerado":  "2026-12-14 01:37:14",
-    "Data":  "2026-12-14 01:37"
+    "Gerado":  "2026-12-14 01:47:07",
+    "Data":  "2026-12-14 01:47"
 }
