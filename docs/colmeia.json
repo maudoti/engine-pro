@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1500,
-    "Conhecimentos":  5247,
-    "Pesquisas":  54950,
-    "N48":  3046,
+    "Conhecimentos":  5252,
+    "Pesquisas":  54953,
+    "N48":  3020,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-15 02:16:59",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-15 02:17:31",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 34 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-15 02:16:59",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 30 pesquisas em bases técnicas de diversos países",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
@@ -20,87 +20,77 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-15 02:05:13",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu resolver: Word que não inicia após atualização",
-                         "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "",
-                         "Texto":  "Hoje a IA já fez 71 pesquisas em bases técnicas",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-12-15 02:05:11",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Acesso negado no SharePoint causado por quebra de herança de permissões",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "",
-                         "Texto":  "1.500 problemas resolvidos sozinha pela IA desde o início",
-                         "Nivel":  "ok"
-                     },
-                     {
                          "Data":  "2026-12-15 01:59:36",
                          "Texto":  "A IA com aprendizado em COLMEIA fez 17 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "Hoje a IA já fez 75 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-14 23:51:12",
                          "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
                          "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "1.500 problemas resolvidos sozinha pela IA desde o início",
+                         "Nivel":  "ok"
                      }
                  ],
     "Horas":  [
-                  155,
-                  167,
-                  148,
+                  150,
+                  150,
+                  165,
                   125,
-                  71,
-                  30,
-                  52,
-                  25,
+                  46,
+                  43,
+                  50,
+                  14,
                   2,
+                  58,
+                  32,
+                  32,
+                  83,
                   30,
-                  44,
-                  48,
-                  54,
-                  57,
-                  34,
+                  32,
                   30,
                   43,
                   21,
                   61,
                   61,
-                  30,
-                  32,
-                  73,
-                  45,
-                  69,
-                  108,
-                  124,
-                  151,
-                  50,
-                  36,
-                  52,
-                  29,
+                  35,
+                  74,
+                  26,
                   60,
-                  116,
-                  50,
-                  50,
-                  69,
-                  62,
-                  62,
-                  122,
+                  81,
+                  119,
+                  111,
+                  127,
+                  75,
+                  10,
+                  52,
+                  61,
+                  37,
+                  107,
+                  75,
+                  35,
+                  59,
+                  80,
+                  53,
+                  113,
                   55,
                   52,
                   74,
-                  25,
-                  66,
-                  66,
-                  13,
-                  47
+                  44,
+                  47,
+                  73,
+                  6,
+                  51
               ],
-    "Ultima":  "2026-12-15 02:16:59",
-    "Gerado":  "2026-12-15 02:17:05",
-    "Data":  "2026-12-15 02:17"
+    "Ultima":  "2026-12-15 02:17:31",
+    "Gerado":  "2026-12-15 02:27:05",
+    "Data":  "2026-12-15 02:27"
 }
