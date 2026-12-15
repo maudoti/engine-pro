@@ -1,12 +1,42 @@
 {
     "Resolvidos":  1500,
     "Conhecimentos":  5211,
-    "Pesquisas":  54823,
-    "N48":  3011,
+    "Pesquisas":  54832,
+    "N48":  3018,
     "Recentes":  [
+                     {
+                         "Data":  "2026-12-14 23:47:01",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "2026-12-14 23:47:01",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 31 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "Agora: a IA está pesquisando em bases técnicas de diversos países",
+                         "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "2026-12-14 23:46:56",
+                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
+                         "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "Hoje a IA já fez 1607 pesquisas em bases técnicas",
+                         "Nivel":  "info"
+                     },
                      {
                          "Data":  "2026-12-14 23:33:38",
                          "Texto":  "A IA com aprendizado em COLMEIA aprendeu resolver: Revit travando ou lento",
+                         "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "1.500 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
                      },
                      {
@@ -15,34 +45,9 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "",
-                         "Texto":  "Hoje a IA já fez 1600 pesquisas em bases técnicas",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-12-14 23:16:16",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 24 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "",
-                         "Texto":  "1.500 problemas resolvidos sozinha pela IA desde o início",
-                         "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-12-14 23:16:01",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
-                         "Nivel":  "info"
-                     },
-                     {
                          "Data":  "2026-12-14 22:46:45",
                          "Texto":  "A IA com aprendizado em COLMEIA fez 42 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-12-14 21:00:07",
-                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
-                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-13 00:08",
@@ -53,11 +58,11 @@
     "Horas":  [
                   31,
                   0,
-                  120,
                   150,
-                  183,
-                  127,
-                  116,
+                  150,
+                  153,
+                  152,
+                  91,
                   45,
                   30,
                   48,
@@ -67,24 +72,24 @@
                   32,
                   32,
                   83,
-                  44,
-                  23,
+                  56,
+                  11,
                   47,
+                  31,
                   21,
-                  21,
-                  61,
-                  61,
-                  35,
+                  82,
+                  37,
+                  28,
                   74,
                   30,
-                  56,
+                  83,
                   108,
-                  127,
-                  101,
+                  100,
                   126,
-                  51,
-                  10,
-                  52,
+                  113,
+                  39,
+                  20,
+                  42,
                   61,
                   60,
                   109,
@@ -93,14 +98,14 @@
                   89,
                   58,
                   63,
-                  92,
-                  81,
+                  120,
+                  53,
                   42,
                   83,
-                  19,
-                  47
+                  42,
+                  31
               ],
-    "Ultima":  "2026-12-14 23:16:16",
-    "Gerado":  "2026-12-14 23:37:04",
-    "Data":  "2026-12-14 23:37"
+    "Ultima":  "2026-12-14 23:47:01",
+    "Gerado":  "2026-12-14 23:47:06",
+    "Data":  "2026-12-14 23:47"
 }
