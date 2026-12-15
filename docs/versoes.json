@@ -2,7 +2,7 @@
     {
         "Versao":  "4.52.0",
         "Data":  "2026-12-15 02:54",
-        "Notas":  "Caçador: o CIRCL entra no lugar do VirusTotal, sem chave e sem custo, e diz se o arquivo suspeito é conhecido e legítimo ou conhecido como malicioso.;Indicador de qualidade: o alarme de piora compara só as regras de previsão em uso e o relatório mostra o placar de cada regra.;Site: as notas de cada versão não são mais trocadas pelo texto genérico.",
+        "Notas":  "Correções e melhorias",
         "Canal":  "teste",
         "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.52.0/EnginePro_Setup_4.52.0.exe"
     },
