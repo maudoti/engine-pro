@@ -1,13 +1,13 @@
 {
-    "Versao":  "4.50.616",
-    "Instalador":  "EnginePro_Setup_4.50.616.exe",
-    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.616/EnginePro_Setup_4.50.616.exe",
-    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.616/EnginePro_Setup_4.50.616.exe.gz",
-    "SHA256":  "1B92216BDFED3F809B6CE5947F54DFCB47D504215B25AB4D24C61F5C3AB128FF",
-    "Data":  "2026-12-14 00:31",
-    "Notas":  "Melhoria: a tela de abertura acende cada parte só quando ela termina de carregar de verdade (interface, avisos, início e COLMEIA)",
-    "Assinatura":  "YCpJmU40fXPS5Zr44U0DzM9bum/qoNXUOF+vQPa+vCLzSimwjwEPqMriG9IyKqRPr/gW9xdLxJu3gVvwK8dAQOAOFompGvRV4X+voGMERxmUegrSzBuuwfXi5joeIHOKZ8KRiVCUyoDJP7+VRigbVgzokCWKZM/bPcQtCfQT4qiAc3NcTotc+KHJSZuMnX+IfeR3u9o5bcqSqAs6RPpTICsl4otKI3p8/kGkTomBF4WwePrqNjsDNZi1W8EOJF1sruDsme7rY/GaDGBBPHXAK/r/3TPLzzG0+ao9fqxMVK1Dl6D3owmAtxd7Lw+X4R9jGQdHMA2Ul4WkvmQ+OqEJlpwyy5iWnNP61C38FN0eyNAjagLPw8Fs8Ue66V+iRcueUU4X9tTuUe3DhEeNZv4Z3z3NZlwXERzpR0f+dphcdmbxUKl9/DuuEaDP0YxuoLv6Waw58f7DNmVaxq0HE3/y429itWmFQA+Qpfm0PdfB0XzP8eIhIdKNQq32UtAfieJC",
+    "Versao":  "4.51.0",
+    "Instalador":  "EnginePro_Setup_4.51.0.exe",
+    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.51.0/EnginePro_Setup_4.51.0.exe",
+    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.51.0/EnginePro_Setup_4.51.0.exe.gz",
+    "SHA256":  "86D19D2DF35C8266A3EDFBBA3EE283FDF57E7977C0B2357D321B8E9A8CDBD9F2",
+    "Data":  "2026-12-14 22:22",
+    "Notas":  "Robozinho da tela inicial com a cor certa: vermelho com a memória quase cheia e laranja com reinício pendente, como a pílula. Texto do selo sem corte. Cartão de estado desta máquina com uma frase, a cor e o botão. Investigação de tela azul mais cedo: primeira tela azul com driver trocado, quedas na retomada da suspensão e despejo guardado antes de trocar o driver. Leitura de eventos uma vez por volta, mais leve. Feed sem alerta repetido e com frases mais claras.",
+    "Assinatura":  "qGsGauY65s3dQy1273axUtqPSEQJJKuwmXN7MP9NeDD51QlTfM/GE+GONWp9ZU+vurCFygTPcOlEefO03e8pqTtgewluquvseRJr49vZnKzB0Rw4MzvvAgxyJOQpAcYD6CpKUyI2reRFs6mfDzOXjxZjne1PlZq0aIY8p2FI88ss1EfP5OVKCWcqfdfd5O244tRnGbtUkt4BP5lZUyu5pLs4uL5TaUBf6un2p9T0J3HKo6/8PWcjVWHZGY7FKqgfzEmydelfIJQWDmRtj9YQ31YKNRJZKT1xJWVz4F1CkBCY1H8f5s6KQf1VdwMbsne0Ri8zDsItlaRvMbNuSThhdXgXb7SK3+BxGsfCd3aDhDQEXYcD66YoOI1uLRq4vp/jXcoTFzKJlIWmi9Znd2B45t+1IoQTfE8IYVWvVniNr4LcYjFFkR3twvglGvNa7w1Q7EhEkWh2W7AhaCkaYyczBqz1qeCDMlvlBAbORV3Qq3LuAbcJFIBtluxm89P5HHZ0",
     "Canal":  "teste",
-    "Emissao":  "2026-12-14T03:31:22Z",
-    "Assinatura2":  "TUCOuHiBwEFn/OqwyoBkZ3fDPMO4jflYWtN8JG/ETKB3UZNBrcBmrdZuDgM8xVOfZ+L0n8j2vBJsKIst2GHFbZn7QvzmkMuH3LPO8pRoLQISgFFhiX9U2LtLHKvpEcl3QXo4A4hk6zoo0pAcVE0Ipcfx278PUOURhLGLZcMhE5fxh47GtaXMk/sIdGZSNb2PrdirM7ku7f1s4www+RH5om/17PhKth2uiZxl21r9YHKuged3R4ENkqheD0VBPxbbfXtGMQZtiWGpDAOWrcFkIWLkbPGJeD3LS7K8gWOxroET0DQdRudNNSkIUgSE6mvOBxGrz2H3XYwhvePqKryuHiCdXPX2subch/DUqoXag1BOK0pztXWJNr+MhEjRLolYqKBPPdz9WZOZP+x83chc4827Xhl0EGvh9V6Oj+mCidfDqJfnlhIbMB/ukQ6OF2j9aT/HDWcXR9VUM1wD0oiFnSPdShbIntln4RgRoJKEZ2oyskkP3q5XgPHCcaM81lpe"
+    "Emissao":  "2026-12-15T01:22:13Z",
+    "Assinatura2":  "SfeLXS/FnucSCwjX02EXtXX4PfWazCN5OD4oU20ZAMmh6PvfRYQjJBYO2hSmhkd/hf3C10yUXlxHdYi9aH58TzNjVu+bOhsW351PxKFmlsk7n2F8k+tfnwNUpl5ovM24HKiK/Zn1Je6Om3yV4r6SsMcd+vfPgZxIvBBbO74bYO2YRz3bQpNlaGY6O2j7VJDwZUCI0YMnsEUMNFw7lZoFgK7ZqSmlYzwskQ82pCkcnsZYsrA4iTlnJcs3G8vIFJ7WYMcwDZgBXAHvUWanmhGPOlFFOl0VD8PyTBiJkdMhsTBs6gRPmu06oAoMcb3VPu78fUg5fK5puqusDyN4d6cpqORvANttZY6f/5eVo8GZmEAnk6alsh0iP4WKGU7x9abKW31xfYfTsPHEXjk9iRmg2jE/od6BCZQVWW7mdcqfBpYLdzKdsv6RPymdYvc69qUIk0glsNbN0DG404rj2R79WVcYBHqxdNWIPZZcCffwYMSaT61eje6q3J9jHong1EXz"
 }
