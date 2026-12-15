@@ -1,13 +1,13 @@
 {
-    "Versao":  "4.51.0",
-    "Instalador":  "EnginePro_Setup_4.51.0.exe",
-    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.51.0/EnginePro_Setup_4.51.0.exe",
-    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.51.0/EnginePro_Setup_4.51.0.exe.gz",
-    "SHA256":  "86D19D2DF35C8266A3EDFBBA3EE283FDF57E7977C0B2357D321B8E9A8CDBD9F2",
-    "Data":  "2026-12-14 22:22",
-    "Notas":  "Robozinho da tela inicial com a cor certa: vermelho com a memória quase cheia e laranja com reinício pendente, como a pílula. Texto do selo sem corte. Cartão de estado desta máquina com uma frase, a cor e o botão. Investigação de tela azul mais cedo: primeira tela azul com driver trocado, quedas na retomada da suspensão e despejo guardado antes de trocar o driver. Leitura de eventos uma vez por volta, mais leve. Feed sem alerta repetido e com frases mais claras.",
-    "Assinatura":  "qGsGauY65s3dQy1273axUtqPSEQJJKuwmXN7MP9NeDD51QlTfM/GE+GONWp9ZU+vurCFygTPcOlEefO03e8pqTtgewluquvseRJr49vZnKzB0Rw4MzvvAgxyJOQpAcYD6CpKUyI2reRFs6mfDzOXjxZjne1PlZq0aIY8p2FI88ss1EfP5OVKCWcqfdfd5O244tRnGbtUkt4BP5lZUyu5pLs4uL5TaUBf6un2p9T0J3HKo6/8PWcjVWHZGY7FKqgfzEmydelfIJQWDmRtj9YQ31YKNRJZKT1xJWVz4F1CkBCY1H8f5s6KQf1VdwMbsne0Ri8zDsItlaRvMbNuSThhdXgXb7SK3+BxGsfCd3aDhDQEXYcD66YoOI1uLRq4vp/jXcoTFzKJlIWmi9Znd2B45t+1IoQTfE8IYVWvVniNr4LcYjFFkR3twvglGvNa7w1Q7EhEkWh2W7AhaCkaYyczBqz1qeCDMlvlBAbORV3Qq3LuAbcJFIBtluxm89P5HHZ0",
+    "Versao":  "4.51.1",
+    "Instalador":  "EnginePro_Setup_4.51.1.exe",
+    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.51.1/EnginePro_Setup_4.51.1.exe",
+    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.51.1/EnginePro_Setup_4.51.1.exe.gz",
+    "SHA256":  "EBD892F5C39BC3042DD69445B73BEDE57C6B81E1A183CCB91817FD548B77E94A",
+    "Data":  "2026-12-14 23:56",
+    "Notas":  "Abertura nova e mais limpa: o Y girando, o nome do programa e, embaixo, o que está carregando naquele momento. O alerta de memória do feed agora segue a leitura ao vivo, a mesma da pílula e do medidor: vermelho só quando a memória está realmente quase cheia.",
+    "Assinatura":  "os0KsI666LLYDZ79dJ8sA6VSwArTJW9saVFb9eBxPFBFFxVurioyDR9J65Or6JMzvdGHJNeTIU+9NArK6Shay4sssEJiSSxDxxSLLHuVyX0KuYd5nOhON95z+ZSU04VBwu/ixxh+8tA58hFqqP0Kz5NJZt77SgMAbFuNKc15gdWhlsxWrQR1MR8INTWaloq5xhKQq52nu3LjfZToJzFGFoXUaXT1pr8aIsYnlQuXFF9t/qIQez0xWUuogy2CDv2u2wxBBdmLfQoEsjGorg2vYUb5FNgRoGQOR8egZTRT+TkN9wLF+RHQfXwrwXDHxvwZoViTaMDMYsZKUtGQxtoKlvr5Y9tGesu+DwNfssmnExCA8rNkphxlllK2k2tJL9y8b9eFF5/dfMjHq6l1wieSto6Aj5t8xdrMnkCiUjfYSVIAO0KRqTMC2GXYkg3EHBvFsDlTkpJxI//U7YaCXbVjPsVQwWlOdSCYTrwucko+xakapQRiIpXajwjYR5HQ6T8b",
     "Canal":  "teste",
-    "Emissao":  "2026-12-15T01:22:13Z",
-    "Assinatura2":  "SfeLXS/FnucSCwjX02EXtXX4PfWazCN5OD4oU20ZAMmh6PvfRYQjJBYO2hSmhkd/hf3C10yUXlxHdYi9aH58TzNjVu+bOhsW351PxKFmlsk7n2F8k+tfnwNUpl5ovM24HKiK/Zn1Je6Om3yV4r6SsMcd+vfPgZxIvBBbO74bYO2YRz3bQpNlaGY6O2j7VJDwZUCI0YMnsEUMNFw7lZoFgK7ZqSmlYzwskQ82pCkcnsZYsrA4iTlnJcs3G8vIFJ7WYMcwDZgBXAHvUWanmhGPOlFFOl0VD8PyTBiJkdMhsTBs6gRPmu06oAoMcb3VPu78fUg5fK5puqusDyN4d6cpqORvANttZY6f/5eVo8GZmEAnk6alsh0iP4WKGU7x9abKW31xfYfTsPHEXjk9iRmg2jE/od6BCZQVWW7mdcqfBpYLdzKdsv6RPymdYvc69qUIk0glsNbN0DG404rj2R79WVcYBHqxdNWIPZZcCffwYMSaT61eje6q3J9jHong1EXz"
+    "Emissao":  "2026-12-15T02:56:51Z",
+    "Assinatura2":  "Uv8fnjcujFmIyg9/xfX+HJksvR9cC5kx2HWOY6MKmrQCNSWGkeO5xHEDLWYgrzCMND1nvZot3iws12x+CFVat/1TFdb2xLqrq6s+9odKsYEclZmnn8DmPQ7ttPcL4ruN7QK7wg3V3hdUnyBFKAThs0KiPUHZ1E1gK1YFwUwiJrW2s53LEf91BV6WJWx6cw+PKaorEraKvyQYUUEykSVD7pYM8Z1sUUce3IEaxcT70qAjqp/Vs86d6iSGM/86ggEs14ayN81ACJKc9atL8gkYWNBOISSKHtG23ueB3Xgsf7XSRvuvpFsAj1rEL4uUvBMC+Jn5qS0aSpIuzSAqlashGYdeh2wLoD9cJR65OYKHpvKg7bZbuaJTASSn8AHSGKow6hBOXmgJymLJ3p0pKXeZHjCEi/nBMJXTzN5+9O832cNbLTsSiTRGqa32cAw0yx+1h4Hn9H/u/GUS1gneHcxhq/IxcIJ3xOSJje5EIb2vWKammbtGszISHz3fMjW65mxZ"
 }
