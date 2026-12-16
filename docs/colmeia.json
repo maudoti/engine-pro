@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1559,
-    "Conhecimentos":  5334,
+    "Conhecimentos":  5340,
     "Pesquisas":  56058,
-    "N48":  2729,
+    "N48":  2717,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-16 02:06:07",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 14 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-16 02:06:56",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Quando o Microsoft Defender bloqueia um programa legítimo e restaurar o arquivo da quarentena",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-16 02:04:31",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-16 02:06:07",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 14 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -20,13 +20,18 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-16 01:59:48",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 31 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-16 02:04:31",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
                          "Texto":  "Hoje a IA já fez 95 pesquisas em bases técnicas",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "2026-12-16 01:59:48",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 31 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -36,14 +41,14 @@
                      }
                  ],
     "Horas":  [
-                  54,
-                  135,
+                  69,
+                  108,
                   124,
-                  126,
-                  75,
+                  151,
+                  50,
                   36,
-                  10,
-                  71,
+                  52,
+                  29,
                   60,
                   116,
                   50,
@@ -52,40 +57,40 @@
                   62,
                   62,
                   122,
-                  28,
-                  79,
+                  55,
+                  52,
                   74,
                   25,
-                  42,
-                  79,
-                  24,
-                  46,
-                  15,
-                  5,
-                  102,
-                  155,
-                  123,
-                  42,
+                  66,
+                  66,
+                  13,
+                  47,
+                  16,
+                  3,
+                  131,
+                  146,
+                  117,
+                  28,
                   36,
                   6,
-                  4,
-                  2,
-                  93,
-                  57,
-                  45,
-                  35,
+                  5,
+                  36,
+                  58,
+                  59,
+                  58,
                   41,
-                  62,
                   40,
                   42,
                   40,
+                  62,
                   40,
                   20,
                   20,
+                  30,
                   40,
-                  45
+                  35
               ],
     "Ultima":  "2026-12-16 02:06:07",
-    "Gerado":  "2026-12-16 02:07:04",
-    "Data":  "2026-12-16 02:07"
+    "Gerado":  "2026-12-16 02:17:04",
+    "Data":  "2026-12-16 02:17"
 }
