@@ -1,12 +1,12 @@
 {
     "Resolvidos":  1675,
     "Conhecimentos":  5351,
-    "Pesquisas":  56281,
-    "N48":  448,
+    "Pesquisas":  56283,
+    "N48":  450,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-17 19:20:11",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 8 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-17 19:46:25",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 10 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -26,7 +26,7 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 213 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 215 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
@@ -46,11 +46,11 @@
                      }
                  ],
     "Horas":  [
-                  40,
-                  40,
+                  60,
                   30,
-                  11,
-                  49,
+                  20,
+                  20,
+                  40,
                   40,
                   15,
                   1,
@@ -92,10 +92,10 @@
                   45,
                   30,
                   24,
-                  52,
-                  37
+                  63,
+                  28
               ],
-    "Ultima":  "2026-12-17 19:20:11",
-    "Gerado":  "2026-12-17 19:37:04",
-    "Data":  "2026-12-17 19:37"
+    "Ultima":  "2026-12-17 19:46:25",
+    "Gerado":  "2026-12-17 19:47:04",
+    "Data":  "2026-12-17 19:47"
 }
