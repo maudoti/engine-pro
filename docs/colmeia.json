@@ -1,16 +1,16 @@
 {
     "Resolvidos":  1675,
     "Conhecimentos":  5343,
-    "Pesquisas":  56123,
-    "N48":  475,
+    "Pesquisas":  56138,
+    "N48":  481,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-17 15:08:57",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu resolver: Erro de driver em um controlador USB (Unknown USB Device (Invalid Device Descriptor)) (código 43)",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-17 15:34:21",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 45 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-17 15:08:29",
+                         "Data":  "2026-12-17 15:33:59",
                          "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
@@ -20,13 +20,13 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-17 15:08:29",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 30 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-17 15:08:57",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu resolver: Erro de driver em um controlador USB (Unknown USB Device (Invalid Device Descriptor)) (código 43)",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 55 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 70 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
@@ -41,22 +41,22 @@
                      }
                  ],
     "Horas":  [
-                  41,
-                  40,
+                  38,
+                  34,
                   62,
                   42,
                   40,
                   40,
-                  20,
-                  20,
+                  30,
+                  11,
+                  49,
                   40,
-                  40,
-                  25,
+                  15,
+                  1,
                   1,
                   1,
                   1,
                   0,
-                  1,
                   2,
                   4,
                   0,
@@ -73,8 +73,7 @@
                   0,
                   0,
                   0,
-                  17,
-                  8,
+                  25,
                   0,
                   0,
                   0,
@@ -88,9 +87,10 @@
                   0,
                   0,
                   0,
-                  30
+                  0,
+                  45
               ],
-    "Ultima":  "2026-12-17 15:08:29",
-    "Gerado":  "2026-12-17 15:27:04",
-    "Data":  "2026-12-17 15:27"
+    "Ultima":  "2026-12-17 15:34:21",
+    "Gerado":  "2026-12-17 15:37:04",
+    "Data":  "2026-12-17 15:37"
 }
