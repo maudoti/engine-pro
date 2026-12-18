@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1675,
-    "Conhecimentos":  5425,
+    "Conhecimentos":  5440,
     "Pesquisas":  57281,
     "N48":  1217,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-18 08:07:39",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 5 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-18 08:49:44",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu resolver: Outlook travado em \u0027Carregando perfil\u0027 após uma atualização do Office",
+                         "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-18 07:43:10",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0x000000D6 (DRIVER_PAGE_FAULT_BEYOND_END_OF_ALLOCATION) no Windows",
+                         "Data":  "2026-12-18 08:07:39",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 5 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -32,11 +32,6 @@
                      {
                          "Data":  "2026-12-18 07:39:26",
                          "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-12-18 07:11:30",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0x000000E2 (MANUALLY_INITIATED_CRASH) no Windows",
                          "Nivel":  "info"
                      },
                      {
@@ -81,26 +76,26 @@
                   0,
                   0,
                   0,
-                  45,
-                  30,
-                  24,
-                  63,
-                  28,
+                  60,
+                  19,
+                  20,
+                  81,
+                  10,
                   0,
-                  52,
+                  75,
                   46,
-                  46,
+                  23,
                   99,
                   42,
                   153,
-                  104,
-                  194,
-                  99,
-                  117,
-                  41,
+                  138,
+                  161,
+                  123,
+                  105,
+                  28,
                   5
               ],
     "Ultima":  "2026-12-18 08:07:39",
-    "Gerado":  "2026-12-18 08:47:08",
-    "Data":  "2026-12-18 08:47"
+    "Gerado":  "2026-12-18 08:57:05",
+    "Data":  "2026-12-18 08:57"
 }
