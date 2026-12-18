@@ -1,12 +1,12 @@
 {
     "Resolvidos":  1675,
-    "Conhecimentos":  5424,
-    "Pesquisas":  57279,
-    "N48":  1213,
+    "Conhecimentos":  5425,
+    "Pesquisas":  57281,
+    "N48":  1217,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-18 08:07:03",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 1 pesquisa em bases técnicas de diversos países",
+                         "Data":  "2026-12-18 08:07:39",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 5 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -26,7 +26,7 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 850 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 854 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
@@ -42,11 +42,6 @@
                      {
                          "Data":  "2026-12-18 07:11:30",
                          "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0x000000E2 (MANUALLY_INITIATED_CRASH) no Windows",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-12-18 04:47:38",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Erro 0x80070003 (ERROR_PATH_NOT_FOUND) no Windows Update",
                          "Nivel":  "info"
                      },
                      {
@@ -91,26 +86,26 @@
                   0,
                   0,
                   0,
-                  8,
-                  52,
+                  30,
+                  30,
                   28,
                   63,
-                  29,
-                  10,
+                  33,
+                  6,
                   29,
                   46,
                   46,
                   23,
                   120,
-                  85,
-                  89,
-                  138,
-                  188,
+                  103,
+                  101,
+                  108,
+                  215,
                   109,
-                  105,
-                  16
+                  81,
+                  17
               ],
-    "Ultima":  "2026-12-18 08:07:03",
-    "Gerado":  "2026-12-18 08:07:05",
-    "Data":  "2026-12-18 08:07"
+    "Ultima":  "2026-12-18 08:07:39",
+    "Gerado":  "2026-12-18 08:17:06",
+    "Data":  "2026-12-18 08:17"
 }
