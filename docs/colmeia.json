@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1675,
     "Conhecimentos":  5363,
-    "Pesquisas":  56312,
-    "N48":  399,
+    "Pesquisas":  56335,
+    "N48":  422,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-17 21:01:07",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0x000000C7 (TIMER_OR_DPC_INVALID) no Windows",
+                         "Data":  "2026-12-17 21:23:38",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-17 21:00:36",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 12 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-17 21:23:38",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 35 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -20,13 +20,13 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-17 21:00:30",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-17 21:01:07",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0x000000C7 (TIMER_OR_DPC_INVALID) no Windows",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 244 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 267 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
@@ -48,9 +48,9 @@
     "Horas":  [
                   20,
                   20,
-                  30,
                   40,
-                  35,
+                  40,
+                  25,
                   1,
                   1,
                   1,
@@ -72,8 +72,8 @@
                   0,
                   0,
                   0,
-                  0,
-                  25,
+                  17,
+                  8,
                   0,
                   0,
                   0,
@@ -91,11 +91,11 @@
                   30,
                   28,
                   63,
-                  33,
-                  6,
-                  29
+                  37,
+                  2,
+                  52
               ],
-    "Ultima":  "2026-12-17 21:00:36",
-    "Gerado":  "2026-12-17 21:17:04",
-    "Data":  "2026-12-17 21:17"
+    "Ultima":  "2026-12-17 21:23:38",
+    "Gerado":  "2026-12-17 21:27:04",
+    "Data":  "2026-12-17 21:27"
 }
