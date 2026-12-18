@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1675,
-    "Conhecimentos":  5440,
+    "Conhecimentos":  5455,
     "Pesquisas":  57281,
-    "N48":  1217,
+    "N48":  1213,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-18 08:49:44",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu resolver: Outlook travado em \u0027Carregando perfil\u0027 após uma atualização do Office",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-18 09:01:39",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Erro 0x0000011b ao conectar a uma impressora compartilhada após atualização de segurança do Windows",
+                         "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-18 08:07:39",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 5 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-18 09:01:39",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Erro 0x80070035 \u0027Caminho de rede não encontrado\u0027 ao mapear uma unidade ou acessar um compartilhamento SMB",
                          "Nivel":  "info"
                      },
                      {
@@ -20,14 +20,19 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-18 07:41:09",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 25 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-18 08:07:39",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 5 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
                          "Texto":  "1.675 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "2026-12-18 07:41:09",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 25 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-18 07:39:26",
@@ -46,7 +51,7 @@
                      }
                  ],
     "Horas":  [
-                  4,
+                  0,
                   0,
                   0,
                   0,
@@ -75,27 +80,27 @@
                   0,
                   0,
                   0,
-                  0,
-                  60,
-                  19,
-                  20,
-                  81,
+                  8,
+                  52,
+                  28,
+                  63,
+                  29,
                   10,
-                  0,
-                  75,
+                  29,
+                  46,
                   46,
                   23,
-                  99,
-                  42,
-                  153,
+                  120,
+                  85,
+                  89,
                   138,
-                  161,
-                  123,
+                  188,
+                  109,
                   105,
-                  28,
-                  5
+                  16,
+                  4
               ],
     "Ultima":  "2026-12-18 08:07:39",
-    "Gerado":  "2026-12-18 08:57:05",
-    "Data":  "2026-12-18 08:57"
+    "Gerado":  "2026-12-18 09:07:05",
+    "Data":  "2026-12-18 09:07"
 }
