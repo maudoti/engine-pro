@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1675,
-    "Conhecimentos":  5363,
-    "Pesquisas":  56634,
-    "N48":  574,
+    "Conhecimentos":  5378,
+    "Pesquisas":  56650,
+    "N48":  591,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-18 02:07:02",
+                         "Data":  "2026-12-18 02:16:59",
                          "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-18 02:07:02",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 56 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-18 02:16:59",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 73 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -20,19 +20,19 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-18 02:05:22",
-                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-18 02:08:54",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Erro #VALOR! em somas e fórmulas quando os números foram importados como texto",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 205 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 222 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-18 01:59:57",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 50 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-18 02:05:22",
+                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
@@ -40,21 +40,21 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-18 01:11",
-                         "Texto":  "Nova versão 4.52.0 publicada: Correções e melhorias",
+                         "Data":  "2026-12-18 01:59:57",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 50 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-17 21:01:07",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0x000000C7 (TIMER_OR_DPC_INVALID) no Windows",
+                         "Data":  "2026-12-18 01:11",
+                         "Texto":  "Nova versão 4.52.0 publicada: Correções e melhorias",
                          "Nivel":  "info"
                      }
                  ],
     "Horas":  [
                   1,
                   1,
-                  0,
                   1,
+                  0,
                   1,
                   2,
                   4,
@@ -87,20 +87,20 @@
                   0,
                   0,
                   0,
-                  8,
-                  52,
+                  30,
+                  30,
                   28,
                   63,
-                  29,
-                  10,
+                  33,
+                  6,
                   29,
                   46,
                   46,
                   23,
                   120,
-                  85
+                  102
               ],
-    "Ultima":  "2026-12-18 02:07:02",
-    "Gerado":  "2026-12-18 02:07:06",
-    "Data":  "2026-12-18 02:07"
+    "Ultima":  "2026-12-18 02:16:59",
+    "Gerado":  "2026-12-18 02:17:06",
+    "Data":  "2026-12-18 02:17"
 }
