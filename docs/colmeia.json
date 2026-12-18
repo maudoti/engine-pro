@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1675,
     "Conhecimentos":  5389,
-    "Pesquisas":  56893,
-    "N48":  833,
+    "Pesquisas":  56977,
+    "N48":  916,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-18 04:20:46",
+                         "Data":  "2026-12-18 04:37:01",
                          "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-18 04:20:46",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 34 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-18 04:37:01",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 117 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -20,19 +20,19 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-18 03:51:57",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 138 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-18 04:36:00",
+                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 466 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 549 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-18 02:05:22",
-                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-18 03:51:57",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 138 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "",
@@ -47,8 +47,8 @@
                  ],
     "Horas":  [
                   1,
-                  0,
                   1,
+                  0,
                   2,
                   4,
                   0,
@@ -65,8 +65,7 @@
                   0,
                   0,
                   0,
-                  17,
-                  8,
+                  25,
                   0,
                   0,
                   0,
@@ -80,22 +79,23 @@
                   0,
                   0,
                   0,
+                  0,
+                  45,
                   30,
-                  30,
-                  28,
-                  63,
+                  24,
+                  52,
                   37,
                   2,
                   52,
-                  23,
                   46,
+                  23,
                   98,
-                  45,
-                  139,
-                  69,
-                  138
+                  64,
+                  121,
+                  104,
+                  185
               ],
-    "Ultima":  "2026-12-18 04:20:46",
-    "Gerado":  "2026-12-18 04:27:05",
-    "Data":  "2026-12-18 04:27"
+    "Ultima":  "2026-12-18 04:37:01",
+    "Gerado":  "2026-12-18 04:37:05",
+    "Data":  "2026-12-18 04:37"
 }
