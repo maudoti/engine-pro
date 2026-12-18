@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1675,
     "Conhecimentos":  5424,
-    "Pesquisas":  57276,
-    "N48":  1214,
+    "Pesquisas":  57279,
+    "N48":  1213,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-18 07:43:10",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0x000000D6 (DRIVER_PAGE_FAULT_BEYOND_END_OF_ALLOCATION) no Windows",
+                         "Data":  "2026-12-18 08:07:03",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 1 pesquisa em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-18 07:41:09",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 25 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-18 07:43:10",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0x000000D6 (DRIVER_PAGE_FAULT_BEYOND_END_OF_ALLOCATION) no Windows",
                          "Nivel":  "info"
                      },
                      {
@@ -20,18 +20,18 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-18 07:39:26",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-18 07:41:09",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 25 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 849 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 850 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-18 07:11:30",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0x000000E2 (MANUALLY_INITIATED_CRASH) no Windows",
+                         "Data":  "2026-12-18 07:39:26",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
@@ -40,8 +40,8 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-18 06:59:40",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 95 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-18 07:11:30",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0x000000E2 (MANUALLY_INITIATED_CRASH) no Windows",
                          "Nivel":  "info"
                      },
                      {
@@ -61,8 +61,8 @@
                      }
                  ],
     "Horas":  [
-                  2,
                   4,
+                  0,
                   0,
                   0,
                   0,
@@ -91,26 +91,26 @@
                   0,
                   0,
                   0,
-                  0,
-                  60,
-                  20,
-                  19,
-                  81,
+                  8,
+                  52,
+                  28,
+                  63,
+                  29,
                   10,
-                  0,
-                  75,
+                  29,
+                  46,
                   46,
                   23,
-                  99,
-                  42,
-                  153,
+                  120,
+                  85,
+                  89,
                   138,
-                  161,
-                  124,
-                  104,
-                  28
+                  188,
+                  109,
+                  105,
+                  16
               ],
-    "Ultima":  "2026-12-18 07:41:09",
-    "Gerado":  "2026-12-18 07:57:07",
-    "Data":  "2026-12-18 07:57"
+    "Ultima":  "2026-12-18 08:07:03",
+    "Gerado":  "2026-12-18 08:07:05",
+    "Data":  "2026-12-18 08:07"
 }
