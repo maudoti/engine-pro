@@ -1,13 +1,13 @@
 {
-    "Versao":  "4.52.0",
-    "Instalador":  "EnginePro_Setup_4.52.0.exe",
-    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.52.0/EnginePro_Setup_4.52.0.exe",
-    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.52.0/EnginePro_Setup_4.52.0.exe.gz",
-    "SHA256":  "00B54B292BEE3DA9BABF450CA3FB4F6B7D7D61D38133DFDD65245F187D0C1A04",
-    "Data":  "2026-12-15 02:54",
-    "Notas":  "Caçador: o CIRCL entra no lugar do VirusTotal, sem chave e sem custo, e diz se o arquivo suspeito é conhecido e legítimo ou conhecido como malicioso.;Indicador de qualidade: o alarme de piora compara só as regras de previsão em uso e o relatório mostra o placar de cada regra.;Site: as notas de cada versão não são mais trocadas pelo texto genérico.",
-    "Assinatura":  "mIYMzR6CTJCwhY6lLQGZVZ6LWoX3pSd9grn8xixbtT8H5Ez/nYppZGV+ZMIMR7/YSPIJ/I/fAj7qaJtaw/rCLB11LtQXbRQKaFDavSDds8bWIdoAt/W+z074n9aOY1tKQBlXg3byJSBjokgkDPdERl1Rp985avynevjEuznV5tOBcjoM4thBZ8m+IPfa4K6LoFD8bDGz1lx93801OSVbJBxRkpguEnjaV3wuG/WSsSe3DICfU8DqVJAO0NRouRyM2do8CeCU+zBUr7U2NDXVIWyeHPWAaxGGSk15PG5XDSCkHyYR3QBujTxQdA3BW41ZIe5heECN0xEgjlTorVfIH9ZXKvxmgK5ru7I5LwjV5rLtqXrxS25DfSZPtqh/lYPY1vWw7evOxMRPMXQ7rZK7PNXmK7PgNKLYnrHujqFbnfgGyEstmAuixpKE/mfrglqQK1HuO85M0SfYNbBgHghNcEMmzzlYp/Ir/NMZqlPCBB3ZsHivcm1bAU08gxpuiRsf",
+    "Versao":  "4.52.1",
+    "Instalador":  "EnginePro_Setup_4.52.1.exe",
+    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.52.1/EnginePro_Setup_4.52.1.exe",
+    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.52.1/EnginePro_Setup_4.52.1.exe.gz",
+    "SHA256":  "767F5A7468C39282D79A2B29C45693671A8078432E57E7E5602E721559E62068",
+    "Data":  "2026-12-18 03:03",
+    "Notas":  "Frota: cada máquina aparece com o nome de quem usa, e a frase do motor volta a dizer a média em vez de oculto.;Painel: o cartão do selo verde volta a mostrar os reparos e estudos comprovados.;Indicador de qualidade: a nota do editor só vira alarme de piora com 5 ou mais e-mails revisados nas duas semanas.",
+    "Assinatura":  "P7vfF+4Qvi2/pdqNoMfy0VK/8UIy1Zx3AWxD1b5SHtvHOg4yVgVSMJ2ajhtb11ZduvDXL3LtRdbWqDPnHTYDCguxtXRSN68Ou/W9EHVHuTvm/KqEV3Sato2nq93FLfMFdqARTDG30pSeKLS7WTKCVxg9s4JWZzWRC64z1Gs1/k2Kq/aaTEYnZrPbe7A7jhN+btgOzUrObH+0IoRxafHZLfhdrraz4svn9D/D6v3X9LVNbBM+lSKWXtWtBTszGKHhY053TGyKGbFw9HnpdjxEV4U+ihlMn78QvudzSj7B9ARBY6tIMzjgs9V/6npVIOqx0oAwMu1KoCC4W2zbzI1iJ3jJdtbUCrn1jUZ/nfjr2R0hagy0xRJS999EfXjJeovCS+46RqK9NcFfo5IxKs0D5kkeV2OxtI5FZk2YPo+nsuwmaR5M8AlidKwfVVQUPg5j1o8rEL3DDq/4+FnaaWuybSUoo7z9m/ja48xJKuIAfXKtmWwk0T4STDDIQmheZTfz",
     "Canal":  "teste",
-    "Emissao":  "2026-12-15T05:55:30Z",
-    "Assinatura2":  "XlnWjrmtko7I/R5U6ZENNbOeA9WuKOi16ac3EY+k4RcTh4ljgn4yPierjExfKlI27gilsc22N+O2WYfsWWlf9CZSGPL8k2vffU/jCcVUUcHlKKSVfPgJRveAu21mAPO1QzacrfoJKHtyXQKRmoPkD005tktyAn2ogunvAxUmwyjVonly4lABWw8q8KrRZi1vjWGeDcr2cEuhNp//xBzQcrFYm8/zqD0IhBk2uKC3wQ4VPy/Oin1jqX2gF4xjdG/G59a+Sp4Ucq0qsKy5dXuw6cQQk0c9sGEbMxrNrSuEI6adc6RrwdFnkoFd//f0l1nlcdqcz2P8RdHv7Tn+GWLCKi92Fo0E1fMYICrjm9vQCzZC2aAsNsY0XrXOU/I3Nu8dTVs76PMbTt3exsIHRugnb8PlVQJEs1J4EcN8lLq6bKGKNRZAcojrrYWSvqWCuVXfxYYhD6y0FT0RYcZ3/i4bOmKnTYJz7UkBXSGBSkhP6EczHjAhYw+hmBSJe7mvE5af"
+    "Emissao":  "2026-12-18T06:03:19Z",
+    "Assinatura2":  "W5Lc09cjxXeU1rZZqbIa4d/fMZMFhLVCVsGL5CwLVjco6QKz5xt2vRVbzzaOs7R6owlktmgyDLqlsrRUr4DWyqcqAeq5tgYyI8SAqThI01qvxvMdC9m2q+0axHd+aI7fH99CxQdJVqMC5svnjHPeV82wLnjMaQr5zL/TiVaioZTN6B5tmKNcUhAI+k8pUOZ81nJzhdgmiCst56lJqHxRjOOwUFqYUHAQtH4NHGdwmU6HEzqGEQNqShQo06vCPaxPnMDrBFuAHY0lmyLirxANPi0veNyhJYT5t/QH2wTMB7NKHjIr1ryZv+AbGrkCX1Y347i/2ZMOvvBFSg44Z+QnyXIAWPhzaRT641z/gzIoQENuaalwSuoBiQkCwE4qxrGK6QeQiw0CvR1XZ/solNK7H/YxHJMydttxzij0UwyPoEDHs7P1CrAC7A4r2VeH+XNGfBW3EctpDIKn4LWrdBaTjE4JOSrf541rz2ZVByq9OHNfw43dI2URI1gkOCPN4a3E"
 }
