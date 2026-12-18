@@ -1,27 +1,37 @@
 {
     "Resolvidos":  1699,
-    "Conhecimentos":  5511,
-    "Pesquisas":  57755,
-    "N48":  1687,
+    "Conhecimentos":  5520,
+    "Pesquisas":  57791,
+    "N48":  1723,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-18 17:14:56",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-18 17:49:57",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Erro \u0027Driver não disponível\u0027 em impressoras usando a Driver Store e o pnputil",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-18 17:14:56",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 18 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-18 17:49:29",
+                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
+                         "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "Agora: a IA está pesquisando em bases técnicas de diversos países",
+                         "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "2026-12-18 17:49:29",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 54 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 1328 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 1364 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-18 16:41:28",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 38 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-18 17:49:26",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
@@ -30,18 +40,13 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-18 15:22:03",
-                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-18 16:41:28",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 38 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-18 15:01:26",
                          "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Falha de instalação de atualização do Windows com erro 0xC1900101 causada por driver",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-12-18 15:01:22",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Erro de sincronização do OneDrive causado por caracteres ou nomes de arquivo não permitidos",
                          "Nivel":  "info"
                      },
                      {
@@ -72,35 +77,35 @@
                   0,
                   0,
                   0,
-                  45,
-                  30,
-                  24,
-                  63,
-                  28,
+                  60,
+                  19,
+                  20,
+                  81,
+                  10,
                   0,
-                  52,
+                  75,
                   46,
-                  46,
+                  23,
                   99,
                   42,
                   153,
-                  104,
-                  193,
-                  100,
-                  116,
-                  42,
+                  138,
+                  161,
+                  123,
+                  105,
+                  28,
                   5,
-                  32,
-                  54,
-                  53,
+                  58,
+                  29,
+                  52,
                   109,
-                  42,
-                  67,
-                  54,
-                  45,
-                  18
+                  60,
+                  49,
+                  61,
+                  38,
+                  54
               ],
-    "Ultima":  "2026-12-18 17:14:56",
-    "Gerado":  "2026-12-18 17:47:05",
-    "Data":  "2026-12-18 17:47"
+    "Ultima":  "2026-12-18 17:49:29",
+    "Gerado":  "2026-12-18 17:57:04",
+    "Data":  "2026-12-18 17:57"
 }
