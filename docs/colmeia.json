@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1699,
     "Conhecimentos":  5510,
-    "Pesquisas":  57699,
-    "N48":  1631,
+    "Pesquisas":  57716,
+    "N48":  1646,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-18 15:47:43",
+                         "Data":  "2026-12-18 16:17:02",
                          "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-18 15:47:43",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 61 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-18 16:17:02",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 15 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -20,19 +20,19 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-18 15:22:03",
-                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-18 15:47:43",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 61 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 1272 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 1287 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-18 15:01:26",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Falha de instalação de atualização do Windows com erro 0xC1900101 causada por driver",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-18 15:22:03",
+                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
@@ -40,13 +40,13 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-18 15:01:22",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Erro de sincronização do OneDrive causado por caracteres ou nomes de arquivo não permitidos",
+                         "Data":  "2026-12-18 15:01:26",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Falha de instalação de atualização do Windows com erro 0xC1900101 causada por driver",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-18 14:46:34",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 49 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-18 15:01:22",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Erro de sincronização do OneDrive causado por caracteres ou nomes de arquivo não permitidos",
                          "Nivel":  "info"
                      },
                      {
@@ -78,34 +78,34 @@
                   0,
                   0,
                   0,
-                  8,
-                  52,
+                  30,
+                  30,
                   28,
                   63,
-                  29,
-                  10,
+                  33,
+                  6,
                   29,
                   46,
                   46,
                   23,
                   120,
-                  85,
-                  89,
-                  138,
-                  188,
+                  102,
+                  101,
                   109,
-                  105,
-                  16,
-                  4,
-                  58,
+                  215,
+                  109,
+                  81,
+                  17,
+                  23,
+                  35,
                   54,
-                  27,
-                  109,
+                  106,
                   60,
+                  30,
                   49,
-                  61
+                  76
               ],
-    "Ultima":  "2026-12-18 15:47:43",
-    "Gerado":  "2026-12-18 16:07:04",
-    "Data":  "2026-12-18 16:07"
+    "Ultima":  "2026-12-18 16:17:02",
+    "Gerado":  "2026-12-18 16:17:04",
+    "Data":  "2026-12-18 16:17"
 }
