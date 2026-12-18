@@ -1,23 +1,23 @@
 {
     "Resolvidos":  1699,
     "Conhecimentos":  5520,
-    "Pesquisas":  57806,
-    "N48":  1738,
+    "Pesquisas":  57815,
+    "N48":  1747,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-18 18:18:34",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 15 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-18 18:54:00",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 24 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-18 18:17:45",
+                         "Data":  "2026-12-18 18:53:54",
                          "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 1379 pesquisas em bases técnicas",
-                         "Nivel":  "info"
+                         "Texto":  "Agora: a IA está pesquisando em bases técnicas de diversos países",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-18 17:49:57",
@@ -26,12 +26,17 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "1.699 problemas resolvidos sozinha pela IA desde o início",
-                         "Nivel":  "ok"
+                         "Texto":  "Hoje a IA já fez 1388 pesquisas em bases técnicas",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-18 17:49:29",
                          "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
+                         "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "1.699 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
                      },
                      {
@@ -71,36 +76,36 @@
                   0,
                   0,
                   0,
-                  45,
-                  30,
-                  24,
-                  63,
-                  28,
+                  60,
+                  19,
+                  20,
+                  81,
+                  10,
                   0,
-                  52,
+                  75,
                   46,
-                  46,
+                  23,
                   99,
                   42,
                   153,
-                  104,
-                  193,
-                  100,
-                  116,
-                  42,
+                  138,
+                  161,
+                  123,
+                  105,
+                  28,
                   5,
-                  32,
-                  54,
-                  53,
+                  58,
+                  29,
+                  52,
                   109,
-                  42,
-                  67,
+                  60,
+                  49,
+                  61,
+                  38,
                   54,
-                  45,
-                  18,
-                  51
+                  24
               ],
-    "Ultima":  "2026-12-18 18:18:34",
-    "Gerado":  "2026-12-18 18:47:04",
-    "Data":  "2026-12-18 18:47"
+    "Ultima":  "2026-12-18 18:54:00",
+    "Gerado":  "2026-12-18 18:57:04",
+    "Data":  "2026-12-18 18:57"
 }
