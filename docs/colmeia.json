@@ -1,13 +1,23 @@
 {
-    "Resolvidos":  1679,
+    "Resolvidos":  1684,
     "Conhecimentos":  5461,
-    "Pesquisas":  57339,
-    "N48":  1271,
+    "Pesquisas":  57367,
+    "N48":  1299,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-18 09:56:31",
+                         "Data":  "2026-12-18 10:31:25",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 28 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "2026-12-18 10:31:15",
                          "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "Agora: a IA está pesquisando em bases técnicas de diversos países",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-18 09:56:31",
@@ -16,7 +26,7 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 912 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 940 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
@@ -26,23 +36,13 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "1.679 problemas resolvidos sozinha pela IA desde o início",
+                         "Texto":  "1.684 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-18 09:08:52",
                          "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Impressões em branco ou com caracteres ilegíveis após atualização de driver de impressora",
                          "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-12-18 08:07:39",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 5 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-12-18 04:36:00",
-                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
-                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-18 01:11",
@@ -64,8 +64,7 @@
                   0,
                   0,
                   0,
-                  17,
-                  8,
+                  25,
                   0,
                   0,
                   0,
@@ -79,28 +78,29 @@
                   0,
                   0,
                   0,
+                  0,
+                  45,
                   30,
-                  30,
-                  28,
-                  63,
+                  24,
+                  52,
                   37,
                   2,
                   52,
-                  23,
                   46,
+                  23,
                   98,
-                  45,
-                  139,
-                  69,
-                  138,
-                  181,
-                  136,
-                  54,
-                  17,
+                  64,
+                  121,
+                  104,
+                  185,
+                  125,
+                  109,
+                  60,
+                  11,
                   32,
-                  26
+                  54
               ],
-    "Ultima":  "2026-12-18 09:56:31",
-    "Gerado":  "2026-12-18 10:27:04",
-    "Data":  "2026-12-18 10:27"
+    "Ultima":  "2026-12-18 10:31:25",
+    "Gerado":  "2026-12-18 10:37:04",
+    "Data":  "2026-12-18 10:37"
 }
