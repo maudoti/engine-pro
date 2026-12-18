@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1675,
-    "Conhecimentos":  5411,
-    "Pesquisas":  57047,
-    "N48":  987,
+    "Conhecimentos":  5412,
+    "Pesquisas":  57074,
+    "N48":  1013,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-18 05:00:41",
+                         "Data":  "2026-12-18 05:16:39",
                          "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-18 05:00:41",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 9 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-18 05:16:39",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 36 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -26,7 +26,7 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 620 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 647 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
@@ -41,7 +41,7 @@
                      },
                      {
                          "Data":  "2026-12-18 04:47:37",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Erro 0x8004DED7 ao entrar no OneDrive corporativo",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Pesquisa do Windows 7040 \"o serviço de pesquisa detectou arquivos de dados corrompidos no índice\" com DecodingLayerPages.h",
                          "Nivel":  "info"
                      },
                      {
@@ -61,7 +61,7 @@
                      }
                  ],
     "Horas":  [
-                  1,
+                  0,
                   1,
                   2,
                   4,
@@ -94,23 +94,23 @@
                   0,
                   0,
                   0,
-                  8,
-                  52,
+                  30,
+                  30,
                   28,
                   63,
-                  29,
-                  10,
+                  33,
+                  6,
                   29,
                   46,
                   46,
                   23,
                   120,
-                  85,
-                  89,
-                  138,
-                  188
+                  102,
+                  101,
+                  109,
+                  215
               ],
-    "Ultima":  "2026-12-18 05:00:41",
-    "Gerado":  "2026-12-18 05:07:05",
-    "Data":  "2026-12-18 05:07"
+    "Ultima":  "2026-12-18 05:16:39",
+    "Gerado":  "2026-12-18 05:17:05",
+    "Data":  "2026-12-18 05:17"
 }
