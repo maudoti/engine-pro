@@ -1,13 +1,13 @@
 {
-    "Versao":  "4.50.615",
-    "Instalador":  "EnginePro_Setup_4.50.615.exe",
-    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.615/EnginePro_Setup_4.50.615.exe",
-    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.50.615/EnginePro_Setup_4.50.615.exe.gz",
-    "SHA256":  "A0A794C681E8E5400BF226357F713F631BBF6AE8FC413DC9955F291405C5FB24",
-    "Data":  "2026-12-12 23:24",
-    "Notas":  "COLMEIA: proposta genérica de dado novo vira resumo semanal no relatório do TI; previsões: a tendência da memória deixa de virar previsão conferida (errava 8 de 8)",
-    "Assinatura":  "BUlHWfWKcFOCbE1bZwIdG8CNvR9eqMLllJJ+3Gp7NzSSMvt9JWJ6YXz8HSZC3muuU1AZzvTpP8A/G4NLJtzc0Xmdg6MhT2ROncP5yN6dPczA/AUTFQ9pbFMDi8n/ucthGT0eXffgECAxYdWowWzCUofd5WAW56EMjuLKTmkf4j7iTlCyPKbVkpRCVvlzh3lKtIX7msRr+eWmg1PPQtJlqw8b9QKYPw2TpPZlXEVlouxw/hGKUjcIdPD5nwwvqtNt2/5tmhjXX6UnJFCwIAmyM7mgZlKG6eXT2umhn/XkmGV4Lw9K5nk6ozNAClr+hL0pIDbarNGr3L56zrxovIH6YTQYUhghimcb3gCXV/E1p+fF9Piph7Utb+VQXHZLYVrt2aMMMs50Di68jWqjF983+EAACulmVBceYKW3mUASflfZADySaHKxmAWslE1yToSGOA1nJi1O1JVfJXfVgQCjZWQyyiT/8ckjcmuj6kYha9YSdNHmKzuJEUmTVarERWyl",
+    "Versao":  "4.52.0",
+    "Instalador":  "EnginePro_Setup_4.52.0.exe",
+    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.52.0/EnginePro_Setup_4.52.0.exe",
+    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.52.0/EnginePro_Setup_4.52.0.exe.gz",
+    "SHA256":  "00B54B292BEE3DA9BABF450CA3FB4F6B7D7D61D38133DFDD65245F187D0C1A04",
+    "Data":  "2026-12-15 02:54",
+    "Notas":  "Caçador: o CIRCL entra no lugar do VirusTotal, sem chave e sem custo, e diz se o arquivo suspeito é conhecido e legítimo ou conhecido como malicioso.;Indicador de qualidade: o alarme de piora compara só as regras de previsão em uso e o relatório mostra o placar de cada regra.;Site: as notas de cada versão não são mais trocadas pelo texto genérico.",
+    "Assinatura":  "mIYMzR6CTJCwhY6lLQGZVZ6LWoX3pSd9grn8xixbtT8H5Ez/nYppZGV+ZMIMR7/YSPIJ/I/fAj7qaJtaw/rCLB11LtQXbRQKaFDavSDds8bWIdoAt/W+z074n9aOY1tKQBlXg3byJSBjokgkDPdERl1Rp985avynevjEuznV5tOBcjoM4thBZ8m+IPfa4K6LoFD8bDGz1lx93801OSVbJBxRkpguEnjaV3wuG/WSsSe3DICfU8DqVJAO0NRouRyM2do8CeCU+zBUr7U2NDXVIWyeHPWAaxGGSk15PG5XDSCkHyYR3QBujTxQdA3BW41ZIe5heECN0xEgjlTorVfIH9ZXKvxmgK5ru7I5LwjV5rLtqXrxS25DfSZPtqh/lYPY1vWw7evOxMRPMXQ7rZK7PNXmK7PgNKLYnrHujqFbnfgGyEstmAuixpKE/mfrglqQK1HuO85M0SfYNbBgHghNcEMmzzlYp/Ir/NMZqlPCBB3ZsHivcm1bAU08gxpuiRsf",
     "Canal":  "estavel",
-    "Emissao":  "2026-12-13T03:08:46Z",
-    "Assinatura2":  "fhJXY+wu3bvwu8jKNllOasWSFm/H7glLTIyeOGc+pU6KoTGnrTIQmYBbevw82m/vB3oeKtwDHB5JJiGIl9HVyyWHaHkFw6JW4hAkOJtuvTZMZz312z7GUuRbTyiCM5z1BM0jvPNeW70reTaVqy2RAHBAWU++i3ceOamdYQk8vIZMnHopQiOnX7kzMYBgf8P5y0UpbH2wybekhOi5LDvLgXh5qCuM2Tl4oPvJyess3Oy1WhDbSTI7D33NnIT+sipsGK/kqy7ysKmyEjxC8tbL7Mmn4oBhSZrAd6Xui02CtSIFvZb7UN3ksLx8+qimoAoh8N88rlc5rUtsvaKGltvlsAsruQSMvlWAjlWm9LyPJZWT/igCusRFd9vnL8PP0KTOe8K+3ETi+aVfn29Kfl2kcsA2lE8hicaWyUfS2tbVtTqVIaaVGpyU/0nC072aS9dx471MiNhOQG3vngRCJXQeCL43CNA4EnvPoaulFptTvNQsriiY10YsrsuH3LfuCa2Y"
+    "Emissao":  "2026-12-18T04:11:38Z",
+    "Assinatura2":  "QRA8zUMj7hnUXTtLw9wHXMsWSFjEEadpuXW24QyQLxNvBNpXyUGTgFdpSa5BxBjFMHlXOV4SIrKeF1k+MCmqFizA3q+r/oJ0w42fy0oDmDwEEpjCxh/oNlhmhG59VrqKcyUBHBpSXatbIiOOKvYkKHkbvH4xHxII7SUFZIW6aT80TyHo0622T7WNuS09bPWri2SZiGRUX3EX2OU8XKx5N9lIu6vSsFe//1Haw9JcupDU64laeVEr8xdMXkJbqJLCWEKkn0tdd3V5VnK9TL5Hs9386+a2mlEFeWHGB6KxbsNDo1gT7CkwfqMm3Bv3whEArUbC+Bbh1wbI7DP32KEcx/xvieD6w9XGlqyqO4+fZWy8/iulh2vumKNBiJ/n/rdjrTnK8kOn+/RVIFK3F4x3Sx84GuwdGwz9rZm/7VaU0vPReJbv37EGf/ho77iyIf8zPpRbUHhNCi4ncCS8IEGrCiuqb1qXEAnT6OcDDZ1IRRbMkLBXHfri7jPpcdWYs0BZ"
 }
