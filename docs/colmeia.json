@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1675,
-    "Conhecimentos":  5404,
+    "Conhecimentos":  5411,
     "Pesquisas":  57020,
-    "N48":  958,
+    "N48":  960,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-18 04:47:03",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-18 04:47:38",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Erro 0x80070003 (ERROR_PATH_NOT_FOUND) no Windows Update",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-18 04:47:03",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 159 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-18 04:47:37",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Erro 0x8004DED7 ao entrar no OneDrive corporativo",
                          "Nivel":  "info"
                      },
                      {
@@ -20,24 +20,29 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-18 04:39:00",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Tela azul 0x0000007B (INACCESSIBLE_BOOT_DEVICE) após alterar o modo SATA de RAID para AHCI",
+                         "Data":  "2026-12-18 04:47:37",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: ScanToPCActivationApp.exe 48.6.4531.0 fechando 4 a num desktop de placa Gigabyte H310M com build 26100",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 591 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 593 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-18 04:38:59",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Windows Update travado em 0% renomeando a pasta SoftwareDistribution e reiniciando os serviços wuauserv e bits",
+                         "Data":  "2026-12-18 04:47:12",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 161 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
                          "Texto":  "1.675 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "2026-12-18 04:47:07",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-18 04:36:00",
@@ -90,22 +95,22 @@
                   0,
                   0,
                   0,
-                  45,
-                  30,
-                  24,
-                  63,
-                  28,
+                  60,
+                  19,
+                  20,
+                  81,
+                  10,
                   0,
-                  52,
+                  75,
                   46,
-                  46,
+                  23,
                   99,
                   42,
                   153,
-                  104,
-                  193
+                  138,
+                  161
               ],
-    "Ultima":  "2026-12-18 04:47:03",
-    "Gerado":  "2026-12-18 04:47:05",
-    "Data":  "2026-12-18 04:47"
+    "Ultima":  "2026-12-18 04:47:12",
+    "Gerado":  "2026-12-18 04:57:04",
+    "Data":  "2026-12-18 04:57"
 }
