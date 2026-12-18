@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1675,
     "Conhecimentos":  5423,
-    "Pesquisas":  57264,
-    "N48":  1202,
+    "Pesquisas":  57270,
+    "N48":  1208,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-18 07:11:30",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0x000000E2 (MANUALLY_INITIATED_CRASH) no Windows",
+                         "Data":  "2026-12-18 07:37:00",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-18 07:08:48",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-18 07:37:00",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 19 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -20,13 +20,13 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-18 07:08:48",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 13 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-18 07:11:30",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0x000000E2 (MANUALLY_INITIATED_CRASH) no Windows",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 837 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 843 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
@@ -77,8 +77,7 @@
                   0,
                   0,
                   0,
-                  17,
-                  8,
+                  25,
                   0,
                   0,
                   0,
@@ -92,25 +91,26 @@
                   0,
                   0,
                   0,
+                  0,
+                  45,
                   30,
-                  30,
-                  28,
-                  63,
+                  24,
+                  52,
                   37,
                   2,
                   52,
-                  23,
                   46,
+                  23,
                   98,
-                  45,
-                  139,
-                  69,
-                  138,
-                  181,
-                  136,
-                  54
+                  64,
+                  121,
+                  104,
+                  185,
+                  125,
+                  109,
+                  60
               ],
-    "Ultima":  "2026-12-18 07:08:48",
-    "Gerado":  "2026-12-18 07:27:06",
-    "Data":  "2026-12-18 07:27"
+    "Ultima":  "2026-12-18 07:37:00",
+    "Gerado":  "2026-12-18 07:37:05",
+    "Data":  "2026-12-18 07:37"
 }
