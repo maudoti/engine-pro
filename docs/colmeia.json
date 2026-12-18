@@ -1,27 +1,37 @@
 {
     "Resolvidos":  1675,
-    "Conhecimentos":  5351,
-    "Pesquisas":  56283,
-    "N48":  390,
+    "Conhecimentos":  5363,
+    "Pesquisas":  56312,
+    "N48":  419,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-17 19:46:25",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 10 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-17 21:01:07",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0x000000C7 (TIMER_OR_DPC_INVALID) no Windows",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-17 18:53:15",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 38 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-17 21:00:36",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 12 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 215 pesquisas em bases técnicas",
+                         "Texto":  "Agora: a IA está pesquisando em bases técnicas de diversos países",
+                         "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "2026-12-17 21:00:30",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-17 18:52:41",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "",
+                         "Texto":  "Hoje a IA já fez 244 pesquisas em bases técnicas",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "2026-12-17 20:59:56",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 17 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -33,27 +43,22 @@
                          "Data":  "2026-12-17 17:58:34",
                          "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
                          "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-12-17 15:08:57",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu resolver: Erro de driver em um controlador USB (Unknown USB Device (Invalid Device Descriptor)) (código 43)",
-                         "Nivel":  "ok"
                      }
                  ],
     "Horas":  [
-                  30,
-                  30,
-                  10,
-                  50,
-                  30,
-                  15,
-                  1,
-                  1,
+                  40,
+                  20,
+                  20,
+                  40,
+                  45,
                   1,
                   1,
                   0,
+                  1,
+                  1,
                   2,
                   4,
+                  0,
                   0,
                   0,
                   0,
@@ -82,15 +87,15 @@
                   0,
                   0,
                   0,
-                  0,
-                  60,
-                  19,
-                  20,
-                  81,
+                  8,
+                  52,
+                  28,
+                  63,
+                  29,
                   10,
-                  0
+                  29
               ],
-    "Ultima":  "2026-12-17 19:46:25",
-    "Gerado":  "2026-12-17 20:57:04",
-    "Data":  "2026-12-17 20:57"
+    "Ultima":  "2026-12-17 21:00:36",
+    "Gerado":  "2026-12-17 21:07:04",
+    "Data":  "2026-12-17 21:07"
 }
