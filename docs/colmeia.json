@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1690,
-    "Conhecimentos":  5463,
+    "Conhecimentos":  5471,
     "Pesquisas":  57420,
     "N48":  1352,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-18 11:39:10",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 27 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-18 11:51:53",
+                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu resolver: Erro \u0027Memória insuficiente\u0027 ao abrir planilhas grandes no Excel",
+                         "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-18 11:39:01",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-18 11:39:10",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 27 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -20,8 +20,8 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-18 11:07:00",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: E-mails presos na Caixa de Saída do Outlook quando o cache OST está corrompido",
+                         "Data":  "2026-12-18 11:39:01",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
@@ -30,24 +30,14 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-18 11:06:59",
-                         "Texto":  "A IA com aprendizado em COLMEIA aprendeu resolver: Falhas de sincronização do OneDrive causadas por caminhos de arquivo com mais de 400 caracteres",
-                         "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "",
-                         "Texto":  "1.690 problemas resolvidos sozinha pela IA desde o início",
-                         "Nivel":  "ok"
-                     },
-                     {
                          "Data":  "2026-12-18 10:59:04",
                          "Texto":  "A IA com aprendizado em COLMEIA fez 54 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-18 09:08:53",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: KB5135566 falhando com 0x800f081f (às vezes em 99%) depois do KB5127936",
-                         "Nivel":  "info"
+                         "Data":  "",
+                         "Texto":  "1.690 problemas resolvidos sozinha pela IA desde o início",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-18 01:11",
@@ -83,29 +73,29 @@
                   0,
                   0,
                   0,
-                  45,
-                  30,
-                  24,
-                  63,
-                  28,
+                  60,
+                  19,
+                  20,
+                  81,
+                  10,
                   0,
-                  52,
+                  75,
                   46,
-                  46,
+                  23,
                   99,
                   42,
                   153,
-                  104,
-                  193,
-                  100,
-                  116,
-                  42,
+                  138,
+                  161,
+                  123,
+                  105,
+                  28,
                   5,
-                  32,
-                  54,
-                  53
+                  58,
+                  29,
+                  52
               ],
     "Ultima":  "2026-12-18 11:39:10",
-    "Gerado":  "2026-12-18 11:47:04",
-    "Data":  "2026-12-18 11:47"
+    "Gerado":  "2026-12-18 11:57:04",
+    "Data":  "2026-12-18 11:57"
 }
