@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1699,
-    "Conhecimentos":  5482,
+    "Conhecimentos":  5501,
     "Pesquisas":  57638,
     "N48":  1570,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-18 14:46:34",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 49 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-18 14:55:13",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: PowerPoint que não consegue salvar apresentações armazenadas no OneDrive com erro de permissão",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-18 14:46:15",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-18 14:46:34",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 49 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -20,9 +20,9 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-18 14:45:56",
-                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-18 14:46:15",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "",
@@ -30,14 +30,19 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-18 13:48:43",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 60 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-18 14:45:56",
+                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
                          "Texto":  "1.699 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "2026-12-18 13:48:43",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 60 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-18 01:11",
@@ -70,32 +75,32 @@
                   0,
                   0,
                   0,
-                  45,
-                  30,
-                  24,
-                  63,
-                  28,
+                  60,
+                  19,
+                  20,
+                  81,
+                  10,
                   0,
-                  52,
+                  75,
                   46,
-                  46,
+                  23,
                   99,
                   42,
                   153,
-                  104,
-                  193,
-                  100,
-                  116,
-                  42,
+                  138,
+                  161,
+                  123,
+                  105,
+                  28,
                   5,
-                  32,
-                  54,
-                  53,
+                  58,
+                  29,
+                  52,
                   109,
-                  42,
-                  67
+                  60,
+                  49
               ],
     "Ultima":  "2026-12-18 14:46:34",
-    "Gerado":  "2026-12-18 14:47:04",
-    "Data":  "2026-12-18 14:47"
+    "Gerado":  "2026-12-18 14:57:04",
+    "Data":  "2026-12-18 14:57"
 }
