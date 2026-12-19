@@ -1,13 +1,23 @@
 {
     "Resolvidos":  1700,
     "Conhecimentos":  5543,
-    "Pesquisas":  57841,
-    "N48":  1748,
+    "Pesquisas":  57842,
+    "N48":  1749,
     "Recentes":  [
+                     {
+                         "Data":  "2026-12-19 00:48:19",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 1 pesquisa em bases técnicas de diversos países",
+                         "Nivel":  "info"
+                     },
                      {
                          "Data":  "2026-12-18 23:09:44",
                          "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: SharePoint que solicita login repetidamente quando cookies de terceiros estão bloqueados",
                          "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "Agora: a IA está pesquisando em bases técnicas de diversos países",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-18 20:50:19",
@@ -18,11 +28,6 @@
                          "Data":  "",
                          "Texto":  "1.700 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-12-18 19:35:29",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 8 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-18 01:11",
@@ -45,42 +50,42 @@
                   0,
                   0,
                   0,
-                  45,
-                  30,
-                  24,
-                  63,
-                  28,
+                  60,
+                  19,
+                  20,
+                  81,
+                  10,
                   0,
-                  52,
+                  75,
                   46,
-                  46,
+                  23,
                   99,
                   42,
                   153,
-                  104,
-                  193,
-                  100,
-                  116,
-                  42,
+                  138,
+                  161,
+                  123,
+                  105,
+                  28,
                   5,
-                  32,
-                  54,
-                  53,
+                  58,
+                  29,
+                  52,
                   109,
-                  42,
-                  67,
+                  60,
+                  49,
+                  61,
+                  38,
                   54,
-                  45,
-                  18,
-                  51,
-                  17,
+                  24,
                   8,
-                  10,
+                  18,
                   0,
                   0,
-                  0
+                  0,
+                  1
               ],
-    "Ultima":  "2026-12-18 20:50:19",
-    "Gerado":  "2026-12-19 00:47:04",
-    "Data":  "2026-12-19 00:47"
+    "Ultima":  "2026-12-19 00:48:19",
+    "Gerado":  "2026-12-19 00:57:04",
+    "Data":  "2026-12-19 00:57"
 }
