@@ -1,28 +1,33 @@
 {
-    "Resolvidos":  1700,
-    "Conhecimentos":  5543,
-    "Pesquisas":  57842,
-    "N48":  1749,
+    "Resolvidos":  1701,
+    "Conhecimentos":  5548,
+    "Pesquisas":  57843,
+    "N48":  1750,
     "Recentes":  [
+                     {
+                         "Data":  "2026-12-19 01:51:56",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Erro 0x8004011D (MAPI_E_FAILONEPROVIDER) no Outlook clássico",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "2026-12-19 01:48:38",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 1 pesquisa em bases técnicas de diversos países",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "Agora: a IA está pesquisando em bases técnicas de diversos países",
+                         "Nivel":  "ok"
+                     },
                      {
                          "Data":  "2026-12-19 00:48:19",
                          "Texto":  "A IA com aprendizado em COLMEIA fez 1 pesquisa em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-18 23:09:44",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: SharePoint que solicita login repetidamente quando cookies de terceiros estão bloqueados",
-                         "Nivel":  "info"
-                     },
-                     {
                          "Data":  "",
-                         "Texto":  "1.700 problemas resolvidos sozinha pela IA desde o início",
+                         "Texto":  "1.701 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-12-18 20:50:19",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 18 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-18 01:11",
@@ -44,43 +49,43 @@
                   0,
                   0,
                   0,
-                  45,
-                  30,
-                  24,
-                  63,
-                  28,
+                  60,
+                  19,
+                  20,
+                  81,
+                  10,
                   0,
-                  52,
+                  75,
                   46,
-                  46,
+                  23,
                   99,
                   42,
                   153,
-                  104,
-                  193,
-                  100,
-                  116,
-                  42,
+                  138,
+                  161,
+                  123,
+                  105,
+                  28,
                   5,
-                  32,
-                  54,
-                  53,
-                  109,
-                  42,
-                  67,
-                  54,
-                  45,
-                  18,
+                  58,
+                  30,
                   51,
-                  17,
+                  109,
+                  60,
+                  49,
+                  61,
+                  38,
+                  54,
+                  24,
                   8,
-                  10,
+                  18,
                   0,
                   0,
                   0,
+                  1,
                   1
               ],
-    "Ultima":  "2026-12-19 00:48:19",
-    "Gerado":  "2026-12-19 01:47:04",
-    "Data":  "2026-12-19 01:47"
+    "Ultima":  "2026-12-19 01:48:38",
+    "Gerado":  "2026-12-19 01:57:05",
+    "Data":  "2026-12-19 01:57"
 }
