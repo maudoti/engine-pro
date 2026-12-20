@@ -1,9 +1,29 @@
 {
     "Resolvidos":  1716,
-    "Conhecimentos":  5572,
+    "Conhecimentos":  5581,
     "Pesquisas":  57959,
     "N48":  1391,
     "Recentes":  [
+                     {
+                         "Data":  "2026-12-20 01:54:05",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: DeviceAssociationService 3502 \"falha na desassociação do dispositivo\" em 4 estações dos builds 26200 e 26300",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "2026-12-20 01:54:04",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Service Control Manager 7011 \"tempo limite esgotado ao aguardar a resposta de uma transação\" no WinDefend",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "1.716 problemas resolvidos sozinha pela IA desde o início",
+                         "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "2026-12-20 01:54:03",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Falha de descoberta no desligamento e laço de desemparelhamento",
+                         "Nivel":  "info"
+                     },
                      {
                          "Data":  "2026-12-19 23:52:00",
                          "Texto":  "A IA com aprendizado em COLMEIA fez 17 pesquisas em bases técnicas de diversos países",
@@ -15,11 +35,6 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "",
-                         "Texto":  "1.716 problemas resolvidos sozinha pela IA desde o início",
-                         "Nivel":  "ok"
-                     },
-                     {
                          "Data":  "2026-12-19 23:51:46",
                          "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
@@ -28,44 +43,34 @@
                          "Data":  "2026-12-19 22:53:58",
                          "Texto":  "A IA com aprendizado em COLMEIA fez 15 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-12-19 15:09:39",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Código de erro 0x0000012B (FAULTY_HARDWARE_CORRUPTED_PAGE) no Windows",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-12-19 11:05:03",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Erro \"Você não tem permissão para entrar\" em reunião de canal do Teams",
-                         "Nivel":  "info"
                      }
                  ],
     "Horas":  [
                   153,
+                  138,
+                  161,
+                  124,
                   104,
-                  193,
-                  100,
-                  116,
-                  42,
+                  28,
                   5,
-                  32,
-                  54,
-                  53,
-                  109,
-                  42,
-                  67,
-                  54,
-                  45,
-                  18,
+                  58,
+                  30,
                   51,
-                  17,
+                  109,
+                  60,
+                  49,
+                  61,
+                  38,
+                  54,
+                  24,
                   8,
-                  10,
+                  18,
                   0,
                   0,
                   0,
                   1,
                   1,
+                  0,
                   0,
                   5,
                   0,
@@ -77,20 +82,20 @@
                   0,
                   0,
                   4,
-                  4,
-                  16,
+                  9,
+                  11,
                   0,
                   4,
                   10,
                   9,
-                  16,
-                  16,
+                  22,
                   10,
-                  10,
-                  12,
+                  15,
+                  17,
+                  0,
                   0
               ],
     "Ultima":  "2026-12-19 23:52:00",
-    "Gerado":  "2026-12-20 01:47:05",
-    "Data":  "2026-12-20 01:47"
+    "Gerado":  "2026-12-20 01:57:07",
+    "Data":  "2026-12-20 01:57"
 }
