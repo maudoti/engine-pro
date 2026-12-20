@@ -26,18 +26,13 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 118 pesquisas em bases técnicas",
-                         "Nivel":  "info"
+                         "Texto":  "1.716 problemas resolvidos sozinha pela IA desde o início",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-19 22:53:58",
                          "Texto":  "A IA com aprendizado em COLMEIA fez 15 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "",
-                         "Texto":  "1.716 problemas resolvidos sozinha pela IA desde o início",
-                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-19 15:09:39",
@@ -56,18 +51,18 @@
                      }
                  ],
     "Horas":  [
-                  99,
-                  42,
-                  153,
+                  120,
+                  85,
+                  89,
                   138,
-                  161,
-                  123,
+                  188,
+                  109,
                   105,
-                  28,
-                  5,
+                  16,
+                  4,
                   58,
-                  30,
-                  51,
+                  54,
+                  27,
                   109,
                   60,
                   49,
@@ -93,19 +88,19 @@
                   0,
                   0,
                   0,
-                  4,
-                  9,
-                  11,
+                  8,
+                  16,
                   0,
-                  4,
+                  0,
                   10,
+                  8,
                   9,
-                  22,
+                  18,
                   10,
                   15,
                   17
               ],
     "Ultima":  "2026-12-19 23:52:00",
-    "Gerado":  "2026-12-19 23:57:05",
-    "Data":  "2026-12-19 23:57"
+    "Gerado":  "2026-12-20 00:07:04",
+    "Data":  "2026-12-20 00:07"
 }
