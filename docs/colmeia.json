@@ -1,13 +1,23 @@
 {
     "Resolvidos":  1716,
     "Conhecimentos":  5569,
-    "Pesquisas":  57942,
-    "N48":  1538,
+    "Pesquisas":  57947,
+    "N48":  1543,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-19 22:53:58",
+                         "Data":  "2026-12-19 23:18:19",
                          "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "2026-12-19 23:18:19",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 5 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "Agora: a IA está pesquisando em bases técnicas de diversos países",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-19 22:53:58",
@@ -16,22 +26,17 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 101 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 106 pesquisas em bases técnicas",
                          "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-12-19 21:39:24",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 10 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "",
-                         "Texto":  "1.716 problemas resolvidos sozinha pela IA desde o início",
-                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-19 20:47:03",
                          "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
+                         "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "1.716 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
                      },
                      {
@@ -51,36 +56,36 @@
                      }
                  ],
     "Horas":  [
-                  23,
-                  120,
-                  102,
-                  101,
-                  109,
-                  215,
-                  109,
-                  81,
+                  98,
+                  45,
+                  139,
+                  69,
+                  138,
+                  181,
+                  136,
+                  54,
                   17,
-                  23,
-                  35,
+                  32,
+                  26,
                   54,
                   106,
                   60,
-                  30,
-                  49,
-                  76,
-                  41,
-                  39,
-                  21,
-                  15,
-                  11,
+                  60,
+                  62,
+                  38,
+                  36,
+                  51,
+                  9,
+                  16,
+                  10,
                   0,
                   0,
                   0,
                   1,
                   1,
                   0,
-                  0,
-                  5,
+                  1,
+                  4,
                   0,
                   0,
                   0,
@@ -95,12 +100,12 @@
                   0,
                   10,
                   8,
-                  9,
-                  23,
+                  13,
+                  19,
                   10,
-                  10
+                  15
               ],
-    "Ultima":  "2026-12-19 22:53:58",
-    "Gerado":  "2026-12-19 23:17:04",
-    "Data":  "2026-12-19 23:17"
+    "Ultima":  "2026-12-19 23:18:19",
+    "Gerado":  "2026-12-19 23:27:04",
+    "Data":  "2026-12-19 23:27"
 }
