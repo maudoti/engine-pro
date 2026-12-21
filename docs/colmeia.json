@@ -1,16 +1,16 @@
 {
     "Resolvidos":  1729,
     "Conhecimentos":  5604,
-    "Pesquisas":  58041,
-    "N48":  198,
+    "Pesquisas":  58044,
+    "N48":  201,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-21 02:58:34",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 11 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-21 03:08:50",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 3 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-21 02:58:22",
+                         "Data":  "2026-12-21 03:08:43",
                          "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
@@ -20,18 +20,18 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-21 01:53:32",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Tela azul 0x1E KMODE_EXCEPTION_NOT_HANDLED com exceção 0xC0000005",
+                         "Data":  "2026-12-21 02:58:34",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 11 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 22 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 25 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-21 01:41:57",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 3 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-21 01:53:32",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Tela azul 0x1E KMODE_EXCEPTION_NOT_HANDLED com exceção 0xC0000005",
                          "Nivel":  "info"
                      },
                      {
@@ -58,21 +58,21 @@
                   10,
                   8,
                   9,
-                  18,
+                  23,
                   10,
-                  15,
+                  10,
                   17,
                   0,
-                  4,
-                  11,
+                  7,
+                  8,
                   8,
                   6,
                   0,
                   0,
                   0,
-                  1,
+                  2,
                   3,
-                  3,
+                  2,
                   6,
                   0,
                   0,
@@ -81,16 +81,16 @@
                   0,
                   3,
                   2,
+                  3,
                   2,
-                  2,
+                  3,
                   4,
-                  3,
-                  3,
-                  7,
-                  5,
-                  9
+                  2,
+                  8,
+                  4,
+                  12
               ],
-    "Ultima":  "2026-12-21 02:58:34",
-    "Gerado":  "2026-12-21 03:07:04",
-    "Data":  "2026-12-21 03:07"
+    "Ultima":  "2026-12-21 03:08:50",
+    "Gerado":  "2026-12-21 03:17:05",
+    "Data":  "2026-12-21 03:17"
 }
