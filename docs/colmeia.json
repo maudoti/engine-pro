@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1729,
     "Conhecimentos":  5604,
-    "Pesquisas":  58030,
-    "N48":  187,
+    "Pesquisas":  58032,
+    "N48":  189,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-21 01:53:32",
-                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Tela azul 0x1E KMODE_EXCEPTION_NOT_HANDLED com exceção 0xC0000005",
+                         "Data":  "2026-12-21 02:03:06",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 2 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-21 01:41:57",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 3 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-21 02:03:00",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
@@ -20,13 +20,18 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-21 00:52:22",
-                         "Texto":  "A IA com aprendizado em COLMEIA fez 8 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-21 01:53:32",
+                         "Texto":  "A IA com aprendizado em COLMEIA estudou como resolver: Tela azul 0x1E KMODE_EXCEPTION_NOT_HANDLED com exceção 0xC0000005",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 11 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 13 pesquisas em bases técnicas",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "2026-12-21 01:41:57",
+                         "Texto":  "A IA com aprendizado em COLMEIA fez 3 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -47,45 +52,45 @@
                   0,
                   0,
                   0,
-                  4,
-                  10,
-                  10,
+                  8,
+                  16,
                   0,
-                  4,
+                  0,
                   10,
+                  8,
                   9,
-                  22,
+                  18,
                   10,
                   15,
                   17,
                   0,
-                  0,
-                  13,
-                  8,
-                  8,
-                  0,
-                  0,
-                  0,
-                  0,
                   4,
-                  2,
-                  3,
-                  4,
+                  11,
+                  8,
+                  6,
                   0,
                   0,
                   0,
-                  0,
-                  3,
                   1,
                   3,
-                  2,
                   3,
-                  4,
+                  6,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  3,
                   2,
-                  8,
-                  3
+                  2,
+                  2,
+                  4,
+                  3,
+                  3,
+                  7,
+                  5
               ],
-    "Ultima":  "2026-12-21 01:41:57",
-    "Gerado":  "2026-12-21 01:57:08",
-    "Data":  "2026-12-21 01:57"
+    "Ultima":  "2026-12-21 02:03:06",
+    "Gerado":  "2026-12-21 02:07:06",
+    "Data":  "2026-12-21 02:07"
 }
