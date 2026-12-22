@@ -134,7 +134,7 @@
       <div class="ato ato2">
         <div class="frase"><span>Aprende em um.</span> <em>Vale para todos.</em></div>
         <div class="traco"></div>
-        <div class="contador" id="contador"><span class="junto">Aprendizado em <strong>COLMEIA</strong></span>, sempre aumentando</div>
+        <div class="contador" id="contador">Aprendizados na base de dados em <span class="junto"><strong>NUVEM</strong> e sempre aumentando</span></div>
       </div>
     </div>
     <div class="vivo" id="vivo" aria-live="polite">
@@ -159,7 +159,7 @@
 
     <h3>O que ele faz</h3>
     <div class="cartao destaque-ia">
-      <div class="ia-cab"><div class="ic">ϟ</div><div><b>IA embutida com Aprendizado em COLMEIA</b><span>Cada computador ensina e aprende com todos os outros, e a inteligência cresce para a empresa inteira.</span></div></div>
+      <div class="ia-cab"><div class="ic">ϟ</div><div><b>IA embutida com base de dados em NUVEM</b><span>Cada computador ensina e aprende com todos os outros, e a inteligência cresce para a empresa inteira.</span></div></div>
       <div class="ia-itens">
         <div><b>Entende o problema</b><span>Cruza eventos do Windows, telas azuis, travamentos, sensores e o que mudou no computador para achar a causa, não só o sintoma.</span></div>
         <div><b>Cria soluções</b><span>Aplica sozinha os reparos seguros e reversíveis do catálogo, com selo verde e alta confiança, e confere o resultado. A COLMEIA pesquisa, cria e aprimora novas soluções o tempo todo.</span></div>
@@ -266,9 +266,9 @@
       var n = conh; if (!n) return;
       // o número não é fixo: "já reunidos até aqui ... e sempre aumentando"
       var rotulo = 'aprendizados já reunidos até aqui';
-      var rotulo2 = 'no Aprendizado em';
+      var rotulo2 = 'na base de dados em';   // (TI, 21/12/2026) no lugar de "no Aprendizado em COLMEIA"
       var el = document.getElementById('contador');
-      el.innerHTML = '<b>0</b> ' + rotulo + '<br>' + rotulo2 + ' <span class="junto"><strong>COLMEIA</strong> e sempre aumentando</span>';
+      el.innerHTML = '<b>0</b> ' + rotulo + '<br>' + rotulo2 + ' <span class="junto"><strong>NUVEM</strong> e sempre aumentando</span>';
       var b = el.querySelector('b'), fmt = new Intl.NumberFormat('pt-BR'), ini = null, atraso = Math.max(0, 5700 - (performance.now() - t0));
       setTimeout(function () {
         function passo(agora) { if (!ini) ini = agora; var p = Math.min(1, (agora - ini) / 1100); b.textContent = fmt.format(Math.round(n * (1 - Math.pow(1 - p, 3)))); if (p < 1) requestAnimationFrame(passo); }
@@ -308,7 +308,7 @@
         var h = Math.round(m / 60); return h < 24 ? 'há ' + h + ' h' : 'há ' + Math.round(h / 24) + ' dia(s)';
       }
       var frases = (c.Recentes || []).filter(function (x) { return x && x.Texto; });
-      if (!frases.length) frases = [{ Data: '', Texto: 'A IA com aprendizado em COLMEIA está sempre aprendendo' }];
+      if (!frases.length) frases = [{ Data: '', Texto: 'A IA está sempre aprendendo' }];
       var alvo = document.getElementById('vAgora'), ponto = caixa.querySelector('.agora i'), i = 0;
       function mostra() {
         var f = frases[i % frases.length];
