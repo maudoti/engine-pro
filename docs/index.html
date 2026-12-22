@@ -139,7 +139,7 @@
     </div>
     <div class="vivo" id="vivo" aria-live="polite">
       <div class="nums">
-        <div class="num marca"><b id="vConh">0</b><span>aprendizados na base da COLMEIA</span></div>
+        <div class="num marca"><b id="vConh">0</b><span>aprendizados na base de dados em NUVEM</span></div>
         <div class="num"><b id="vN48">0</b><span>pesquisas nas últimas 48 horas</span></div>
         <div class="num"><b id="vTotal">0</b><span>pesquisas desde o início</span></div>
       </div>
@@ -266,7 +266,7 @@
       var n = conh; if (!n) return;
       // o número não é fixo: "já reunidos até aqui ... e sempre aumentando"
       var rotulo = 'aprendizados já reunidos até aqui';
-      var rotulo2 = 'na base de dados em';   // (TI, 21/12/2026) no lugar de "no Aprendizado em COLMEIA"
+      var rotulo2 = 'na base de dados em';
       var el = document.getElementById('contador');
       el.innerHTML = '<b>0</b> ' + rotulo + '<br>' + rotulo2 + ' <span class="junto"><strong>NUVEM</strong> e sempre aumentando</span>';
       var b = el.querySelector('b'), fmt = new Intl.NumberFormat('pt-BR'), ini = null, atraso = Math.max(0, 5700 - (performance.now() - t0));
