@@ -1,13 +1,13 @@
 {
-    "Versao":  "4.52.2",
-    "Instalador":  "EnginePro_Setup_4.52.2.exe",
-    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.52.2/EnginePro_Setup_4.52.2.exe",
-    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.52.2/EnginePro_Setup_4.52.2.exe.gz",
-    "SHA256":  "0305635FC135F258ED115BF9D94CB3791775B06C086C3DD6F69C3CDE4C848A2A",
-    "Data":  "2026-12-18 16:52",
-    "Notas":  "Tela inicial: o cartão, o selo do Início e o título contam os alertas pela mesma lista, sem números diferentes.;Driver com erro: a pílula diz qual é o aparelho e o código, e o clique roda o próximo reparo seguro e confere o resultado.;Código 28 (driver não instalado): o reparo indicado passa a ser procurar o driver no Windows Update.",
-    "Assinatura":  "bKA8CN7J0yG2KEdE1nP+oQuNRUj56xzYLNMizUMSDWikDTu5Qx6v69ziiPIZ+b/tuOjpK8nSGZUaz4G69xTidNT7AD9I8LSfo+HcyKG8BqEbEJQPD0gXTQzPEifsWjcj1iMxWJlQBxDnwcSTHlvz/sfRsA37gJ6B9+GqMEU7NZHzsLhxYm2h6Hu9F8cUACmF9ziOVvoxQVOtS/lq1lg9gqC0BmhnF9VBGjgxgpGuf+5fJCj9s9jibJwALGlUc86bh2LAmSrR19il+UCf2yA3Vr8VJKuZ3q6z36xgHOfQoNRSJysXjIf9d9tbeNtsIb5Db1ggWXzVL0qWgEDq2ivOvEWScvWBdALNLvRqRTdKXbihL19VdXg65ry0nOmy6hDBxqMXR1/lDSMDGQ1fNHPMiKARDPJ31fpbRAUcZ+71YTPrVYhXSF42Ebu5+4sQzjL/hw4h7PsBekScGIT4wKU2KpAENqJ7pqVrtj140KGkVfRmMD5SxZmyzTM8Zmz22cBf",
+    "Versao":  "4.52.3",
+    "Instalador":  "EnginePro_Setup_4.52.3.exe",
+    "Url":  "https://github.com/maudoti/engine-pro/releases/download/v4.52.3/EnginePro_Setup_4.52.3.exe",
+    "UrlGz":  "https://github.com/maudoti/engine-pro/releases/download/v4.52.3/EnginePro_Setup_4.52.3.exe.gz",
+    "SHA256":  "D20B4D389B632D44F9B9A479A175FDAA96B11399FD0CD294D062B67C7985EA1D",
+    "Data":  "2026-12-21 23:53",
+    "Notas":  "Abertura: o feed não mostra mais notícia de dias atrás, e as informações novas chegam logo depois de abrir.;Ponto de atenção no Início: o selo do cartão e o robozinho ficam em laranja, sem o verde ao lado.;Varredura da IA: a análise do computador termina bem mais rápido e tem tempo máximo.",
+    "Assinatura":  "RaenxXhPkopOuzP/2iHGd4vrMN9ixsqkpEBq667D9D81FL6psFtVyRy5PQAxand2BABtCVweoukOz04fDrMs0TBfenSFlKmQhPYR7Z+4z2kxqmxzh1dEi9gmF0NZ1dE+F+TW0AfhYzFVMChOrI54aKsR1Q2s7P/5UhgtG99QzpIa2glTiZyMdoFOZN3WNiovzqF8cLfYVic9A6qALxI9OvzaY94ams0W8HQSdR1tIAQCHcXEDmnO1U6+YB2fVK1OjrcrwgoPA3BPQBaG+ZvVTiMCwTB7M3P990wd5al8sQ33J/++UWcaoO70K5kbbrqDDTtJL+bM6xUIBOVyOv65MhoIMy6+BPP1Q0i4ZcqLRBN8zBgfukVSRxE3rxBHvpYXGgDFkezGa9kMluYR9CDbmboardPw66SQpJmzow3owRwhNAznOK4C2PzqkxgDtOYlCqA4c8nAOitTgIuWZHZFbHSwFxPl+UaFLKs+83ZsW8Ij02IgOfVCY8L9psZb/axU",
     "Canal":  "teste",
-    "Emissao":  "2026-12-18T19:52:44Z",
-    "Assinatura2":  "NoG8x1FQOrx12v2Q19pof5Fmhk0YJ78ATuUk3oXEBHUl9pFNVaj5hf4WTk6s6Ogao6HsU4v3lYH1/Kw0r2klkq8FX2oE5Ze2q8Opotg3SyK2ZGLOqw9l5/J5XGLvKII6bzF51/zS3Gl9DBRF9M/WgQ2rRDA5WAvLvSSV0EqgieGXY5UzSg0vD8utsSOJjzYiT87TQd5pzK97UDj9bQ02IAQCPrdphhs6OEBhG7m5QDne459Sj6vaRf0LQl1IE0bh4XsIMHGCGHHwc+jfIyrOPu3mC77wJjxmyKVJuRXamDYpuLLoqGuf/BqgrC6eQHpq9pkySjx/o6s75E1C4tDtWJqIhLUAZQ0OPep/B1NcYcusOrog1+lMMhv9Ay5gcZzFQ674L844XhWsUart9cgBNqtvCthX97f603+zdlQ8ez3HhMUN8ENvHX1OoQncTxVxzkHOQfU7hU5u7X+Ax+N2EaYM3L1VpJI0SronqKXV2D3xDGx6emIS5/g97PCzP4D+"
+    "Emissao":  "2026-12-22T02:53:42Z",
+    "Assinatura2":  "bjJR53/tAILjO7geWEcrJUx/L7JbHh67qtteSkMhCVzBLFtLdJrqYoaBCk//fA392dqVRIgmWLuzy3gTPdUE6xFOJ2BSoSH5wrlK7wxsyUtFKLtni3zA/+u9kjP4E/Ny/eRd+xDj8osf+Lh6sXcalx++g6no6IHpn1m6a+laKLdecNxILw12lsm/B9v6E0JldM+GomgQ63uCT0VAeWwKbWNiYPtHhkIvcy04MOrwLPl/e3YRvjgC9xqKARgv9n9iQrMO/dyDQ/Pqhz86cHN0icfnZsAWo+BJw5QztwNCwdv8olxUHx9PfT5geSwHLjwd5mqxTq5+TQVD1+H2Mp02BhgI2PBOOf351XCZJlhRWcaGbux7X8M/dAhVmbWemSjWloKDQBi4YGU8aIUOrIzBp8f86T1OciAGS5iFp5KAfMxIvvoIx6bqQaJtM89Y1mfNbz2xbFP2BQgvuyXfWbSIO+RyPcSg9i1DlUWAojzps9TVMjapImIPa1xHC0uaqwVr"
 }
