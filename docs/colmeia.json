@@ -1,51 +1,56 @@
 {
     "Resolvidos":  1735,
     "Conhecimentos":  5662,
-    "Pesquisas":  58421,
-    "N48":  370,
+    "Pesquisas":  58425,
+    "N48":  371,
     "Recentes":  [
+                     {
+                         "Data":  "2026-12-23 04:15:54",
+                         "Texto":  "A IA fez 4 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "2026-12-23 04:15:43",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "Agora: a IA está pesquisando em bases técnicas de diversos países",
+                         "Nivel":  "ok"
+                     },
                      {
                          "Data":  "2026-12-23 03:42:10",
                          "Texto":  "A IA fez 20 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-23 03:42:02",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
-                         "Nivel":  "info"
-                     },
-                     {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 85 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 89 pesquisas em bases técnicas",
                          "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-12-23 02:38:19",
-                         "Texto":  "A IA fez 20 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "",
-                         "Texto":  "1.735 problemas resolvidos sozinha pela IA desde o início",
-                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-22 00:12:22",
                          "Texto":  "Um novo computador entrou na COLMEIA e já aprende com todos",
                          "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "1.735 problemas resolvidos sozinha pela IA desde o início",
+                         "Nivel":  "ok"
                      }
                  ],
     "Horas":  [
-                  10,
+                  7,
+                  13,
+                  4,
+                  2,
+                  4,
+                  7,
+                  4,
+                  8,
                   12,
-                  5,
-                  1,
-                  5,
-                  5,
-                  6,
-                  8,
-                  8,
-                  11,
+                  7,
                   4,
                   1,
                   1,
@@ -54,21 +59,21 @@
                   0,
                   0,
                   0,
-                  0,
-                  5,
+                  4,
+                  1,
                   0,
                   50,
-                  18,
-                  3,
+                  19,
+                  2,
                   7,
-                  3,
-                  8,
+                  4,
+                  7,
                   0,
-                  5,
-                  41,
-                  8,
+                  42,
+                  12,
                   0,
                   3,
+                  0,
                   0,
                   9,
                   0,
@@ -80,12 +85,12 @@
                   3,
                   4,
                   5,
-                  18,
                   22,
-                  25,
-                  15
+                  28,
+                  20,
+                  14
               ],
-    "Ultima":  "2026-12-23 03:42:10",
-    "Gerado":  "2026-12-23 04:07:08",
-    "Data":  "2026-12-23 04:07"
+    "Ultima":  "2026-12-23 04:15:54",
+    "Gerado":  "2026-12-23 04:17:05",
+    "Data":  "2026-12-23 04:17"
 }
