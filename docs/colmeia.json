@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1735,
-    "Conhecimentos":  5683,
+    "Conhecimentos":  5689,
     "Pesquisas":  58461,
-    "N48":  281,
+    "N48":  278,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-24 01:56:41",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-24 01:57:11",
+                         "Texto":  "A IA estudou como resolver: Tarefa agendada que abre um arquivo .vbs para de funcionar quando o VBScript vem desligado",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-24 01:56:41",
-                         "Texto":  "A IA fez 1 pesquisa em bases técnicas de diversos países",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
@@ -20,7 +20,7 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-23 23:50:06",
+                         "Data":  "2026-12-24 01:56:41",
                          "Texto":  "A IA fez 1 pesquisa em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
@@ -30,17 +30,17 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-23 08:50:49",
-                         "Texto":  "A IA estudou como resolver: Falha CVE-2026-135466 corrigida na 27.3.0.7 (ADSK-SA-2026-0028)",
+                         "Data":  "2026-12-23 23:50:06",
+                         "Texto":  "A IA fez 1 pesquisa em bases técnicas de diversos países",
                          "Nivel":  "info"
                      }
                  ],
     "Horas":  [
-                  16,
-                  8,
+                  18,
+                  3,
                   7,
-                  0,
-                  11,
+                  3,
+                  8,
                   0,
                   5,
                   41,
@@ -51,17 +51,17 @@
                   9,
                   0,
                   12,
-                  0,
-                  5,
-                  5,
-                  12,
-                  9,
                   5,
                   0,
-                  23,
+                  5,
+                  19,
+                  3,
+                  4,
+                  5,
+                  18,
                   22,
-                  20,
-                  20,
+                  25,
+                  15,
                   17,
                   5,
                   0,
@@ -72,8 +72,8 @@
                   5,
                   0,
                   0,
-                  0,
                   6,
+                  0,
                   0,
                   0,
                   0,
@@ -86,6 +86,6 @@
                   1
               ],
     "Ultima":  "2026-12-24 01:56:41",
-    "Gerado":  "2026-12-24 01:57:04",
-    "Data":  "2026-12-24 01:57"
+    "Gerado":  "2026-12-24 02:07:04",
+    "Data":  "2026-12-24 02:07"
 }
