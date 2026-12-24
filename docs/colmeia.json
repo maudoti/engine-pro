@@ -16,39 +16,29 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Agora: a IA está pesquisando em bases técnicas de diversos países",
+                         "Texto":  "1.735 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-23 08:50:49",
                          "Texto":  "A IA estudou como resolver: Falha CVE-2026-135466 corrigida na 27.3.0.7 (ADSK-SA-2026-0028)",
                          "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "",
-                         "Texto":  "1.735 problemas resolvidos sozinha pela IA desde o início",
-                         "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-12-22 00:12:22",
-                         "Texto":  "Um novo computador entrou na COLMEIA e já aprende com todos",
-                         "Nivel":  "ok"
                      }
                  ],
     "Horas":  [
                   0,
                   50,
-                  18,
-                  3,
+                  19,
+                  2,
                   7,
-                  3,
-                  8,
+                  4,
+                  7,
                   0,
-                  5,
-                  41,
-                  8,
+                  42,
+                  12,
                   0,
                   3,
+                  0,
                   0,
                   9,
                   0,
@@ -60,12 +50,12 @@
                   3,
                   4,
                   5,
-                  18,
                   22,
-                  25,
-                  15,
-                  17,
-                  5,
+                  28,
+                  20,
+                  14,
+                  16,
+                  2,
                   0,
                   0,
                   0,
@@ -86,6 +76,6 @@
                   1
               ],
     "Ultima":  "2026-12-23 23:50:06",
-    "Gerado":  "2026-12-24 00:07:03",
-    "Data":  "2026-12-24 00:07"
+    "Gerado":  "2026-12-24 00:17:04",
+    "Data":  "2026-12-24 00:17"
 }
