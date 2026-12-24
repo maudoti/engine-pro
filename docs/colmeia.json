@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1735,
-    "Conhecimentos":  5689,
-    "Pesquisas":  58499,
-    "N48":  289,
+    "Conhecimentos":  5702,
+    "Pesquisas":  58528,
+    "N48":  318,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-24 04:09:26",
-                         "Texto":  "A IA fez 38 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-24 04:33:03",
+                         "Texto":  "A IA fez 67 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-24 01:57:11",
-                         "Texto":  "A IA estudou como resolver: Tarefa agendada que abre um arquivo .vbs para de funcionar quando o VBScript vem desligado",
+                         "Data":  "2026-12-24 01:56:41",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
@@ -26,12 +26,7 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 39 pesquisas em bases técnicas",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-12-24 01:56:41",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Texto":  "Hoje a IA já fez 68 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
@@ -42,8 +37,8 @@
                  ],
     "Horas":  [
                   1,
-                  4,
-                  7,
+                  6,
+                  5,
                   0,
                   42,
                   12,
@@ -55,16 +50,16 @@
                   4,
                   8,
                   5,
-                  0,
+                  5,
+                  8,
                   13,
-                  11,
-                  3,
                   4,
-                  10,
-                  22,
+                  1,
+                  14,
+                  18,
                   28,
-                  20,
-                  15,
+                  22,
+                  13,
                   12,
                   0,
                   0,
@@ -88,9 +83,9 @@
                   0,
                   1,
                   0,
-                  38
+                  67
               ],
-    "Ultima":  "2026-12-24 04:09:26",
-    "Gerado":  "2026-12-24 04:27:06",
-    "Data":  "2026-12-24 04:27"
+    "Ultima":  "2026-12-24 04:33:03",
+    "Gerado":  "2026-12-24 04:37:05",
+    "Data":  "2026-12-24 04:37"
 }
