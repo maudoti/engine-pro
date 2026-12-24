@@ -1,17 +1,27 @@
 {
     "Resolvidos":  1735,
     "Conhecimentos":  5689,
-    "Pesquisas":  58461,
-    "N48":  257,
+    "Pesquisas":  58474,
+    "N48":  265,
     "Recentes":  [
+                     {
+                         "Data":  "2026-12-24 04:07:01",
+                         "Texto":  "A IA fez 8 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
+                     },
                      {
                          "Data":  "2026-12-24 01:57:11",
                          "Texto":  "A IA estudou como resolver: Tarefa agendada que abre um arquivo .vbs para de funcionar quando o VBScript vem desligado",
                          "Nivel":  "info"
                      },
                      {
+                         "Data":  "",
+                         "Texto":  "Agora: a IA está pesquisando em bases técnicas de diversos países",
+                         "Nivel":  "ok"
+                     },
+                     {
                          "Data":  "2026-12-24 01:56:41",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Texto":  "A IA fez 1 pesquisa em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -21,19 +31,14 @@
                      },
                      {
                          "Data":  "2026-12-24 01:56:41",
-                         "Texto":  "A IA fez 1 pesquisa em bases técnicas de diversos países",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-12-23 23:50:06",
-                         "Texto":  "A IA fez 1 pesquisa em bases técnicas de diversos países",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      }
                  ],
     "Horas":  [
                   7,
-                  0,
-                  11,
+                  3,
+                  8,
                   0,
                   5,
                   41,
@@ -44,17 +49,17 @@
                   9,
                   0,
                   12,
-                  0,
-                  5,
-                  5,
-                  12,
-                  9,
                   5,
                   0,
-                  23,
+                  5,
+                  19,
+                  3,
+                  4,
+                  5,
+                  18,
                   22,
-                  20,
-                  20,
+                  25,
+                  15,
                   17,
                   5,
                   0,
@@ -65,8 +70,8 @@
                   5,
                   0,
                   0,
-                  0,
                   6,
+                  0,
                   0,
                   0,
                   0,
@@ -78,9 +83,9 @@
                   0,
                   1,
                   0,
-                  0
+                  8
               ],
-    "Ultima":  "2026-12-24 01:56:41",
-    "Gerado":  "2026-12-24 03:57:06",
-    "Data":  "2026-12-24 03:57"
+    "Ultima":  "2026-12-24 04:07:01",
+    "Gerado":  "2026-12-24 04:07:06",
+    "Data":  "2026-12-24 04:07"
 }
