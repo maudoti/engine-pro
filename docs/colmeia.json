@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1735,
     "Conhecimentos":  5713,
-    "Pesquisas":  58688,
-    "N48":  342,
+    "Pesquisas":  58693,
+    "N48":  343,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-25 00:21:37",
-                         "Texto":  "A IA fez 5 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-25 00:35:15",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-25 00:21:23",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-25 00:35:15",
+                         "Texto":  "A IA fez 10 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -26,20 +26,25 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "1.735 problemas resolvidos sozinha pela IA desde o início",
-                         "Nivel":  "ok"
+                         "Texto":  "Hoje a IA já fez 10 pesquisas em bases técnicas",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-24 14:06:36",
                          "Texto":  "A IA estudou como resolver: Aviso DSA-2026-336 com 73 falhas, no Dell SupportAssist",
                          "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "1.735 problemas resolvidos sozinha pela IA desde o início",
+                         "Nivel":  "ok"
                      }
                  ],
     "Horas":  [
-                  22,
+                  18,
                   28,
-                  20,
-                  15,
+                  22,
+                  13,
                   12,
                   0,
                   0,
@@ -63,16 +68,16 @@
                   0,
                   1,
                   0,
-                  38,
-                  41,
+                  67,
+                  12,
                   8,
                   3,
                   3,
                   5,
                   0,
                   4,
-                  33,
-                  10,
+                  37,
+                  6,
                   16,
                   13,
                   0,
@@ -81,11 +86,11 @@
                   0,
                   0,
                   0,
-                  35,
-                  9,
-                  9
+                  39,
+                  5,
+                  14
               ],
-    "Ultima":  "2026-12-25 00:21:37",
-    "Gerado":  "2026-12-25 00:27:05",
-    "Data":  "2026-12-25 00:27"
+    "Ultima":  "2026-12-25 00:35:15",
+    "Gerado":  "2026-12-25 00:37:04",
+    "Data":  "2026-12-25 00:37"
 }
