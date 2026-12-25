@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1735,
-    "Conhecimentos":  5752,
+    "Conhecimentos":  5756,
     "Pesquisas":  58953,
-    "N48":  505,
+    "N48":  499,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-25 14:30:24",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-25 15:00:56",
+                         "Texto":  "A IA estudou como resolver: Código de erro 0x00000035 (NO_MORE_IRP_STACK_LOCATIONS) no Windows",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-25 14:30:24",
-                         "Texto":  "A IA fez 30 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-25 15:00:54",
+                         "Texto":  "A IA estudou como resolver: Código de erro 0x00000027 (RDR_FILE_SYSTEM) no Windows",
                          "Nivel":  "info"
                      },
                      {
@@ -20,8 +20,8 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-25 14:06:35",
-                         "Texto":  "A IA estudou como resolver: AutoCAD 2027 e AutoCAD LT 2027 fechando ao abrir com a janela \"Error Report\"",
+                         "Data":  "2026-12-25 15:00:52",
+                         "Texto":  "A IA estudou como resolver: Código de erro 0x0000001A (MEMORY_MANAGEMENT) no Windows",
                          "Nivel":  "info"
                      },
                      {
@@ -30,18 +30,23 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-25 13:35:37",
-                         "Texto":  "A IA fez 46 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-25 14:30:24",
+                         "Texto":  "A IA fez 30 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-25 13:14:18",
-                         "Texto":  "A IA estudou como resolver: Código de erro 0x0000003B (SYSTEM_SERVICE_EXCEPTION) no Windows",
+                         "Data":  "2026-12-25 14:30:24",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "2026-12-25 13:35:37",
+                         "Texto":  "A IA fez 46 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      }
                  ],
     "Horas":  [
-                  6,
+                  0,
                   0,
                   0,
                   0,
@@ -53,44 +58,44 @@
                   0,
                   1,
                   0,
-                  0,
-                  71,
+                  8,
+                  63,
                   15,
                   4,
                   0,
                   5,
                   3,
-                  0,
-                  28,
+                  4,
+                  24,
                   13,
-                  6,
-                  29,
+                  18,
+                  17,
                   0,
                   0,
                   0,
                   0,
                   0,
                   0,
-                  0,
-                  42,
+                  35,
+                  7,
                   6,
                   15,
                   10,
-                  9,
-                  6,
+                  10,
+                  5,
                   19,
                   23,
-                  12,
+                  33,
+                  7,
+                  6,
+                  2,
+                  2,
+                  34,
                   28,
-                  6,
-                  2,
-                  2,
-                  6,
-                  56,
-                  46,
-                  30
+                  61,
+                  15
               ],
     "Ultima":  "2026-12-25 14:30:24",
-    "Gerado":  "2026-12-25 14:57:05",
-    "Data":  "2026-12-25 14:57"
+    "Gerado":  "2026-12-25 15:07:04",
+    "Data":  "2026-12-25 15:07"
 }
