@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1735,
-    "Conhecimentos":  5713,
-    "Pesquisas":  58705,
-    "N48":  324,
+    "Conhecimentos":  5719,
+    "Pesquisas":  58708,
+    "N48":  327,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-25 01:36:12",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-25 01:51:38",
+                         "Texto":  "A IA estudou como resolver: NET Runtime 1026 em português e o suplemento de reuniões do Teams que derruba o Outlook clássico",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-25 01:36:12",
-                         "Texto":  "A IA fez 7 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-25 01:51:38",
+                         "Texto":  "A IA estudou como resolver: O suplemento de reuniões do Teams derruba o Outlook clássico",
                          "Nivel":  "info"
                      },
                      {
@@ -20,38 +20,48 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-25 00:55:13",
-                         "Texto":  "A IA fez 15 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-25 01:50:54",
+                         "Texto":  "A IA fez 10 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 22 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 25 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-24 14:06:36",
-                         "Texto":  "A IA estudou como resolver: Aviso DSA-2026-336 com 73 falhas, no Dell SupportAssist",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-25 01:50:51",
+                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
                          "Texto":  "1.735 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "2026-12-25 01:50:49",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "2026-12-25 00:55:13",
+                         "Texto":  "A IA fez 15 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
                      }
                  ],
     "Horas":  [
                   20,
                   20,
-                  14,
-                  8,
-                  0,
+                  17,
+                  5,
                   0,
                   0,
                   0,
                   0,
                   0,
                   5,
+                  0,
                   0,
                   0,
                   6,
@@ -62,35 +72,35 @@
                   0,
                   0,
                   5,
-                  0,
                   1,
                   0,
                   1,
                   0,
-                  67,
-                  16,
-                  5,
-                  2,
+                  0,
+                  71,
+                  15,
+                  4,
+                  0,
                   5,
                   3,
                   0,
                   28,
                   13,
                   6,
-                  16,
-                  13,
+                  29,
                   0,
                   0,
                   0,
                   0,
                   0,
                   0,
-                  39,
-                  5,
-                  14,
-                  12
+                  0,
+                  42,
+                  6,
+                  15,
+                  10
               ],
-    "Ultima":  "2026-12-25 01:36:12",
-    "Gerado":  "2026-12-25 01:47:04",
-    "Data":  "2026-12-25 01:47"
+    "Ultima":  "2026-12-25 01:50:54",
+    "Gerado":  "2026-12-25 01:57:04",
+    "Data":  "2026-12-25 01:57"
 }
