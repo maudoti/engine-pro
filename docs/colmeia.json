@@ -1,12 +1,12 @@
 {
     "Resolvidos":  1735,
     "Conhecimentos":  5720,
-    "Pesquisas":  58773,
-    "N48":  330,
+    "Pesquisas":  58777,
+    "N48":  334,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-25 06:19:37",
-                         "Texto":  "A IA fez 8 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-25 06:34:08",
+                         "Texto":  "A IA fez 12 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -26,12 +26,12 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 90 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 94 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-25 01:51:38",
-                         "Texto":  "A IA estudou como resolver: NET Runtime 1026 em português e o suplemento de reuniões do Teams que derruba o Outlook clássico",
+                         "Texto":  "A IA estudou como resolver: O suplemento de reuniões do Teams derruba o Outlook clássico",
                          "Nivel":  "info"
                      },
                      {
@@ -67,16 +67,16 @@
                   0,
                   1,
                   0,
-                  38,
-                  41,
+                  67,
+                  12,
                   8,
                   3,
                   3,
                   5,
                   0,
                   4,
-                  33,
-                  10,
+                  37,
+                  6,
                   16,
                   13,
                   0,
@@ -85,17 +85,17 @@
                   0,
                   0,
                   0,
-                  35,
-                  9,
-                  9,
+                  39,
+                  5,
                   14,
-                  8,
                   12,
-                  17,
-                  11,
-                  23
+                  9,
+                  9,
+                  19,
+                  8,
+                  27
               ],
-    "Ultima":  "2026-12-25 06:19:37",
-    "Gerado":  "2026-12-25 06:27:05",
-    "Data":  "2026-12-25 06:27"
+    "Ultima":  "2026-12-25 06:34:08",
+    "Gerado":  "2026-12-25 06:37:04",
+    "Data":  "2026-12-25 06:37"
 }
