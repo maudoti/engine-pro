@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1735,
     "Conhecimentos":  5713,
-    "Pesquisas":  58702,
-    "N48":  334,
+    "Pesquisas":  58705,
+    "N48":  337,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-25 01:08:31",
+                         "Data":  "2026-12-25 01:36:12",
                          "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-25 01:08:31",
-                         "Texto":  "A IA fez 4 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-25 01:36:12",
+                         "Texto":  "A IA fez 7 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -26,7 +26,7 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 19 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 22 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
@@ -42,8 +42,8 @@
                  ],
     "Horas":  [
                   28,
-                  20,
-                  15,
+                  22,
+                  13,
                   12,
                   0,
                   0,
@@ -67,16 +67,16 @@
                   0,
                   1,
                   0,
-                  38,
-                  41,
+                  67,
+                  12,
                   8,
                   3,
                   3,
                   5,
                   0,
                   4,
-                  33,
-                  10,
+                  37,
+                  6,
                   16,
                   13,
                   0,
@@ -85,12 +85,12 @@
                   0,
                   0,
                   0,
-                  35,
-                  9,
-                  9,
-                  14
+                  39,
+                  5,
+                  14,
+                  12
               ],
-    "Ultima":  "2026-12-25 01:08:31",
-    "Gerado":  "2026-12-25 01:27:06",
-    "Data":  "2026-12-25 01:27"
+    "Ultima":  "2026-12-25 01:36:12",
+    "Gerado":  "2026-12-25 01:37:05",
+    "Data":  "2026-12-25 01:37"
 }
