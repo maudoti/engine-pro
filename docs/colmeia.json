@@ -16,7 +16,7 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Agora: a IA está pesquisando em bases técnicas de diversos países",
+                         "Texto":  "1.735 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
                      },
                      {
@@ -25,23 +25,18 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "",
-                         "Texto":  "1.735 problemas resolvidos sozinha pela IA desde o início",
-                         "Nivel":  "ok"
-                     },
-                     {
                          "Data":  "2026-12-24 14:06:36",
                          "Texto":  "A IA estudou como resolver: Aviso DSA-2026-336 com 73 falhas, no Dell SupportAssist",
                          "Nivel":  "info"
                      }
                  ],
     "Horas":  [
-                  18,
                   22,
-                  25,
-                  15,
-                  17,
-                  5,
+                  28,
+                  20,
+                  14,
+                  16,
+                  2,
                   0,
                   0,
                   0,
@@ -63,16 +58,16 @@
                   0,
                   1,
                   0,
-                  8,
-                  63,
-                  15,
-                  4,
+                  38,
+                  37,
+                  12,
+                  3,
                   0,
                   5,
                   3,
                   4,
-                  24,
-                  13,
+                  33,
+                  4,
                   18,
                   17,
                   0,
@@ -86,6 +81,6 @@
                   6
               ],
     "Ultima":  "2026-12-24 23:51:53",
-    "Gerado":  "2026-12-25 00:07:04",
-    "Data":  "2026-12-25 00:07"
+    "Gerado":  "2026-12-25 00:17:04",
+    "Data":  "2026-12-25 00:17"
 }
