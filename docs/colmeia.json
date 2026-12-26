@@ -1,27 +1,17 @@
 {
     "Resolvidos":  1735,
-    "Conhecimentos":  5808,
+    "Conhecimentos":  5812,
     "Pesquisas":  59197,
     "N48":  641,
     "Recentes":  [
                      {
+                         "Data":  "2026-12-26 08:54:24",
+                         "Texto":  "A IA estudou como resolver: Revit fechando ao abrir por suplemento antigo",
+                         "Nivel":  "info"
+                     },
+                     {
                          "Data":  "2026-12-26 08:31:07",
                          "Texto":  "A IA fez 4 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-12-26 07:28:36",
-                         "Texto":  "A IA fez 2 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "",
-                         "Texto":  "Agora: a IA está pesquisando em bases técnicas de diversos países",
-                         "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-12-26 04:28:12",
-                         "Texto":  "A IA estudou como resolver: Bloqueio de conta do Active Directory sem computador chamador",
                          "Nivel":  "info"
                      },
                      {
@@ -30,8 +20,8 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-26 04:28:11",
-                         "Texto":  "A IA estudou como resolver: Erro 1603 do Windows Installer em Windows em português",
+                         "Data":  "2026-12-26 07:28:36",
+                         "Texto":  "A IA fez 2 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -46,44 +36,44 @@
                   28,
                   13,
                   6,
-                  16,
-                  13,
+                  29,
                   0,
                   0,
                   0,
                   0,
                   0,
                   0,
-                  39,
-                  5,
-                  14,
-                  12,
-                  12,
+                  0,
+                  42,
+                  6,
+                  15,
+                  10,
+                  9,
                   6,
                   19,
-                  19,
-                  16,
-                  25,
-                  6,
-                  4,
-                  3,
-                  6,
+                  23,
+                  12,
                   28,
-                  74,
-                  30,
-                  47,
-                  34,
-                  34,
-                  31,
-                  2,
-                  21,
-                  3,
-                  11,
                   6,
                   2,
+                  2,
+                  6,
+                  56,
+                  46,
+                  30,
+                  64,
+                  34,
+                  17,
+                  31,
+                  21,
+                  4,
                   5,
-                  18,
-                  13,
+                  7,
+                  6,
+                  2,
+                  15,
+                  16,
+                  5,
                   3,
                   5,
                   3,
@@ -91,6 +81,6 @@
                   4
               ],
     "Ultima":  "2026-12-26 08:31:07",
-    "Gerado":  "2026-12-26 08:47:05",
-    "Data":  "2026-12-26 08:47"
+    "Gerado":  "2026-12-26 08:57:05",
+    "Data":  "2026-12-26 08:57"
 }
