@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1735,
-    "Conhecimentos":  5775,
+    "Conhecimentos":  5785,
     "Pesquisas":  59124,
     "N48":  670,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-25 20:55:55",
-                         "Texto":  "A IA fez 4 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-25 21:00:49",
+                         "Texto":  "A IA estudou como resolver: Código de erro 0x0000011A (VIDEO_SHADOW_DRIVER_FATAL_ERROR) no Windows",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-25 20:55:51",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-25 21:00:48",
+                         "Texto":  "A IA estudou como resolver: Código de erro 0x000000BE (ATTEMPTED_WRITE_TO_READONLY_MEMORY) no Windows",
                          "Nivel":  "info"
                      },
                      {
@@ -20,8 +20,8 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-25 19:52:33",
-                         "Texto":  "A IA fez 21 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-25 21:00:46",
+                         "Texto":  "A IA estudou como resolver: Código de erro 0x000000A0 (INTERNAL_POWER_ERROR) no Windows",
                          "Nivel":  "info"
                      },
                      {
@@ -30,8 +30,8 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-25 19:19:02",
-                         "Texto":  "A IA estudou como resolver: Código de erro 0x000000C2 (BAD_POOL_CALLER) no Windows",
+                         "Data":  "2026-12-25 20:55:55",
+                         "Texto":  "A IA fez 4 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -40,13 +40,13 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-25 19:18:57",
-                         "Texto":  "A IA estudou como resolver: Código de erro 0x000000A5 (ACPI_BIOS_ERROR) no Windows",
+                         "Data":  "2026-12-25 20:55:51",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-25 19:18:49",
-                         "Texto":  "A IA estudou como resolver: Código de erro 0x0000009C (MACHINE_CHECK_EXCEPTION) no Windows",
+                         "Data":  "2026-12-25 19:52:33",
+                         "Texto":  "A IA fez 21 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -62,50 +62,50 @@
                   0,
                   1,
                   0,
-                  0,
-                  71,
+                  8,
+                  63,
                   15,
                   4,
                   0,
                   5,
                   3,
-                  0,
-                  28,
+                  4,
+                  24,
                   13,
-                  6,
-                  29,
+                  18,
+                  17,
                   0,
                   0,
                   0,
                   0,
                   0,
                   0,
-                  0,
-                  42,
+                  35,
+                  7,
                   6,
                   15,
                   10,
-                  9,
-                  6,
+                  10,
+                  5,
                   19,
-                  22,
-                  13,
+                  23,
+                  33,
+                  7,
+                  6,
+                  2,
+                  2,
+                  34,
                   28,
-                  6,
-                  2,
-                  2,
-                  6,
-                  56,
-                  46,
-                  30,
+                  61,
+                  15,
                   64,
                   34,
-                  17,
-                  31,
+                  46,
+                  2,
                   21,
                   4
               ],
     "Ultima":  "2026-12-25 20:55:55",
-    "Gerado":  "2026-12-25 20:57:04",
-    "Data":  "2026-12-25 20:57"
+    "Gerado":  "2026-12-25 21:07:03",
+    "Data":  "2026-12-25 21:07"
 }
