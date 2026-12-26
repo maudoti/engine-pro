@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1735,
-    "Conhecimentos":  5813,
+    "Conhecimentos":  5815,
     "Pesquisas":  59236,
     "N48":  601,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-26 16:29:10",
-                         "Texto":  "A IA estudou como resolver: Código de erro 0x80070005 (E_ACCESSDENIED) no Windows",
+                         "Data":  "2026-12-26 16:40:30",
+                         "Texto":  "A IA estudou como resolver: Código de erro 0x80070020 (ERROR_SHARING_VIOLATION) no Windows",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-26 16:28:33",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-26 16:40:26",
+                         "Texto":  "A IA estudou como resolver: Código de erro 0x8007000D (ERROR_INVALID_DATA) no Windows",
                          "Nivel":  "info"
                      },
                      {
@@ -20,8 +20,8 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-26 16:28:33",
-                         "Texto":  "A IA fez 3 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-26 16:29:10",
+                         "Texto":  "A IA estudou como resolver: Código de erro 0x80070005 (E_ACCESSDENIED) no Windows",
                          "Nivel":  "info"
                      },
                      {
@@ -30,8 +30,8 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-26 15:55:55",
-                         "Texto":  "A IA fez 12 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-26 16:28:33",
+                         "Texto":  "A IA fez 3 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -40,8 +40,13 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-26 08:54:24",
-                         "Texto":  "A IA estudou como resolver: Revit fechando ao abrir por suplemento antigo",
+                         "Data":  "2026-12-26 16:28:33",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "2026-12-26 15:55:55",
+                         "Texto":  "A IA fez 12 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      }
                  ],
@@ -55,11 +60,11 @@
                   5,
                   14,
                   12,
-                  9,
-                  9,
+                  12,
+                  6,
                   19,
-                  8,
-                  27,
+                  19,
+                  16,
                   25,
                   6,
                   4,
@@ -71,31 +76,31 @@
                   47,
                   34,
                   34,
-                  29,
-                  4,
+                  31,
+                  2,
                   21,
                   3,
-                  7,
-                  7,
-                  4,
-                  5,
-                  15,
-                  17,
+                  11,
+                  6,
                   2,
-                  4,
-                  4,
+                  5,
+                  18,
+                  13,
                   3,
+                  5,
+                  3,
+                  2,
                   4,
                   8,
-                  4,
-                  2,
-                  2,
+                  5,
                   1,
+                  2,
                   3,
+                  1,
                   8,
                   11
               ],
     "Ultima":  "2026-12-26 16:28:33",
-    "Gerado":  "2026-12-26 16:37:03",
-    "Data":  "2026-12-26 16:37"
+    "Gerado":  "2026-12-26 16:47:04",
+    "Data":  "2026-12-26 16:47"
 }
