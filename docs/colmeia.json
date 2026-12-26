@@ -1,12 +1,32 @@
 {
     "Resolvidos":  1735,
-    "Conhecimentos":  5785,
-    "Pesquisas":  59149,
-    "N48":  689,
+    "Conhecimentos":  5793,
+    "Pesquisas":  59159,
+    "N48":  698,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-26 01:38:26",
-                         "Texto":  "A IA fez 4 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-26 01:56:55",
+                         "Texto":  "A IA fez 14 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "2026-12-26 01:56:29",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "Agora: a IA está pesquisando em bases técnicas de diversos países",
+                         "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "2026-12-26 01:50:03",
+                         "Texto":  "A IA estudou como resolver: Eventos de disco que antecedem a tela azul 0x24 NTFS_FILE_SYSTEM",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "Hoje a IA já fez 17 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
@@ -16,91 +36,66 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Agora: a IA está pesquisando em bases técnicas de diversos países",
+                         "Texto":  "1.735 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-25 23:44:47",
                          "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
                          "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "",
-                         "Texto":  "1.735 problemas resolvidos sozinha pela IA desde o início",
-                         "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-12-25 23:44:46",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-12-25 21:00:49",
-                         "Texto":  "A IA estudou como resolver: Código de erro 0x0000011A (VIDEO_SHADOW_DRIVER_FATAL_ERROR) no Windows",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-12-25 21:00:48",
-                         "Texto":  "A IA estudou como resolver: Código de erro 0x000000BE (ATTEMPTED_WRITE_TO_READONLY_MEMORY) no Windows",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-12-25 21:00:46",
-                         "Texto":  "A IA estudou como resolver: Código de erro 0x000000A0 (INTERNAL_POWER_ERROR) no Windows",
-                         "Nivel":  "info"
                      }
                  ],
     "Horas":  [
-                  1,
-                  0,
-                  67,
-                  16,
-                  5,
-                  2,
-                  5,
-                  3,
-                  0,
-                  28,
-                  13,
-                  6,
-                  16,
-                  13,
                   0,
                   0,
-                  0,
-                  0,
-                  0,
-                  0,
-                  39,
-                  5,
-                  14,
-                  12,
-                  12,
-                  6,
-                  19,
-                  19,
-                  16,
-                  25,
-                  6,
+                  71,
+                  15,
                   4,
+                  0,
+                  5,
                   3,
-                  6,
+                  0,
                   28,
-                  74,
-                  30,
-                  47,
-                  34,
-                  34,
-                  31,
-                  2,
-                  21,
-                  3,
-                  11,
+                  13,
+                  6,
+                  29,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  42,
+                  6,
+                  15,
+                  10,
+                  9,
+                  6,
+                  19,
+                  23,
+                  12,
+                  28,
                   6,
                   2,
-                  5
+                  2,
+                  6,
+                  56,
+                  46,
+                  30,
+                  64,
+                  34,
+                  17,
+                  31,
+                  21,
+                  4,
+                  5,
+                  7,
+                  6,
+                  2,
+                  15
               ],
-    "Ultima":  "2026-12-26 01:38:26",
-    "Gerado":  "2026-12-26 01:47:04",
-    "Data":  "2026-12-26 01:47"
+    "Ultima":  "2026-12-26 01:56:55",
+    "Gerado":  "2026-12-26 01:57:06",
+    "Data":  "2026-12-26 01:57"
 }
