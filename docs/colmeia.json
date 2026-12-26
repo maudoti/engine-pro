@@ -1,16 +1,16 @@
 {
     "Resolvidos":  1735,
     "Conhecimentos":  5785,
-    "Pesquisas":  59129,
-    "N48":  675,
+    "Pesquisas":  59132,
+    "N48":  678,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-25 21:48:37",
-                         "Texto":  "A IA fez 5 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-25 22:10:04",
+                         "Texto":  "A IA fez 3 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-25 21:48:24",
+                         "Data":  "2026-12-25 22:09:55",
                          "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
@@ -20,18 +20,18 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-25 21:00:49",
-                         "Texto":  "A IA estudou como resolver: Código de erro 0x0000011A (VIDEO_SHADOW_DRIVER_FATAL_ERROR) no Windows",
+                         "Data":  "2026-12-25 21:48:37",
+                         "Texto":  "A IA fez 5 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 446 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 449 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-25 21:00:48",
-                         "Texto":  "A IA estudou como resolver: Código de erro 0x000000BE (ATTEMPTED_WRITE_TO_READONLY_MEMORY) no Windows",
+                         "Data":  "2026-12-25 21:00:49",
+                         "Texto":  "A IA estudou como resolver: Código de erro 0x0000011A (VIDEO_SHADOW_DRIVER_FATAL_ERROR) no Windows",
                          "Nivel":  "info"
                      },
                      {
@@ -40,13 +40,13 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-25 21:00:46",
-                         "Texto":  "A IA estudou como resolver: Código de erro 0x000000A0 (INTERNAL_POWER_ERROR) no Windows",
+                         "Data":  "2026-12-25 21:00:48",
+                         "Texto":  "A IA estudou como resolver: Código de erro 0x000000BE (ATTEMPTED_WRITE_TO_READONLY_MEMORY) no Windows",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-25 20:55:55",
-                         "Texto":  "A IA fez 4 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-25 21:00:46",
+                         "Texto":  "A IA estudou como resolver: Código de erro 0x000000A0 (INTERNAL_POWER_ERROR) no Windows",
                          "Nivel":  "info"
                      },
                      {
@@ -61,16 +61,16 @@
                   0,
                   1,
                   0,
-                  8,
-                  63,
-                  15,
-                  4,
+                  38,
+                  37,
+                  12,
+                  3,
                   0,
                   5,
                   3,
                   4,
-                  24,
-                  13,
+                  33,
+                  4,
                   18,
                   17,
                   0,
@@ -82,30 +82,30 @@
                   35,
                   7,
                   6,
-                  15,
-                  10,
-                  10,
-                  5,
                   19,
-                  23,
-                  33,
+                  8,
+                  12,
+                  1,
+                  19,
+                  27,
+                  29,
                   7,
                   6,
                   2,
-                  2,
-                  34,
-                  28,
-                  61,
-                  15,
-                  64,
+                  6,
+                  30,
+                  57,
+                  32,
+                  62,
+                  17,
                   34,
                   46,
-                  2,
-                  21,
                   4,
-                  5
+                  19,
+                  5,
+                  7
               ],
-    "Ultima":  "2026-12-25 21:48:37",
-    "Gerado":  "2026-12-25 22:07:04",
-    "Data":  "2026-12-25 22:07"
+    "Ultima":  "2026-12-25 22:10:04",
+    "Gerado":  "2026-12-25 22:17:04",
+    "Data":  "2026-12-25 22:17"
 }
