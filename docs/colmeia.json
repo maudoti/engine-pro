@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1735,
     "Conhecimentos":  5808,
-    "Pesquisas":  59182,
-    "N48":  654,
+    "Pesquisas":  59183,
+    "N48":  655,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-26 04:28:12",
-                         "Texto":  "A IA estudou como resolver: Bloqueio de conta do Active Directory sem computador chamador",
+                         "Data":  "2026-12-26 04:46:41",
+                         "Texto":  "A IA fez 3 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-26 04:28:11",
-                         "Texto":  "A IA estudou como resolver: Erro 1603 do Windows Installer em Windows em português",
+                         "Data":  "2026-12-26 04:28:12",
+                         "Texto":  "A IA estudou como resolver: Bloqueio de conta do Active Directory sem computador chamador",
                          "Nivel":  "info"
                      },
                      {
@@ -20,13 +20,13 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-26 04:26:56",
-                         "Texto":  "A IA fez 2 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-26 04:28:11",
+                         "Texto":  "A IA estudou como resolver: Erro 1603 do Windows Installer em Windows em português",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 40 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 41 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
@@ -51,14 +51,14 @@
                      }
                  ],
     "Horas":  [
-                  12,
-                  8,
-                  3,
-                  3,
+                  16,
                   5,
+                  2,
+                  5,
+                  3,
                   0,
-                  4,
-                  37,
+                  28,
+                  13,
                   6,
                   16,
                   13,
@@ -72,11 +72,11 @@
                   5,
                   14,
                   12,
-                  9,
-                  9,
+                  12,
+                  6,
                   19,
-                  8,
-                  27,
+                  19,
+                  16,
                   25,
                   6,
                   4,
@@ -88,19 +88,19 @@
                   47,
                   34,
                   34,
-                  29,
-                  4,
+                  31,
+                  2,
                   21,
                   3,
-                  7,
-                  7,
-                  4,
+                  11,
+                  6,
+                  2,
                   5,
-                  15,
-                  17,
-                  2
+                  18,
+                  13,
+                  3
               ],
-    "Ultima":  "2026-12-26 04:26:56",
-    "Gerado":  "2026-12-26 04:37:04",
-    "Data":  "2026-12-26 04:37"
+    "Ultima":  "2026-12-26 04:46:41",
+    "Gerado":  "2026-12-26 04:47:04",
+    "Data":  "2026-12-26 04:47"
 }
