@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1735,
-    "Conhecimentos":  5917,
+    "Conhecimentos":  5936,
     "Pesquisas":  60186,
     "N48":  570,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-30 14:54:49",
-                         "Texto":  "A IA estudou como resolver: Código de erro 0x00000BCB (ERROR_PRINTER_DRIVER_DOWNLOAD_NEEDED) no Windows",
+                         "Data":  "2026-12-30 14:54:11",
+                         "Texto":  "A IA fez 65 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-30 14:54:49",
-                         "Texto":  "A IA estudou como resolver: Código de erro 0x000003E3 (ERROR_OPERATION_ABORTED) no Windows",
+                         "Data":  "2026-12-30 14:54:07",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
@@ -20,9 +20,9 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-30 14:54:48",
-                         "Texto":  "A IA estudou como resolver: Código de erro 0x0000011B (PRINT_RPC_PRIVACY) no Windows",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-30 14:52:14",
+                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
@@ -30,29 +30,14 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-30 14:54:11",
-                         "Texto":  "A IA fez 65 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-30 13:45:10",
+                         "Texto":  "A IA fez 30 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
                          "Texto":  "1.735 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-12-30 14:54:07",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2026-12-30 14:52:14",
-                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
-                         "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-12-30 13:45:10",
-                         "Texto":  "A IA fez 30 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
                      }
                  ],
     "Horas":  [
@@ -91,21 +76,21 @@
                   0,
                   0,
                   0,
-                  0,
                   4,
-                  58,
-                  61,
-                  34,
+                  1,
+                  93,
+                  44,
+                  15,
                   21,
                   13,
                   67,
-                  31,
-                  64,
-                  76,
-                  31,
+                  63,
+                  73,
+                  45,
+                  21,
                   65
               ],
     "Ultima":  "2026-12-30 14:54:11",
-    "Gerado":  "2026-12-30 14:57:04",
-    "Data":  "2026-12-30 14:57"
+    "Gerado":  "2026-12-30 15:07:05",
+    "Data":  "2026-12-30 15:07"
 }
