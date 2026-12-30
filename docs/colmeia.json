@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1735,
-    "Conhecimentos":  5854,
+    "Conhecimentos":  5858,
     "Pesquisas":  59784,
-    "N48":  199,
+    "N48":  198,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-30 05:46:16",
-                         "Texto":  "A IA fez 51 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-30 05:48:16",
+                         "Texto":  "A IA estudou como resolver: Código de erro 0xC000000F (BOOT_CONFIG_MISSING) no Windows",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-30 05:45:58",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-30 05:48:11",
+                         "Texto":  "A IA estudou como resolver: Código de erro 0x800704C3 (ERROR_SESSION_CREDENTIAL_CONFLICT) no Windows",
                          "Nivel":  "info"
                      },
                      {
@@ -20,9 +20,9 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-30 05:03:51",
-                         "Texto":  "A IA aprendeu resolver: Código de erro 0x80070570 (ERROR_FILE_CORRUPT) no Windows",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-30 05:48:11",
+                         "Texto":  "A IA estudou como resolver: Código de erro 0x8007052E (ERROR_LOGON_FAILURE) no Windows",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "",
@@ -30,8 +30,8 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-30 05:03:51",
-                         "Texto":  "A IA estudou como resolver: Código de erro 0x800700CE (ERROR_FILENAME_EXCED_RANGE) no Windows",
+                         "Data":  "2026-12-30 05:46:16",
+                         "Texto":  "A IA fez 51 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -40,8 +40,8 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-30 05:03:48",
-                         "Texto":  "A IA estudou como resolver: Código de erro 0x8007018B (ERROR_CLOUD_FILE_ACCESS_DENIED) no Windows",
+                         "Data":  "2026-12-30 05:45:58",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
@@ -53,7 +53,7 @@
     "Horas":  [
                   5,
                   3,
-                  2,
+                  1,
                   0,
                   4,
                   8,
@@ -101,6 +101,6 @@
                   61
               ],
     "Ultima":  "2026-12-30 05:46:16",
-    "Gerado":  "2026-12-30 05:47:06",
-    "Data":  "2026-12-30 05:47"
+    "Gerado":  "2026-12-30 05:57:04",
+    "Data":  "2026-12-30 05:57"
 }
