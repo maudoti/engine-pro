@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1735,
-    "Conhecimentos":  5864,
+    "Conhecimentos":  5869,
     "Pesquisas":  59818,
-    "N48":  227,
+    "N48":  226,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-30 06:48:18",
-                         "Texto":  "A IA fez 34 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-30 06:57:56",
+                         "Texto":  "A IA estudou como resolver: Código de erro 0x80070008 (ERROR_NOT_ENOUGH_MEMORY) no Windows",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-30 06:06:31",
-                         "Texto":  "A IA estudou como resolver: Código de erro 0x8007232B (DNS_ERROR_RCODE_NAME_ERROR) no Windows",
+                         "Data":  "2026-12-30 06:57:52",
+                         "Texto":  "A IA estudou como resolver: Código de erro 0x8007000E (E_OUTOFMEMORY) no Windows",
                          "Nivel":  "info"
                      },
                      {
@@ -20,9 +20,9 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-30 06:06:30",
-                         "Texto":  "A IA estudou como resolver: Código de erro 0x803F7001 (ACTIVATION_NO_LICENSE) no Windows",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-30 06:57:47",
+                         "Texto":  "A IA aprendeu resolver: Código de erro 0x80070017 (ERROR_CRC) no Windows",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
@@ -30,8 +30,8 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-30 06:06:30",
-                         "Texto":  "A IA estudou como resolver: Código de erro 0xC004F213 (SL_E_NO_PRODUCT_KEY_FOUND) no Windows",
+                         "Data":  "2026-12-30 06:48:18",
+                         "Texto":  "A IA fez 34 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -51,12 +51,12 @@
                      }
                  ],
     "Horas":  [
-                  3,
+                  2,
                   1,
                   0,
                   4,
-                  8,
-                  4,
+                  12,
+                  0,
                   5,
                   0,
                   1,
@@ -94,13 +94,13 @@
                   0,
                   0,
                   0,
-                  0,
                   4,
-                  58,
-                  61,
-                  34
+                  1,
+                  93,
+                  44,
+                  15
               ],
     "Ultima":  "2026-12-30 06:48:18",
-    "Gerado":  "2026-12-30 06:57:04",
-    "Data":  "2026-12-30 06:57"
+    "Gerado":  "2026-12-30 07:07:05",
+    "Data":  "2026-12-30 07:07"
 }
