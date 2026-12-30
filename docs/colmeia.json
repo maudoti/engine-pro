@@ -1,8 +1,8 @@
 {
     "Resolvidos":  1735,
-    "Conhecimentos":  5869,
+    "Conhecimentos":  5871,
     "Pesquisas":  59842,
-    "N48":  248,
+    "N48":  247,
     "Recentes":  [
                      {
                          "Data":  "2026-12-30 08:07:38",
@@ -30,36 +30,26 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-30 06:57:52",
-                         "Texto":  "A IA estudou como resolver: Código de erro 0x8007000E (E_OUTOFMEMORY) no Windows",
+                         "Data":  "2026-12-30 06:02:27",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
                          "Texto":  "1.735 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-12-30 06:57:47",
-                         "Texto":  "A IA aprendeu resolver: Código de erro 0x80070017 (ERROR_CRC) no Windows",
-                         "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-12-30 06:02:27",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
-                         "Nivel":  "info"
                      }
                  ],
     "Horas":  [
-                  1,
-                  4,
                   0,
-                  12,
+                  4,
+                  8,
+                  4,
                   5,
                   0,
                   1,
-                  0,
                   2,
+                  0,
                   1,
                   0,
                   0,
@@ -74,13 +64,13 @@
                   0,
                   0,
                   0,
-                  10,
-                  5,
+                  15,
                   0,
                   0,
+                  0,
                   4,
-                  4,
-                  4,
+                  8,
+                  0,
                   0,
                   4,
                   0,
@@ -96,11 +86,11 @@
                   4,
                   22,
                   72,
-                  48,
-                  30,
+                  52,
+                  26,
                   5
               ],
     "Ultima":  "2026-12-30 08:07:38",
-    "Gerado":  "2026-12-30 08:17:05",
-    "Data":  "2026-12-30 08:17"
+    "Gerado":  "2026-12-30 08:27:08",
+    "Data":  "2026-12-30 08:27"
 }
