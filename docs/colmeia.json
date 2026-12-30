@@ -1,16 +1,16 @@
 {
     "Resolvidos":  1735,
     "Conhecimentos":  5936,
-    "Pesquisas":  60186,
-    "N48":  570,
+    "Pesquisas":  60207,
+    "N48":  590,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-30 14:54:11",
-                         "Texto":  "A IA fez 65 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-30 15:16:17",
+                         "Texto":  "A IA fez 21 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-30 14:54:07",
+                         "Data":  "2026-12-30 15:16:13",
                          "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
@@ -20,19 +20,19 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-30 14:52:14",
-                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-30 14:54:11",
+                         "Texto":  "A IA fez 65 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 525 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 546 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-30 13:45:10",
-                         "Texto":  "A IA fez 30 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-30 14:52:14",
+                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
@@ -41,10 +41,10 @@
                      }
                  ],
     "Horas":  [
-                  1,
-                  2,
                   0,
+                  2,
                   1,
+                  0,
                   0,
                   0,
                   0,
@@ -77,20 +77,20 @@
                   0,
                   0,
                   4,
-                  1,
-                  93,
-                  44,
-                  15,
-                  21,
-                  13,
+                  22,
+                  72,
+                  48,
+                  30,
+                  5,
+                  10,
                   67,
                   63,
-                  73,
-                  45,
-                  21,
-                  65
+                  99,
+                  19,
+                  30,
+                  77
               ],
-    "Ultima":  "2026-12-30 14:54:11",
-    "Gerado":  "2026-12-30 15:07:05",
-    "Data":  "2026-12-30 15:07"
+    "Ultima":  "2026-12-30 15:16:17",
+    "Gerado":  "2026-12-30 15:17:04",
+    "Data":  "2026-12-30 15:17"
 }
