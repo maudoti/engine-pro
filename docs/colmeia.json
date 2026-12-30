@@ -1,12 +1,12 @@
 {
     "Resolvidos":  1735,
     "Conhecimentos":  5869,
-    "Pesquisas":  59837,
-    "N48":  245,
+    "Pesquisas":  59839,
+    "N48":  246,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-30 07:10:31",
-                         "Texto":  "A IA fez 19 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-30 07:34:57",
+                         "Texto":  "A IA fez 21 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -26,7 +26,7 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 176 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 178 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
@@ -51,7 +51,7 @@
                      }
                  ],
     "Horas":  [
-                  3,
+                  2,
                   0,
                   4,
                   8,
@@ -66,7 +66,6 @@
                   0,
                   0,
                   0,
-                  0,
                   6,
                   0,
                   0,
@@ -75,7 +74,8 @@
                   0,
                   0,
                   0,
-                  15,
+                  10,
+                  5,
                   0,
                   0,
                   0,
@@ -95,12 +95,12 @@
                   0,
                   0,
                   4,
-                  22,
-                  72,
-                  52,
-                  26
+                  58,
+                  36,
+                  55,
+                  25
               ],
-    "Ultima":  "2026-12-30 07:10:31",
-    "Gerado":  "2026-12-30 07:27:04",
-    "Data":  "2026-12-30 07:27"
+    "Ultima":  "2026-12-30 07:34:57",
+    "Gerado":  "2026-12-30 07:37:04",
+    "Data":  "2026-12-30 07:37"
 }
