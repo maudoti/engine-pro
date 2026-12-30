@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1735,
     "Conhecimentos":  5869,
-    "Pesquisas":  59818,
-    "N48":  226,
+    "Pesquisas":  59837,
+    "N48":  245,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-30 06:57:56",
-                         "Texto":  "A IA estudou como resolver: Código de erro 0x80070008 (ERROR_NOT_ENOUGH_MEMORY) no Windows",
+                         "Data":  "2026-12-30 07:10:31",
+                         "Texto":  "A IA fez 19 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-30 06:57:52",
-                         "Texto":  "A IA estudou como resolver: Código de erro 0x8007000E (E_OUTOFMEMORY) no Windows",
+                         "Data":  "2026-12-30 06:57:56",
+                         "Texto":  "A IA estudou como resolver: Código de erro 0x80070008 (ERROR_NOT_ENOUGH_MEMORY) no Windows",
                          "Nivel":  "info"
                      },
                      {
@@ -20,19 +20,19 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-30 06:57:47",
-                         "Texto":  "A IA aprendeu resolver: Código de erro 0x80070017 (ERROR_CRC) no Windows",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-30 06:57:52",
+                         "Texto":  "A IA estudou como resolver: Código de erro 0x8007000E (E_OUTOFMEMORY) no Windows",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 157 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 176 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-30 06:48:18",
-                         "Texto":  "A IA fez 34 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-30 06:57:47",
+                         "Texto":  "A IA aprendeu resolver: Código de erro 0x80070017 (ERROR_CRC) no Windows",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
@@ -40,29 +40,29 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-30 06:02:27",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-30 06:48:18",
+                         "Texto":  "A IA fez 34 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-30 05:46:16",
-                         "Texto":  "A IA fez 51 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-30 06:02:27",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      }
                  ],
     "Horas":  [
                   2,
                   1,
-                  0,
                   4,
-                  12,
                   0,
+                  12,
                   5,
                   0,
                   1,
-                  2,
                   0,
+                  2,
                   1,
+                  0,
                   0,
                   0,
                   0,
@@ -95,12 +95,12 @@
                   0,
                   0,
                   4,
-                  1,
-                  93,
-                  44,
-                  15
+                  22,
+                  72,
+                  48,
+                  30
               ],
-    "Ultima":  "2026-12-30 06:48:18",
-    "Gerado":  "2026-12-30 07:07:05",
-    "Data":  "2026-12-30 07:07"
+    "Ultima":  "2026-12-30 07:10:31",
+    "Gerado":  "2026-12-30 07:17:04",
+    "Data":  "2026-12-30 07:17"
 }
