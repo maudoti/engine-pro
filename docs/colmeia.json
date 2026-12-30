@@ -1,12 +1,12 @@
 {
     "Resolvidos":  1735,
     "Conhecimentos":  5864,
-    "Pesquisas":  59811,
-    "N48":  222,
+    "Pesquisas":  59814,
+    "N48":  224,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-30 06:24:56",
-                         "Texto":  "A IA fez 27 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-30 06:35:30",
+                         "Texto":  "A IA fez 30 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -26,7 +26,7 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 150 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 153 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
@@ -52,7 +52,7 @@
                  ],
     "Horas":  [
                   3,
-                  3,
+                  2,
                   0,
                   4,
                   8,
@@ -67,7 +67,6 @@
                   0,
                   0,
                   0,
-                  0,
                   6,
                   0,
                   0,
@@ -76,7 +75,8 @@
                   0,
                   0,
                   0,
-                  15,
+                  10,
+                  5,
                   0,
                   0,
                   0,
@@ -96,11 +96,11 @@
                   0,
                   0,
                   4,
-                  22,
-                  72,
-                  52
+                  58,
+                  36,
+                  55
               ],
-    "Ultima":  "2026-12-30 06:24:56",
-    "Gerado":  "2026-12-30 06:27:04",
-    "Data":  "2026-12-30 06:27"
+    "Ultima":  "2026-12-30 06:35:30",
+    "Gerado":  "2026-12-30 06:37:04",
+    "Data":  "2026-12-30 06:37"
 }
