@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1735,
-    "Conhecimentos":  6061,
-    "Pesquisas":  61379,
-    "N48":  1753,
+    "Conhecimentos":  6064,
+    "Pesquisas":  61407,
+    "N48":  1781,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-31 05:00:59",
-                         "Texto":  "A IA fez 21 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-31 05:12:17",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-31 05:00:46",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-31 05:12:17",
+                         "Texto":  "A IA fez 49 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -20,24 +20,29 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-31 04:59:57",
-                         "Texto":  "A IA fez 161 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-31 05:08:20",
+                         "Texto":  "A IA estudou como resolver: Erro de instalação do Office (código 0-xxxx)",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 666 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 694 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-31 04:38:21",
-                         "Texto":  "A IA estudou como resolver: Teams que não detecta microfone ou alto-falante após atualização de driver de áudio",
+                         "Data":  "2026-12-31 05:08:19",
+                         "Texto":  "A IA estudou como resolver: Revit fecha sozinho",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
                          "Texto":  "1.735 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "2026-12-31 04:59:57",
+                         "Texto":  "A IA fez 161 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-31 04:34:48",
@@ -68,34 +73,34 @@
                   0,
                   0,
                   4,
-                  1,
-                  93,
-                  44,
-                  15,
-                  21,
-                  13,
+                  22,
+                  72,
+                  48,
+                  30,
+                  5,
+                  10,
                   67,
                   63,
-                  72,
-                  46,
-                  21,
+                  99,
+                  19,
+                  30,
+                  77,
+                  41,
+                  42,
+                  91,
+                  93,
+                  64,
+                  121,
+                  48,
+                  5,
                   65,
-                  62,
-                  22,
-                  111,
-                  63,
-                  61,
-                  142,
-                  57,
-                  7,
-                  33,
-                  127,
-                  98,
+                  124,
+                  68,
                   132,
                   126,
-                  152
+                  180
               ],
-    "Ultima":  "2026-12-31 05:00:59",
-    "Gerado":  "2026-12-31 05:07:04",
-    "Data":  "2026-12-31 05:07"
+    "Ultima":  "2026-12-31 05:12:17",
+    "Gerado":  "2026-12-31 05:17:04",
+    "Data":  "2026-12-31 05:17"
 }
