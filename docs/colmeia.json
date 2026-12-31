@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1735,
     "Conhecimentos":  6047,
-    "Pesquisas":  61035,
-    "N48":  1409,
+    "Pesquisas":  61068,
+    "N48":  1442,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-31 02:34:01",
-                         "Texto":  "A IA estudou como resolver: Chrome desatualizado ou não atualiza",
+                         "Data":  "2026-12-31 02:45:11",
+                         "Texto":  "A IA fez 99 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-31 02:33:08",
-                         "Texto":  "A IA fez 66 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-31 02:45:00",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
@@ -20,13 +20,13 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-31 02:32:48",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-31 02:34:01",
+                         "Texto":  "A IA estudou como resolver: Chrome desatualizado ou não atualiza",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 322 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 355 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
@@ -54,17 +54,17 @@
                   5,
                   0,
                   0,
-                  0,
                   4,
-                  8,
-                  0,
-                  0,
+                  4,
                   4,
                   0,
+                  4,
+                  0,
                   0,
                   0,
                   0,
                   4,
+                  0,
                   0,
                   0,
                   0,
@@ -72,30 +72,30 @@
                   0,
                   4,
                   58,
-                  36,
-                  55,
+                  61,
+                  30,
                   25,
-                  6,
-                  41,
+                  10,
+                  37,
                   64,
                   64,
                   76,
-                  21,
-                  28,
-                  68,
-                  41,
-                  51,
-                  115,
-                  60,
-                  64,
-                  161,
-                  12,
+                  31,
+                  18,
+                  89,
+                  42,
+                  43,
+                  123,
+                  69,
+                  65,
+                  130,
+                  11,
                   2,
-                  98,
-                  120,
-                  104
+                  128,
+                  118,
+                  109
               ],
-    "Ultima":  "2026-12-31 02:33:08",
-    "Gerado":  "2026-12-31 02:37:08",
-    "Data":  "2026-12-31 02:37"
+    "Ultima":  "2026-12-31 02:45:11",
+    "Gerado":  "2026-12-31 02:47:03",
+    "Data":  "2026-12-31 02:47"
 }
