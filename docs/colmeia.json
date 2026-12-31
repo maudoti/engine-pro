@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1735,
-    "Conhecimentos":  6045,
-    "Pesquisas":  61002,
-    "N48":  1376,
+    "Conhecimentos":  6047,
+    "Pesquisas":  61035,
+    "N48":  1409,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-31 02:24:18",
-                         "Texto":  "A IA aprendeu resolver: Chrome não abre",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-31 02:34:01",
+                         "Texto":  "A IA estudou como resolver: Chrome desatualizado ou não atualiza",
+                         "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-31 02:24:17",
-                         "Texto":  "A IA estudou como resolver: Chrome lento ou consumindo muita memória",
+                         "Data":  "2026-12-31 02:33:08",
+                         "Texto":  "A IA fez 66 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -20,29 +20,24 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-31 02:22:22",
-                         "Texto":  "A IA fez 33 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-31 02:32:48",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 289 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 322 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-31 02:22:09",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-31 01:49:19",
+                         "Texto":  "A IA fez 98 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
                          "Texto":  "1.735 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2026-12-31 01:49:19",
-                         "Texto":  "A IA fez 98 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
                      },
                      {
                          "Data":  "2026-12-30 21:03:35",
@@ -55,8 +50,8 @@
                   0,
                   0,
                   0,
-                  0,
-                  15,
+                  10,
+                  5,
                   0,
                   0,
                   0,
@@ -76,31 +71,31 @@
                   0,
                   0,
                   4,
-                  22,
-                  72,
-                  52,
-                  26,
-                  5,
-                  44,
-                  64,
-                  32,
-                  99,
-                  30,
-                  19,
-                  77,
+                  58,
+                  36,
+                  55,
+                  25,
+                  6,
                   41,
-                  42,
-                  124,
+                  64,
+                  64,
+                  76,
+                  21,
+                  28,
+                  68,
+                  41,
+                  51,
+                  115,
                   60,
                   64,
-                  128,
-                  45,
-                  1,
-                  99,
+                  161,
+                  12,
+                  2,
+                  98,
                   120,
-                  71
+                  104
               ],
-    "Ultima":  "2026-12-31 02:22:22",
-    "Gerado":  "2026-12-31 02:27:05",
-    "Data":  "2026-12-31 02:27"
+    "Ultima":  "2026-12-31 02:33:08",
+    "Gerado":  "2026-12-31 02:37:08",
+    "Data":  "2026-12-31 02:37"
 }
