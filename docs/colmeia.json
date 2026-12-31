@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1735,
-    "Conhecimentos":  6047,
-    "Pesquisas":  61316,
-    "N48":  1690,
+    "Conhecimentos":  6061,
+    "Pesquisas":  61332,
+    "N48":  1703,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-31 04:36:41",
-                         "Texto":  "A IA fez 119 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-31 04:47:01",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-31 04:36:32",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-31 04:47:01",
+                         "Texto":  "A IA fez 132 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -20,19 +20,19 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-31 04:34:48",
-                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
-                         "Nivel":  "ok"
+                         "Data":  "2026-12-31 04:38:21",
+                         "Texto":  "A IA estudou como resolver: Teams que não detecta microfone ou alto-falante após atualização de driver de áudio",
+                         "Nivel":  "info"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 603 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 616 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-31 03:52:42",
-                         "Texto":  "A IA fez 96 pesquisas em bases técnicas de diversos países",
-                         "Nivel":  "info"
+                         "Data":  "2026-12-31 04:34:48",
+                         "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
@@ -40,8 +40,8 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-31 02:34:01",
-                         "Texto":  "A IA estudou como resolver: Chrome desatualizado ou não atualiza",
+                         "Data":  "2026-12-31 03:52:42",
+                         "Texto":  "A IA fez 96 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      }
                  ],
@@ -52,17 +52,17 @@
                   5,
                   0,
                   0,
-                  0,
                   4,
-                  8,
-                  0,
-                  0,
+                  4,
                   4,
                   0,
+                  4,
+                  0,
                   0,
                   0,
                   0,
                   4,
+                  0,
                   0,
                   0,
                   0,
@@ -70,32 +70,32 @@
                   0,
                   4,
                   58,
-                  36,
-                  55,
+                  61,
+                  30,
                   25,
-                  6,
-                  41,
+                  10,
+                  37,
                   64,
                   64,
                   76,
-                  21,
-                  28,
-                  68,
-                  41,
-                  51,
-                  115,
-                  60,
-                  64,
-                  161,
-                  12,
+                  31,
+                  18,
+                  89,
+                  42,
+                  43,
+                  123,
+                  69,
+                  65,
+                  130,
+                  11,
                   2,
-                  98,
-                  120,
-                  104,
+                  128,
+                  119,
+                  108,
                   99,
-                  182
+                  162
               ],
-    "Ultima":  "2026-12-31 04:36:41",
-    "Gerado":  "2026-12-31 04:37:04",
-    "Data":  "2026-12-31 04:37"
+    "Ultima":  "2026-12-31 04:47:01",
+    "Gerado":  "2026-12-31 04:47:04",
+    "Data":  "2026-12-31 04:47"
 }
