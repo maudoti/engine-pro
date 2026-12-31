@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1735,
-    "Conhecimentos":  5977,
-    "Pesquisas":  60659,
-    "N48":  1039,
+    "Conhecimentos":  5986,
+    "Pesquisas":  60668,
+    "N48":  1045,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-30 21:09:54",
-                         "Texto":  "A IA estudou como resolver: Desenho DWG corrompido",
+                         "Data":  "2026-12-30 21:26:57",
+                         "Texto":  "A IA fez 95 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-30 21:08:29",
-                         "Texto":  "A IA fez 89 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-30 21:20:12",
+                         "Texto":  "A IA estudou como resolver: Não conecta na impressora compartilhada (0x0000011B e parecidos)",
                          "Nivel":  "info"
                      },
                      {
@@ -20,23 +20,28 @@
                          "Nivel":  "ok"
                      },
                      {
+                         "Data":  "2026-12-30 21:20:11",
+                         "Texto":  "A IA estudou como resolver: Impressora não imprime",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "Hoje a IA já fez 1004 pesquisas em bases técnicas",
+                         "Nivel":  "info"
+                     },
+                     {
                          "Data":  "2026-12-30 21:08:11",
                          "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 998 pesquisas em bases técnicas",
-                         "Nivel":  "info"
+                         "Texto":  "1.735 problemas resolvidos sozinha pela IA desde o início",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-30 21:03:35",
                          "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
-                         "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "",
-                         "Texto":  "1.735 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
                      },
                      {
@@ -56,13 +61,13 @@
                   0,
                   0,
                   0,
-                  10,
-                  5,
+                  15,
                   0,
                   0,
+                  0,
                   4,
-                  4,
-                  4,
+                  8,
+                  0,
                   0,
                   4,
                   0,
@@ -78,24 +83,24 @@
                   4,
                   22,
                   72,
-                  48,
-                  30,
+                  52,
+                  26,
                   5,
-                  10,
-                  67,
-                  63,
+                  44,
+                  64,
+                  32,
                   99,
-                  19,
                   30,
+                  19,
                   77,
                   41,
                   42,
-                  91,
-                  93,
+                  124,
+                  60,
                   64,
-                  121
+                  127
               ],
-    "Ultima":  "2026-12-30 21:08:29",
-    "Gerado":  "2026-12-30 21:17:04",
-    "Data":  "2026-12-30 21:17"
+    "Ultima":  "2026-12-30 21:26:57",
+    "Gerado":  "2026-12-30 21:27:04",
+    "Data":  "2026-12-30 21:27"
 }
