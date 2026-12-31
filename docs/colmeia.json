@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1735,
-    "Conhecimentos":  5966,
-    "Pesquisas":  60648,
-    "N48":  1027,
+    "Conhecimentos":  5977,
+    "Pesquisas":  60659,
+    "N48":  1039,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-30 21:06:58",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-30 21:09:54",
+                         "Texto":  "A IA estudou como resolver: Desenho DWG corrompido",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-30 21:06:58",
-                         "Texto":  "A IA fez 77 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-30 21:08:29",
+                         "Texto":  "A IA fez 89 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -20,24 +20,29 @@
                          "Nivel":  "ok"
                      },
                      {
+                         "Data":  "2026-12-30 21:08:11",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "Hoje a IA já fez 998 pesquisas em bases técnicas",
+                         "Nivel":  "info"
+                     },
+                     {
                          "Data":  "2026-12-30 21:03:35",
                          "Texto":  "Outras camadas de inteligência confirmaram em fontes comprovadas: uma solução nova foi para aprovação",
                          "Nivel":  "ok"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 986 pesquisas em bases técnicas",
-                         "Nivel":  "info"
+                         "Texto":  "1.735 problemas resolvidos sozinha pela IA desde o início",
+                         "Nivel":  "ok"
                      },
                      {
                          "Data":  "2026-12-30 20:39:30",
                          "Texto":  "A IA fez 65 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "",
-                         "Texto":  "1.735 problemas resolvidos sozinha pela IA desde o início",
-                         "Nivel":  "ok"
                      }
                  ],
     "Horas":  [
@@ -71,26 +76,26 @@
                   0,
                   0,
                   4,
-                  1,
-                  93,
-                  44,
-                  15,
-                  21,
-                  13,
+                  22,
+                  72,
+                  48,
+                  30,
+                  5,
+                  10,
                   67,
                   63,
-                  72,
-                  46,
-                  21,
-                  65,
-                  62,
-                  22,
-                  111,
-                  63,
-                  61,
-                  142
+                  99,
+                  19,
+                  30,
+                  77,
+                  41,
+                  42,
+                  91,
+                  93,
+                  64,
+                  121
               ],
-    "Ultima":  "2026-12-30 21:06:58",
-    "Gerado":  "2026-12-30 21:07:04",
-    "Data":  "2026-12-30 21:07"
+    "Ultima":  "2026-12-30 21:08:29",
+    "Gerado":  "2026-12-30 21:17:04",
+    "Data":  "2026-12-30 21:17"
 }
