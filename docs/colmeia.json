@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1735,
     "Conhecimentos":  6015,
-    "Pesquisas":  60744,
-    "N48":  1118,
+    "Pesquisas":  60777,
+    "N48":  1151,
     "Recentes":  [
                      {
-                         "Data":  "2026-12-31 00:04:19",
-                         "Texto":  "A IA estudou como resolver: Unidade de rede com X vermelho ou desconectada",
+                         "Data":  "2026-12-31 00:13:29",
+                         "Texto":  "A IA fez 64 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-31 00:04:16",
-                         "Texto":  "A IA estudou como resolver: Impressora de PDF sumiu",
+                         "Data":  "2026-12-31 00:13:18",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
                          "Nivel":  "info"
                      },
                      {
@@ -20,18 +20,18 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2026-12-31 00:02:40",
-                         "Texto":  "A IA fez 31 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2026-12-31 00:04:19",
+                         "Texto":  "A IA estudou como resolver: Unidade de rede com X vermelho ou desconectada",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 31 pesquisas em bases técnicas",
+                         "Texto":  "Hoje a IA já fez 64 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2026-12-31 00:02:34",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Data":  "2026-12-31 00:04:16",
+                         "Texto":  "A IA estudou como resolver: Impressora de PDF sumiu",
                          "Nivel":  "info"
                      },
                      {
@@ -78,29 +78,29 @@
                   0,
                   0,
                   4,
-                  1,
-                  93,
-                  44,
-                  15,
-                  21,
-                  13,
+                  22,
+                  72,
+                  48,
+                  30,
+                  5,
+                  10,
                   67,
                   63,
-                  72,
-                  46,
-                  21,
-                  65,
-                  62,
-                  22,
-                  111,
-                  63,
-                  61,
-                  142,
-                  57,
-                  7,
-                  33
+                  99,
+                  19,
+                  30,
+                  77,
+                  41,
+                  42,
+                  91,
+                  93,
+                  64,
+                  121,
+                  48,
+                  5,
+                  65
               ],
-    "Ultima":  "2026-12-31 00:02:40",
-    "Gerado":  "2026-12-31 00:07:04",
-    "Data":  "2026-12-31 00:07"
+    "Ultima":  "2026-12-31 00:13:29",
+    "Gerado":  "2026-12-31 00:17:04",
+    "Data":  "2026-12-31 00:17"
 }
