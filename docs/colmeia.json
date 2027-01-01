@@ -1,12 +1,32 @@
 {
     "Resolvidos":  1735,
-    "Conhecimentos":  6174,
-    "Pesquisas":  62099,
-    "N48":  2376,
+    "Conhecimentos":  6182,
+    "Pesquisas":  62129,
+    "N48":  2406,
     "Recentes":  [
                      {
-                         "Data":  "2027-01-01 04:16:22",
-                         "Texto":  "A IA fez 2 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2027-01-01 04:52:23",
+                         "Texto":  "A IA estudou como resolver: LenovoVantage-(VantageCoreAddin).exe fechando no clr.dll com 0xc0000005 e .NET Runtime 1023 (80131506)",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "2027-01-01 04:51:46",
+                         "Texto":  "A IA fez 32 pesquisas em bases técnicas de diversos países",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "Agora: a IA está pesquisando em bases técnicas de diversos países",
+                         "Nivel":  "ok"
+                     },
+                     {
+                         "Data":  "2027-01-01 04:51:40",
+                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
+                         "Nivel":  "info"
+                     },
+                     {
+                         "Data":  "",
+                         "Texto":  "Hoje a IA já fez 122 pesquisas em bases técnicas",
                          "Nivel":  "info"
                      },
                      {
@@ -16,64 +36,44 @@
                      },
                      {
                          "Data":  "",
-                         "Texto":  "Hoje a IA já fez 92 pesquisas em bases técnicas",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2027-01-01 01:58:38",
-                         "Texto":  "A IA aprendeu resolver: Código 43 no Gerenciador de Dispositivos para placas de vídeo ou dispositivos USB com falha reportada",
-                         "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "",
                          "Texto":  "1.735 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2027-01-01 01:58:28",
-                         "Texto":  "A IA estudou como resolver: Windows Update travado em 0% renomeando a pasta SoftwareDistribution e reiniciando os serviços wuauserv e bits",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2027-01-01 01:50:13",
-                         "Texto":  "A IA encontrou uma solução e está conferindo em outras camadas de inteligência e em pesquisas em fontes comprovadas antes de aprender",
-                         "Nivel":  "info"
                      }
                  ],
     "Horas":  [
                   61,
-                  30,
-                  25,
-                  10,
-                  37,
-                  64,
+                  34,
+                  21,
+                  13,
+                  67,
+                  31,
                   64,
                   76,
                   31,
-                  18,
-                  89,
+                  65,
+                  42,
                   42,
                   43,
-                  123,
-                  69,
+                  131,
+                  61,
                   65,
-                  130,
-                  11,
+                  134,
+                  7,
                   2,
-                  128,
-                  119,
-                  108,
-                  99,
-                  163,
-                  140,
+                  135,
+                  121,
+                  112,
+                  116,
                   150,
-                  90,
+                  153,
+                  152,
+                  58,
                   44,
                   72,
                   42,
                   42,
-                  41,
-                  1,
+                  42,
+                  0,
                   12,
                   19,
                   8,
@@ -85,12 +85,12 @@
                   0,
                   0,
                   9,
-                  0,
-                  67,
+                  34,
+                  37,
                   10,
-                  6
+                  32
               ],
-    "Ultima":  "2027-01-01 04:16:22",
-    "Gerado":  "2027-01-01 04:47:04",
-    "Data":  "2027-01-01 04:47"
+    "Ultima":  "2027-01-01 04:51:46",
+    "Gerado":  "2027-01-01 04:57:04",
+    "Data":  "2027-01-01 04:57"
 }
