@@ -1,17 +1,17 @@
 {
     "Resolvidos":  1735,
-    "Conhecimentos":  6293,
+    "Conhecimentos":  6300,
     "Pesquisas":  62977,
     "N48":  1750,
     "Recentes":  [
                      {
-                         "Data":  "2027-01-02 04:14:54",
-                         "Texto":  "A IA fez 1 pesquisa em bases técnicas de diversos países",
+                         "Data":  "2027-01-02 04:22:45",
+                         "Texto":  "A IA estudou como resolver: IntelGraphicsSoftware.Overlay.exe 26.40.2803.3 segue fechando no Microsoft.UI.Xaml.dll com 0xc000027b",
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2027-01-02 03:53:58",
-                         "Texto":  "A IA fez 9 pesquisas em bases técnicas de diversos países",
+                         "Data":  "2027-01-02 04:22:44",
+                         "Texto":  "A IA estudou como resolver: Erros de disco em 4 dias separados (65, 169, 86 e 79) num Windows 10 sem aviso de disco aberto",
                          "Nivel":  "info"
                      },
                      {
@@ -20,8 +20,8 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2027-01-02 02:38:31",
-                         "Texto":  "A IA estudou como resolver: Atualização de segurança de janeiro de 2027 passa a bloquear discos externos formatados em ReFS",
+                         "Data":  "2027-01-02 04:22:43",
+                         "Texto":  "A IA estudou como resolver: Arquivos do Windows 10 22H2 com versão de 2023 nos relatórios de falha",
                          "Nivel":  "info"
                      },
                      {
@@ -30,8 +30,8 @@
                          "Nivel":  "info"
                      },
                      {
-                         "Data":  "2027-01-02 02:05:06",
-                         "Texto":  "A IA estudou como resolver: Falha antiga trava a taxa",
+                         "Data":  "2027-01-02 04:14:54",
+                         "Texto":  "A IA fez 1 pesquisa em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -40,8 +40,8 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2027-01-02 02:05:05",
-                         "Texto":  "A IA estudou como resolver: Erros corrigidos do PCI Express nos Dell G15 chegam em grupos de 3",
+                         "Data":  "2027-01-02 03:53:58",
+                         "Texto":  "A IA fez 9 pesquisas em bases técnicas de diversos países",
                          "Nivel":  "info"
                      },
                      {
@@ -52,18 +52,18 @@
                  ],
     "Horas":  [
                   180,
-                  125,
-                  137,
-                  69,
-                  67,
+                  154,
+                  121,
+                  56,
+                  88,
+                  21,
                   42,
-                  42,
-                  22,
-                  41,
+                  62,
+                  1,
                   0,
                   28,
-                  5,
-                  9,
+                  8,
+                  6,
                   3,
                   0,
                   0,
@@ -72,35 +72,35 @@
                   0,
                   9,
                   0,
-                  34,
-                  39,
-                  10,
-                  74,
-                  64,
-                  31,
-                  16,
                   43,
-                  61,
-                  61,
-                  99,
+                  30,
+                  10,
+                  104,
+                  43,
+                  28,
+                  10,
+                  43,
+                  91,
+                  33,
+                  97,
                   33,
                   29,
                   34,
                   29,
-                  27,
-                  42,
-                  17,
+                  40,
+                  35,
+                  11,
                   7,
                   22,
                   23,
                   26,
-                  37,
-                  8,
-                  53,
+                  39,
+                  32,
+                  27,
                   34,
                   8
               ],
     "Ultima":  "2027-01-02 04:14:54",
-    "Gerado":  "2027-01-02 04:17:04",
-    "Data":  "2027-01-02 04:17"
+    "Gerado":  "2027-01-02 04:27:05",
+    "Data":  "2027-01-02 04:27"
 }
