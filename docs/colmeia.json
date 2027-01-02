@@ -1,6 +1,6 @@
 {
     "Resolvidos":  1735,
-    "Conhecimentos":  6300,
+    "Conhecimentos":  6313,
     "Pesquisas":  63006,
     "N48":  1252,
     "Recentes":  [
@@ -20,37 +20,22 @@
                          "Nivel":  "ok"
                      },
                      {
-                         "Data":  "2027-01-02 04:22:45",
-                         "Texto":  "A IA estudou como resolver: IntelGraphicsSoftware.Overlay.exe 26.40.2803.3 segue fechando no Microsoft.UI.Xaml.dll com 0xc000027b",
-                         "Nivel":  "info"
-                     },
-                     {
                          "Data":  "",
                          "Texto":  "Hoje a IA já fez 156 pesquisas em bases técnicas",
-                         "Nivel":  "info"
-                     },
-                     {
-                         "Data":  "2027-01-02 04:22:44",
-                         "Texto":  "A IA estudou como resolver: Erros de disco em 4 dias separados (65, 169, 86 e 79) num Windows 10 sem aviso de disco aberto",
                          "Nivel":  "info"
                      },
                      {
                          "Data":  "",
                          "Texto":  "1.735 problemas resolvidos sozinha pela IA desde o início",
                          "Nivel":  "ok"
-                     },
-                     {
-                         "Data":  "2027-01-02 04:22:43",
-                         "Texto":  "A IA estudou como resolver: Arquivos do Windows 10 22H2 com versão de 2023 nos relatórios de falha",
-                         "Nivel":  "info"
                      }
                  ],
     "Horas":  [
                   72,
                   42,
                   42,
-                  41,
-                  1,
+                  42,
+                  0,
                   12,
                   19,
                   8,
@@ -62,40 +47,40 @@
                   0,
                   0,
                   9,
-                  0,
-                  67,
+                  34,
+                  37,
                   10,
-                  6,
-                  104,
-                  52,
-                  24,
+                  32,
+                  90,
+                  49,
+                  11,
                   18,
                   61,
-                  60,
-                  60,
+                  91,
+                  29,
                   87,
                   31,
                   30,
                   34,
                   26,
-                  27,
-                  35,
-                  14,
-                  13,
+                  56,
+                  12,
+                  9,
+                  12,
                   25,
                   25,
                   25,
                   32,
                   26,
-                  52,
-                  13,
-                  4,
+                  59,
+                  9,
+                  1,
                   6,
                   8,
                   3,
                   12
               ],
     "Ultima":  "2027-01-02 08:45:12",
-    "Gerado":  "2027-01-02 08:47:05",
-    "Data":  "2027-01-02 08:47"
+    "Gerado":  "2027-01-02 08:57:04",
+    "Data":  "2027-01-02 08:57"
 }
